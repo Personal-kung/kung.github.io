@@ -49,11 +49,18 @@
     "lng": 130.691500
   },
   {
-    "id": "watanabe",
+    "id": "fukuoka",
     "city": "Fukuoka",
     "country": "Japan",
     "lat": 33.58364069482539, 
     "lng": 130.40461598184012
+  },
+  {
+    "id": "tobata",
+    "city": "Kitakyushu",
+    "country": "Japan",
+    "lat": 33.89247306918117, 
+    "lng": 130.84025806182663
   },
   {
     "id": "bordeaux",

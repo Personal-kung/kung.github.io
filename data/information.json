@@ -102,12 +102,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution": "utp",
     "branch": {
       "en": "Chiriqui Regional Center",
       "es": "Centro Regional de Chiriquí",
@@ -231,12 +226,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP) & The University of Texas at Dallas",
-      "es": "Universidad Tecnológica de Panama (UTP) & Universidad de Texas en Dallas (UTD)",
-      "zh": "巴拿马科技大学(UTP)",
-      "ja": "パナマ工科大学(UTP) & テキサス大学 - ダラス"
-    },
+    "institution": ["utp","ut-dallas"],    
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -371,12 +361,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -516,12 +501,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -633,12 +613,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -764,12 +739,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP) & Health Ministry (MINSA) & National Secretariat of Science, Technology and Innovation (SENACYT)",
-      "es": "Universidad Tecnológica de Panama (UTP) & Ministerio de Salud (MINSA) & Secretaría Nacional de Ciencia, Tecnología e Innovación (SENACYT)",
-      "zh": "巴拿马科技大学(UTP) & 卫生部 (MINSA) & 国家科学、技术和创新秘书处(SENACYT)",
-      "ja": "パナマ工科大学(UTP) & 保健省 (MINSA) & 国立科学技術イノベーション事務局(SENACYT)"
-    },
+    "institution": ["utp","minsa","senacyt"],    
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -915,12 +885,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -1074,12 +1039,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Smart Systems Labs (LabSI)",
       "es": "Laboratorio de Sistemas Inteligentes (LabSI)",
@@ -1188,12 +1148,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "es": "Dirección Nacional de Gestión Energética, Ambiental e Ingeniería Aplicada (DINAGEA)",
       "en": "National Directorate of Energy, Environmental and Applied Engineering Management (DINAGEA)",
@@ -1338,12 +1293,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": null,
     "participation": {
       "en": "Electrical and Electronics Engineer",
@@ -1465,12 +1415,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": null,
     "participation": {
       "en": "Electrical and Electronics Engineer",
@@ -1541,12 +1486,7 @@
     },
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "es": "Convención de Students de Centroamérica y Panamá (CONESCAPAN) XL",
       "en": "Convention of Students of Central America and Panama (CONESCAPAN) XL",
@@ -1624,12 +1564,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "es": "Convención de Centro América y Panamá (CONCAPAN) XLI",
       "en": "Convention of Central America and Panama (CONCAPAN) XLI",
@@ -1712,12 +1647,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "es": "Convención de Centro América y Panamá (CONCAPAN) XLI",
       "en": "Convention of Central America and Panama (CONCAPAN) XLI",
@@ -1830,12 +1760,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-css",
     "branch": {
       "es": "12.ª Conferencia Internacional sobre Interacción de Sistemas Humanos (HSI) de 2019",
       "en": "2019 12th International Conference on Human System Interaction (HSI)",
@@ -1908,12 +1833,7 @@
     "quote": null,
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -2004,12 +1924,7 @@
     "quote": null,
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "es": "Dirección Nacional de Gestión Energética, Ambiental e Ingeniería Aplicada (DINAGEA)",
       "en": "National Directorate of Energy, Environmental and Applied Engineering Management (DINAGEA)",
@@ -2375,12 +2290,7 @@
     "quote": null,
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "en": "Circuit and Systems Society (CASS)",
       "es": "Sociedad de Circuitos y Sistemas (CASS)",
@@ -2474,12 +2384,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -2582,12 +2487,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-ias",
     "branch": {
       "en": "Industrial Application Society (IAS)",
       "es": "Sociedad de Aplicaciones Industriales (IAS)",
@@ -2825,12 +2725,7 @@
     },
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -2929,7 +2824,7 @@
       }
     },
     "collaborators": [],
-    "institution": "Robocup Jr.",
+    "institution": "robocup-jr",
     "branch": "Robocup Maze",
     "participation": {
       "en": "Volunteer",
@@ -3031,7 +2926,7 @@
       }
     },
     "collaborators": [],
-    "institution": "Robocup Jr.",
+    "institution": "robocup-jr",
     "branch": "Robocup Maze",
     "participation": {
       "en": "Volunteer",
@@ -3103,12 +2998,7 @@
     "quote": null,
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Government of Japan",
-      "es": "Gobierno de Japón",
-      "zh": "日本政府",
-      "ja": "日本政府"
-    },
+    "institution": "mext",
     "branch": {
       "es": "Ministerio de Educación, Cultura, Deportes, Ciencia y Tecnología",
       "en": "Ministry of Education, Culture, Sports, Science and Technology",
@@ -3214,12 +3104,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "es": "Convención de Centro América y Panamá (CONCAPAN) XLI",
       "en": "Convention of Central America and Panama (CONCAPAN) XLI",
@@ -3389,12 +3274,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "en": "Circuit and Systems Society (CASS)",
       "es": "Sociedad de Circuitos y Sistemas (CASS)",
@@ -3408,7 +3288,7 @@
       "ja": "作家"
     },
     "profile_image": "images/semiconductor.png",
-    "images": [],
+    "images": ["images/semiconductor.png"],
     "Product": "Research & Engineering",
     "visible": true
   },
@@ -3468,12 +3348,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -3709,12 +3584,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "National Secretariat of Science, Technology and Innovation (SENACYT)",
-      "es": "Secretaría Nacional de Ciencia, Tecnología e Innovación (SENACYT)",
-      "zh": "国家科学、技术和创新秘书处(SENACYT)",
-      "ja": "国立科学技術イノベーション事務局(SENACYT)"
-    },
+    "institution": "senacyt",
     "branch": {
       "es": "Café cientifico",
       "en": "Scientific Coffee",
@@ -3823,12 +3693,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Kyushu Institute of Technology (KYUTECH)",
-      "es": "Instituto Tecnológico de Kyushu (KYUTECH)",
-      "zh": "九州工业大学(KYUTECH)",
-      "ja": "九州工業大学(KYUTECH)"
-    },
+    "institution": "kyutech",
     "branch": {
       "es": "Laboratorio Wen",
       "en": "Wen Lab",
@@ -3933,12 +3798,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Costa Rica University",
-      "es": "Universidad de Costa Rica",
-      "zh": "哥斯达黎加大学",
-      "ja": "コスタリカ大学"
-    },
+    "institution": "tec-costar-rica",
     "branch": {
       "es": "Escuela de ingenieria Industrial",
       "en": "School of Industrial Engineering",
@@ -4006,12 +3866,7 @@
     "quote": null,
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "en": "Circuit and Systems Society (CASS)",
       "es": "Sociedad de Circuitos y Sistemas (CASS)",
@@ -4088,12 +3943,7 @@
     },
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Huawei",
-      "es": "Huawei",
-      "zh": "华为",
-      "ja": "ファーウェイ"
-    },
+    "institution": "huawei",
     "branch": {
       "es": "Semillas para el futuro",
       "en": "Seeds for the future",
@@ -4204,7 +4054,7 @@
       "ja": "スピーカー"
     },
     "profile_image": "images/digital.png",
-    "images": [],
+    "images": ["images/digital.png"],
     "Product": "Research & Engineering",
     "visible": true
   },
@@ -4278,12 +4128,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "es": "Sistemas de Control Inteligente e Informática Industrial (SCIII)",
       "en": "Intelligent Control Systems and Industrial Computing (SCIII)",
@@ -4358,12 +4203,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -4441,12 +4281,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": "Dirección General de Planificación Universitaria (DIPLAN)",
     "participation": {
       "en": "Participant",
@@ -4543,12 +4378,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "en": "Circuit and Systems Society (CASS)",
       "es": "Sociedad de Circuitos y Sistemas (CASS)",
@@ -4622,12 +4452,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "es": "XI congreso de ingenieria en Azuero",
       "en": "XI Engineering Congress in Azuero",
@@ -4716,12 +4541,7 @@
     },
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-ias",
     "branch": {
       "en": "Industrial Application Society (IAS)",
       "es": "Sociedad de Aplicaciones Industriales (IAS)",
@@ -4823,12 +4643,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": "",
     "location": "panama-city",
     "participation": {
@@ -4899,12 +4714,7 @@
     "quote": null,
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-ias",
     "branch": {
       "en": "Industrial Application Society (IAS)",
       "es": "Sociedad de Aplicaciones Industriales (IAS)",
@@ -5017,12 +4827,7 @@
     },
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": "Electronic Devices Society (EDS)",
     "participation": {
       "en": "Student",
@@ -5115,12 +4920,7 @@
       }
     },
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "en": "Industrial Application Society (IAS)",
       "es": "Sociedad de Aplicaciones Industriales (IAS)",
@@ -5189,12 +4989,7 @@
     "quote": null,
     "links": "",
     "collaborators": [],
-    "institution": {
-      "en": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "es": "Instituto de Ingenieros Eléctricos y Electrónicos (IEEE)",
-      "zh": "电机电子工程师学会 (IEEE)",
-      "ja": "アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "en": "Circuit and Systems Society (CASS)",
       "es": "Sociedad de Circuitos y Sistemas (CASS)",
@@ -5335,12 +5130,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Campus Victor Levi Sasso",
       "es": "Campus Victor Levi Sasso",
@@ -5459,12 +5249,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution":"utp",
     "branch": {
       "en": "Chiriqui Regional Center",
       "es": "Centro Regional de Chiriquí",
@@ -5516,12 +5301,7 @@
     "tags": [],
     "start": "11/9/2025",
     "finish": "11/22/2025",
-    "institution": {
-      "en": "Circuify Semiconductors & IEEE",
-      "es": "Circuify Semiconductors & IEEE",
-      "zh": "Circuify Semiconductors & 电机电子工程师学会 (IEEE)",
-      "ja": "サーキュファイ・セミコンダクターズ & アイ・トリプル・イー (IEEE)"
-    },
+    "institution": "ieee-cass",
     "branch": {
       "en": "Latin American Electron Devices Conference (EDC)",
       "es": "Conferencia Latinoamericana de Dispositivos Electrónicos (EDC)",
@@ -5622,7 +5402,7 @@
     },
     "highlight": 2,
     "collaborators": [],
-    "institution": "CrunchLabs",
+    "institution": "crunchlabs",
     "participation": {
       "en": "Participant",
       "es": "Participante",
@@ -5660,7 +5440,7 @@
     "tags": [],
     "start": null,
     "finish": "3/3/2026",
-    "location": "watanabe",
+    "location": "fukuoka",
     "content": {
       "details": {
         "en": "The 2026 LSI Test Seminar featured a series of technical presentations focused on advancing hardware testing methodologies and architectural security. The morning sessions addressed RISC-V processor pseudo-random testing and the optimization of control signal sequences through datapath time-expansion models. Following the midday break, the focus shifted toward industrial applications, with a detailed overview of the EVA100 system and its startup documentation provided by Advantest Kyushu Systems, as well as an international perspective on securing reconfigurable scan networks presented by Erik Larsson of Lund University. <br><br>The afternoon sessions continued with deep dives into fault detection efficiency and innovative data analysis applications. Researchers discussed methods to accelerate multi-target fault test generation and techniques to improve the estimation of distinguishable fault pairs using multiplexer don't-care inputs. The seminar concluded with a multidisciplinary study on motion classification, highlighting how audio data augmentation can enhance learning datasets for acceleration sensors in sports analysis. These presentations highlighted the diverse intersections between academic research, industrial testing tools, and sensor-based machine learning applications.",
@@ -5677,12 +5457,7 @@
     },
     "links": null,
     "collaborators": [],
-    "institution": {
-      "en": "Kyushu Institute of Technology (KYUTECH)",
-      "es": "Instituto Tecnológico de Kyushu (KYUTECH)",
-      "zh": "九州工业大学(KYUTECH)",
-      "ja": "九州工業大学"
-    },
+    "institution": "kyutech",
     "branch": {
       "en": "Wen Lab",
       "es": "Laboratorio Wen",
@@ -5811,7 +5586,7 @@
       "images/webp/junko-san_massage4.webp"
     ],
     "Product": "Programming",
-    "visible": true
+    "visible": false
   },
   {
     "id": 60,
@@ -5910,12 +5685,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Kyushu Institute of Technology (KYUTECH)",
-      "es": "Instituto Tecnológico de Kyushu (KYUTECH)",
-      "zh": "九州工业大学(KYUTECH)",
-      "ja": "九州工業大学(KYUTECH)"
-    },
+    "institution": "kyutech",
     "branch": {
       "es": "Laboratorio Wen",
       "en": "Wen Lab",
@@ -6039,12 +5809,7 @@
         }
       }
     ],
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panama (UTP)",
-      "ja": "パナマ工科大学(UTP)",
-      "zh": "巴拿马科技大学(UTP)"
-    },
+    "institution": "utp",
     "branch": {
       "en": "Institutional Planning Directorate (DIPLAN)",
       "es": "Dirección de Planificación Institucional (DIPLAN)",
@@ -6143,12 +5908,7 @@
         "type": "website"
       }
     },
-    "institution": {
-      "en": "Technological University of Panama (UTP)",
-      "es": "Universidad Tecnológica de Panamá (UTP)",
-      "zh": "巴拿马科技大学 (UTP)",
-      "ja": "パナマ工科大学 (UTP)"
-    },
+    "institution": "utp",
     "branch": {
       "en": "Transport Department",
       "es": "Departamento de Transporte",
@@ -6167,7 +5927,7 @@
       "images/webp/aplicacion_transporte.webp",
       "images/webp/aplicacion_transporte1.webp"
     ],
-    "visible": true
+    "visible": false
   },
   {
     "id": 63,
@@ -6242,12 +6002,7 @@
         "type": "website"
       }
     },
-    "institution": {
-      "en": "IEEE Control Systems Society (CSS) / 18th International Conference on Control and Automation",
-      "es": "IEEE Control Systems Society (CSS) / 18ª Conferencia Internacional sobre Control y Automatización",
-      "zh": "IEEE 控制系统学会 (CSS) / 第十八届国际控制与自动化会议",
-      "ja": "IEEE制御システム学会 (CSS) / 第18回国際制御自動化会議"
-    },
+    "institution": "ieee-css",
     "branch": {
       "en": "Intelligent Transportation Systems & Autonomous Control",
       "es": "Sistemas de Transporte Inteligente y Control Autónomo",
@@ -6261,6 +6016,7 @@
       "ja": "リードソリューションアーキテクト兼フルスタック開発者"
     },
     "profile_image": "images/ICCA-Hackathon-2024.webp",
+    "images":["images/ICCA-Hackathon-2024.webp"],
     "visible": true
   },
   {
@@ -6315,7 +6071,7 @@
     },
     "start": null,
     "finish": "06/15/2026",
-    "location":"iizuka",
+    "location": "iizuka",
     "content": {
       "details": {
         "en": "The presentation provided a comprehensive overview of the semiconductor industry’s historical trajectory in Japan, tracing its evolution alongside the strategic development of current manufacturing leaders. A central focus was placed on the collaborative partnership between TSMC and JASM, detailing how these organizations are working together to revitalize the local ecosystem. This collaborative framework aims to leverage shared expertise to ensure a stable and innovative supply chain within the region.<br>In addition to historical and organizational insights, the speakers delved into technical specifics regarding various technology nodes and their practical applications across diverse industries. The session identified key clients and market segments that benefit from these advancements, illustrating the vital role of modern chip architecture in driving global technology trends. By mapping out the technological roadmap, the presenters demonstrated the sophisticated infrastructure currently supporting high-performance computing and consumer electronics.",
@@ -6330,12 +6086,7 @@
         "ja": "真のエンジニアリングとは、黒板の数式を解くだけでなく、数学理論の優雅さを、現実世界の自律的な相互作用の美しい混沌の中で生き残らせることなのです。"
       }
     },
-    "institution": {
-      "en": "JASM | Japan Advanced Semiconductor Manufacturing",
-      "es": "JASM | Fabricación Avanzada de Semiconductores de Japón",
-      "zh": "JASM | 日本先进半导体制造",
-      "ja": "JASM | 日本先進半導体製造"
-    },
+    "institution": "jasm",
     "branch": null,
     "participation": {
       "en": "Participant",
@@ -6417,12 +6168,7 @@
         "ja": "ムーアの法則を超えて：日本の半導体革命は、GAAアーキテクチャ、メモリ効率、および自動車グレードの安全基準において限界を押し広げています。シリコンからシステムへ：次世代ハードウェアのコンパクションに対する日本の取り組みは、半導体イノベーションにおけるグローバルリーダーとしての地位を確固たるものにしています。"
       }
     },
-    "institution": {
-      "en": "GUC | Global Unichip Japan",
-      "es": "GUC | Global Unichip Japón",
-      "zh": "GUC | 全球统一芯片日本",
-      "ja": "GUC | グローバルユニチップ日本"
-    },
+    "institution": "global-unichip-japan",
     "branch": null,
     "participation": {
       "en": "Participant",
@@ -6501,12 +6247,7 @@
         "ja": "イノベーションとは、ロボットを作ることだけではなく、次世代のエンジニアのための基準を築くことである。"
       }
     },
-    "institution": {
-      "en": "RoboCup International Federation<br>Ministry of Trade, Industry and Energy (Republic of Korea)<br>Korea AI Robot Association (KAR)",
-      "es": "RoboCup Federation<br>Ministerio de Comercio, Industria y Energía de Corea<br>Korea AI Robot Association",
-      "ja": "RoboCup Federation<br>大韓民国 産業通商資源部<br>Korea AI Robot Association (KAR)",
-      "zh": "RoboCup Federation<br>韩国产业通商资源部<br>韩国人工智能机器人协会（KAR）"
-    },
+    "institution": ["robocup-jr","motie-korea","kar"],
     "branch": null,
     "participation": {
       "en": "International Judge & Volunteer",
@@ -6601,12 +6342,7 @@
         "ja": "現代シリコンのナノメートルスケールアーキテクチャを理解することは、次世代マイクロエレクトロニクスインフラストラクチャを形作るための基礎となります。"
       }
     },
-    "institution": {
-      "en": "JASM | Japan Advanced Semiconductor Manufacturing",
-      "es": "JASM | Fabricación Avanzada de Semiconductores de Japón",
-      "zh": "JASM | 日本先进半导体制造",
-      "ja": "JASM | 日本先進半導体製造"
-    },
+    "institution":"jasm",
     "branch": "",
     "participation": {
       "en": "Participant",
@@ -6692,12 +6428,7 @@
         "ja": "真のグローバルな進歩には、厳格な技術システムと共感的な国際協力および外交の調和が不可欠です。"
       }
     },
-    "institution": {
-      "en": "United Nations Headquarters, New York / Diplomatici",
-      "es": "Sede de las Naciones Unidas, Nueva York / Diplomatici",
-      "zh": "联合国总部，纽约 / Diplomatici",
-      "ja": "国連本部、ニューヨーク / Diplomatici"
-    },
+    "institution": "change-the-world-academy",
     "branch": "New York City",
     "participation": {
       "en": "Delegate",
@@ -6710,5 +6441,328 @@
       "images/UN1.jpg"
     ],
     "visible": true
+  },
+  {
+    "id": 69,
+    "title": {
+      "en": "Junction X Hackathon: Cross-Cultural Manner App & Real-Time Localization",
+      "zh": "Junction X 黑客松：跨文化礼仪应用与实时本地化",
+      "ja": "Junction X ハッカソン：異文化マナーアプリとリアルタイムローカライゼーション",
+      "es": "Hackathon Junction X: Aplicación de Modales Interculturales y Localización en Tiempo Real"
+    },
+    "summary": {
+      "en": "Served as the lead programmer and engineer for a 48-hour hackathon project tackling social integration friction for visitors in Japan. Built a comprehensive cross-cultural manner app featuring contextual phrase guides, OCR sign translation with cultural explanations, localized Q&A forums, and a real-time multi-language chat that bridges linguistic divides. Engineered the core architecture using Flutter, Firebase, and Gemini AI, leveraging Git and Docker for seamless development and deployment.",
+      "zh": "在 48 小时黑客松项目中担任首席程序员兼工程师，致力于解决访日游客在社会融入上面临的摩擦。构建了一款功能全面的跨文化礼仪应用，具有情境短语指南、带有文化解释的 OCR 标志翻译、本地化问答论坛以及打破语言隔阂的实时多语言聊天功能。使用 Flutter、Firebase 和 Gemini AI 构建了核心架构，并利用 Git 和 Docker 实现无缝开发与部署。",
+      "ja": "48時間のハッカソンプロジェクトにおいてリードプログラマーおよびエンジニアとして参加し、日本を訪れる旅行者の社会的統合の摩擦を解消するアプリを開発しました。状況に応じたフレーズガイド、文化的背景の解説付きOCR看板翻訳、ローカライズされたQ&Aフォーラム、言語の壁を解消するリアルタイムの多言語チャットを備えた包括的な異文化マナーアプリを構築しました。Flutter、Firebase、Gemini AIを使用してコアアーキテクチャを設計し、GitとDockerを活用してシームレスな開発とデプロイを実現しました。",
+      "es": "Serví como programador principal e ingeniero en un proyecto de hackathon de 48 horas que abordaba la fricción de integración social para los visitantes en Japón. Construí una aplicación integral de modales interculturales que presenta guías de frases contextuales, traducción de letreros por OCR con explicaciones culturales, foros de preguntas y respuestas localizados y un chat multilingüe en tiempo real que elimina las barreras lingüísticas. Diseñé la arquitectura principal utilizando Flutter, Firebase y Gemini AI, aprovechando Git y Docker para un desarrollo y despliegue fluidos."
+    },
+    "category": {
+      "en": "Professional",
+      "es": "Profesional",
+      "zh": "专业",
+      "ja": "プロフェッショナル"
+    },
+    "tags": {
+      "en": [
+        "<strong>Flutter</strong>",
+        "<strong>Firebase</strong>",
+        "<strong>Gemini AI</strong>",
+        "<strong>OCR Integration</strong>"
+      ],
+      "es": [
+        "<strong>Flutter</strong>",
+        "<strong>Firebase</strong>",
+        "<strong>Gemini AI</strong>",
+        "<strong>Integración OCR</strong>"
+      ],
+      "zh": [
+        "<strong>Flutter</strong>",
+        "<strong>Firebase</strong>",
+        "<strong>Gemini AI</strong>",
+        "<strong>OCR 集成</strong>"
+      ],
+      "ja": [
+        "<strong>Flutter</strong>",
+        "<strong>Firebase</strong>",
+        "<strong>Gemini AI</strong>",
+        "<strong>OCR統合</strong>"
+      ]
+    },
+    "start": "09/25/2026",
+    "finish": "09/27/2026",
+    "content": {
+      "problem": {
+        "en": "<p>Foreign visitors in Japan often encounter significant cultural friction due to complex unwritten social manners and dense signage. Navigating these rules through standard dictionary translations fails because it lacks the necessary situational context and cultural nuance, leading to misunderstandings and hesitation.</p><p>Furthermore, language barriers severely limit meaningful communication between tourists and locals in peer-to-peer forums or direct text channels, creating an isolating experience for travelers attempting to respect local customs.</p>",
+        "zh": "<p>由于复杂的未成文社会礼仪和密集的标志，外国访客在日本常常遇到显著的文化摩擦。通过标准词典翻译来导航这些规则往往失效，因为它们缺乏必要的情境背景和文化细微差别，从而导致误解和犹豫。</p><p>此外，语言障碍严重限制了游客与当地人在点对点论坛或直接文本频道中有意义的交流，为试图尊重当地风俗的旅行者创造了孤立的体验。</p>",
+        "ja": "<p>日本を訪れる外国人は、複雑な不文律の社会的マナーや難解な看板のために、しばしば深刻な文化的摩擦に直面します。標準的な辞書の翻訳でこれらのルールをナビゲートしようとしても、必要な状況的文脈や文化的ニュアンスが欠けているため、誤解や躊躇を引き起こしてしまいます。</p><p>さらに、言葉の壁が、ピアツーピアのフォーラムやダイレクトなテキストチャネルにおける観光客と地元住民の有意義なコミュニケーションを大きく制限し、地元の習慣を尊重しようとする旅行者に孤立した体験をもたらしていました。</p>",
+        "es": "<p>Los visitantes extranjeros en Japón a menudo encuentran una significativa fricción cultural debido a complejos modales sociales no escritos y letreros densos. Navegar por estas reglas a través de traducciones de diccionarios estándar falla porque carece del contexto situacional necesario y del matiz cultural, lo que lleva a malentendidos y dudas.</p><p>Además, las barreras lingüísticas limitan severamente la comunicación significativa entre turistas y locales en foros de igual a igual o canales de texto directo, creando una experiencia aislante para los viajeros que intentan respetar las costumbres locales.</p>"
+      },
+      "approach": {
+        "en": "<p>Engineered an end-to-end manner application featuring a robust Flutter frontend paired with a Firebase backend for secure data persistence. Integrated Gemini AI to power intelligent real-time translation pipelines, moving beyond literal conversions to provide localized, culturally appropriate phrasing and explanations.</p><p>Implemented an advanced OCR module that parses captured sign images and feeds them into the AI layer to generate deep contextual reasoning. Developed a multi-user Q&A forum and live chat system equipped with real-time semantic localization, completely stripping away language barriers by allowing participants to converse in their natural tongues. Standardized the codebase using Git and containerized services with Docker to ensure streamlined replication for other developers.</p>",
+        "zh": "<p>设计了一个端到端的礼仪应用程序，采用强大的 Flutter 前端与 Firebase 后端配对，以确保持久的数据安全性。集成了 Gemini AI 来驱动智能实时翻译管道，超越字面转换，提供本地化、符合文化背景的短语和解释。</p><p>实现了一个先进的 OCR 模块，用于解析捕获的标志图像并将其输入 AI 层以生成深层的上下文推理。开发了配备实时语义本地化的多用户问答论坛和实时聊天系统，允许参与者用母语交谈，从而彻底消除了语言障碍。使用 Git 标准化代码库并利用 Docker 对服务进行容器化，以确保其他开发人员能够顺畅复制。</p>",
+        "ja": "<p>堅牢なFlutterフロントエンドと、セキュアなデータ永続化のためのFirebaseバックエンドを組み合わせたエンドツーエンドのマナーアプリケーションを設計しました。Gemini AIを統合してインテリジェントなリアルタイム翻訳パイプラインを駆動させ、単なる直訳を超えてローカライズされた文化的背景にふさわしい表現と解説を提供しました。</p><p>撮影した看板の画像を解析し、AIレイヤーにフィードバックして深いコンテキスト推論を生成する高度なOCRモジュールを実装しました。参加者が母国語で会話できるようにすることで言語の壁を完全に排除した、リアルタイムのセマンティックローカライゼーションを備えたマルチユーザーQ&Aフォーラムとライブチャットシステムを開発しました。Gitを使用してコードベースを標準化し、Dockerでサービスをコンテナ化することで、他の開発者がスムーズに複製できるようにしました。</p>",
+        "es": "<p>Diseñé una aplicación de modales de extremo a extremo que presenta un frontend robusto en Flutter emparejado con un backend en Firebase para la persistencia segura de datos. Integré Gemini AI para impulsar tuberías inteligentes de traducción en tiempo real, yendo más allá de las conversiones literales para proporcionar frases y explicaciones localizadas y culturalmente apropiadas.</p><p>Implementé un módulo OCR avanzado que analiza las imágenes de los carteles capturados y las alimenta a la capa de IA para generar un razonamiento contextual profundo. Desarrollé un foro de preguntas y respuestas multiusuario y un sistema de chat en vivo equipado con localización semántica en tiempo real, eliminando por completo las barreras del idioma al permitir que los participantes conversen en sus lenguas nativas. Estandaricé la base de código usando Git y servicios contenerizados con Docker para garantizar una replicación fluida para otros desarrolladores.</p>"
+      },
+      "outcome": {
+        "en": "<p>Successfully delivered a fully functioning, production-ready prototype within the tight 48-hour hackathon timeframe. The application seamlessly united OCR translation, AI-driven context localization, and real-time cross-lingual chat into a cohesive platform.</p><p>While competing without securing placement awards, the project validated a scalable technical blueprint and proved the viability of using generative AI to solve niche cross-border communication hurdles.</p>",
+        "zh": "<p>在紧凑的 48 小时黑客松时间框架内成功交付了一个功能齐全、可投入生产的原型。该应用程序将 OCR 翻译、AI 驱动的情境本地化和实时跨语言聊天无缝结合到一个有凝聚力的平台中。</p><p>虽然在比赛中未获得名次奖项，但该项目验证了一个可扩展的技术蓝图，并证明了利用生成式 AI 解决小众跨国沟通障碍的可行性。</p>",
+        "ja": "<p>タイトな48時間のハッカソン期間内に、完全に機能し本番運用可能なプロトタイプを無事に納品しました。このアプリケーションは、OCR翻訳、AI駆動のコンテキストローカライゼーション、リアルタイムのクロスリンガルチャットを統一されたプラットフォームにシームレスに統合しました。</p><p>入賞は逃したものの、このプロジェクトは拡張性のある技術的ブループリントを検証し、生成AIを活用してニッチな国境を越えたコミュニケーションのハードルを解決する実用性を証明しました。</p>",
+        "es": "<p>Entregué con éxito un prototipo completamente funcional y listo para producción dentro del ajustado plazo de 48 horas del hackathon. La aplicación unió sin problemas la traducción por OCR, la localización de contexto impulsada por IA y el chat multilingüe en tiempo real en una plataforma cohesiva.</p><p>Aunque compitió sin obtener premios de clasificación, el proyecto validó un plano técnico Escalable y demostró la viabilidad de utilizar IA generativa para resolver obstáculos de comunicación transfronteriza especializados.</p>"
+      },
+      "quote": {
+        "en": "True localization means translating not just words, but the cultural context behind them.",
+        "zh": "真正的本地化不仅在于翻译文字，更在于翻译其背后的文化语境。",
+        "ja": "真のローカライゼーションとは、単なる言葉の翻訳ではなく、その背後にある文化的文脈を訳すことである。",
+        "es": "La verdadera localización significa traducir no solo las palabras, sino el contexto cultural detrás de ellas."
+      }
+    },
+    "institution": ["Junction","kyutech"],
+    "branch": {
+      "en": "Global Hackathon Network",
+      "es": "Red Global de Hackathons",
+      "ja": "グローバルハッカソンネットワーク",
+      "zh": "全球黑客松网络"
+    },
+    "participation": {
+      "en": "Participant",
+      "es": "Participante",
+      "zh": "参与者",
+      "ja": "参加者"
+    },
+    "profile_image": "images/junctionKyutech2026_3.jpg",
+    "images": [
+      "images/junctionKyutech2026_1.jpg",
+      "images/junctionKyutech2026_2.jpg",
+      "images/junctionKyutech2026_3.jpg",
+      "images/junctionKyutech2026_4.jpg",
+      "images/junctionKyutech2026_5.jpg",
+      "images/junctionKyutech2026_6.jpg"
+    ],
+    "links": {
+      "Junction website": {
+        "url": "https://kyutech.hackjunction.com",
+        "type": "website"
+      },
+      "Kyutech report": {
+        "url": "https://www.kyutech.ac.jp/whats-new/topics/entry-12396.html",
+        "type": "website"
+      },
+      "Github Repo": {
+        "url": "https://github.com/t48189588-del/jxk",
+        "type": "github"
+      },
+      "Youtube Demo1": {
+        "url": "https://youtu.be/-az_Kfbw6L4",
+        "type": "youtube"
+      },
+      "Youtube Demo2": {
+        "url": "https://youtu.be/kw5w2ItdqLU",
+        "type": "youtube"
+      },
+      "Demo website": {
+        "url": "https://travel-link-e401e.web.app",
+        "type": "website"
+      },
+      "ppt Presentation": {
+        "url": "/data/documents/travel_link.pdf",
+        "type": "PPT"
+      }
+    },
+    "collaborators": [
+      {
+        "name": "Saki Hamano",
+        "email": "hamano.saki4106@mail.kyutech.jp",
+        "roles": {
+          "en": "Team leader",
+          "es": "Líder del equipo",
+          "zh": "团队负责人",
+          "ja": "チームリーダー"
+        }
+      },
+      {
+        "name": "Chihiro Iwata",
+        "email": "iwata.chihiro3189@mail.kyutech.jp",
+        "roles": {
+          "en": "Creative designer",
+          "es": "Diseñador Creativo",
+          "zh": "创意设计师",
+          "ja": "クリエイティブデザイナー"
+        }
+      }
+    ],
+    "location": "tobata",
+    "visible": true
+  },
+  {
+    "id": 70,
+    "title": {
+      "en": "Iizuka: Translating Meaning into Form through AI and Web Design",
+      "zh": "饭冢：通过 AI 与网页设计将意图转化为形态",
+      "ja": "飯塚：「伝わる」を形にするAI×Webのデザイン入門",
+      "es": "Iizuka: Traduciendo el Significado en Forma a través de IA y Diseño Web"
+    },
+    "summary": {
+      "en": "Participated in the Iizuka web design and AI workshop, exploring cutting-edge workflows that combine Gemini prompting with Google Stitch for rapid prototyping. Gained hands-on experience deploying live previews on Netlify, establishing tight feedback loops to refine website layouts, animations, and data presentations. Learned to export and expand foundational layout parameters to elevate custom web development standards.",
+      "zh": "参加了饭冢网页设计与 AI 研讨会，探索了将 Gemini 提示词与 Google Stitch 相结合以实现快速原型的尖端工作流。获得了在 Netlify 上部署实时预览的实践经验，建立了紧密的反馈循环以改进网站布局、动画和数据呈现。学会了导出并扩展基础布局参数，以提升自定义网页开发标准。",
+      "ja": "飯塚のWebデザインとAIのワークショップに参加し、GeminiのプロンプティングとGoogle Stitchを組み合わせた迅速なプロトタイピングのための最先端のワークフローを体験しました。Netlifyでのライブプレビューのデプロイに関する実践的な経験を積み、タイトなフィードバックループを確立してウェブサイトのレイアウト、アニメーション、データプレゼンテーションを洗練させました。基礎的なレイアウトパラメータをエクスポートおよび拡張し、カスタムWeb開発の標準を引き上げる方法を学びました。",
+      "es": "Participé en el taller de diseño web e IA en Iizuka, explorando flujos de trabajo de vanguardia que combinan las indicaciones de Gemini con Google Stitch para un prototipado rápido. Obtuve experiencia práctica implementando vistas previas en vivo en Netlify, estableciendo bucles de retroalimentación estrechos para perfeccionar diseños de sitios web, animaciones y presentaciones de datos. Aprendí a exportar y expandir parámetros de diseño fundamentales para elevar los estándares de desarrollo web personalizado."
+    },
+    "category": {
+      "en": "Academic",
+      "es": "Académico",
+      "zh": "学术",
+      "ja": "アカデミック"
+    },
+    "tags": {
+      "en": [
+        "<strong>AI Prompting</strong>",
+        "<strong>Rapid Prototyping</strong>",
+        "<strong>Netlify Deployment</strong>",
+        "<strong>Web Layouts</strong>"
+      ],
+      "es": [
+        "<strong>Prompts de IA</strong>",
+        "<strong>Prototipado Rápido</strong>",
+        "<strong>Despliegue en Netlify</strong>",
+        "<strong>Diseños Web</strong>"
+      ],
+      "zh": [
+        "<strong>AI 提示词</strong>",
+        "<strong>快速原型</strong>",
+        "<strong>Netlify 部署</strong>",
+        "<strong>网页布局</strong>"
+      ],
+      "ja": [
+        "<strong>AIプロンプティング</strong>",
+        "<strong>ラピッドプロトタイピング</strong>",
+        "<strong>Netlifyデプロイ</strong>",
+        "<strong>Webレイアウト</strong>"
+      ]
+    },
+    "start": "2026-09-26",
+    "finish": "2026-10-03",
+    "content": {
+      "problem": {
+        "en": "<p>Translating conceptual design narratives into responsive, production-ready web interfaces traditionally requires heavy upfront coding and tedious trial-and-error cycles. For modern creators seeking to test visual hierarchies and interactive components quickly, conventional design-to-code pipelines often introduce bottlenecks.</p><p>Bridging the gap between raw AI-generated code snippets and structured, deployable web architectures remains a major hurdle for developers wanting to maintain fluid feedback loops during the early stages of a project.</p>",
+        "zh": "<p>将概念设计叙事转化为响应式、可投入生产的网页界面，传统上需要大量的前期编码和繁琐的试错周期。对于希望快速测试视觉层级和交互组件的现代创作者来说，传统的设计到代码管道往往会引入瓶颈。</p><p>在项目早期阶段，弥合原始 AI 生成的代码片段与结构化、可部署的网页架构之间的鸿沟，仍然是希望保持流畅反馈循环的开发人员面临的一大障碍。</p>",
+        "ja": "<p>概念的なデザインのナラティブをレスポンシブで本番運用可能なWebインターフェースに翻訳するには、伝統的に多くの初期コーディングと退屈な試行錯誤のサイクルが必要でした。視覚的階層やインタラクティブなコンポーネントを素早くテストしたい現代のクリエーターにとって、従来のデザインからコードへのパイプラインはしばしばボトルネックを生み出していました。</p><p>プロジェクトの初期段階でスムーズなフィードバックループを維持したい開発者にとって、AIが生成した未加工のコードスニペットと、構造化されデプロイ可能なWebアーキテクチャの間のギャップを埋めることは、依然として大きなハードルとなっています。</p>",
+        "es": "<p>Traducir narrativas de diseño conceptual en interfaces web receptivas y listas para producción tradicionalmente requiere una gran cantidad de codificación inicial y ciclos tediosos de prueba y error. Para los creadores modernos que buscan probar jerarquías visuales y componentes interactivos rápidamente, los flujos de trabajo tradicionales de diseño a código a menudo introducen cuellos de botella.</p><p>Cerrar la brecha entre los fragmentos de código generados por IA en bruto y las arquitecturas web estructuradas y desplegables sigue siendo un obstáculo importante para los desarrolladores que desean mantener bucles de retroalimentación fluidos durante las primeras etapas de un proyecto.</p>"
+      },
+      "approach": {
+        "en": "<p>Explored an advanced, multi-phase prototyping methodology spanning online sessions and in-person labs. Utilized specialized Gemini prompting strategies coupled with Google Stitch to instantly generate and iterate on responsive webpage prototypes.</p><p>Integrated continuous deployment pipelines using Netlify to establish live, real-time watch loops. This setup allowed for immediate visual inspection and interactive refinement of website layouts, custom animations, and data presentations before exporting the layout configuration for deep integration.</p>",
+        "zh": "<p>探索了一种跨越线上会议和线下实验室的高级多阶段原型设计方法。利用专门的 Gemini 提示词策略结合 Google Stitch，即时生成并迭代响应式网页原型。</p><p>使用 Netlify 集成持续部署管道，以建立实时的在线监视循环。这种设置允许在导出布局配置进行深度集成之前，对网站布局、自定义动画和数据呈现进行即时的视觉检查和交互式完善。</p>",
+        "ja": "<p>オンラインセッションと対面ラボにわたる高度な多段階プロトタイピング手法を探索しました。Geminiの特殊なプロンプティング戦略をGoogle Stitchと組み合わせることで、レスポンシブなウェブページのプロトタイプを瞬時に生成し、反復改良を行いました。</p><p>Netlifyを使用した継続的デプロイパイプラインを統合し、ライブのリアルタイムウォッチループを確立しました。このセットアップにより、レイアウト構成をエクスポートして深い統合を行う前に、ウェブサイトのレイアウト、カスタムアニメーション、データプレゼンテーションの即座な視覚的検査とインタラクティブな洗練が可能になりました。</p>",
+        "es": "<p>Exploré una metodología avanzada de prototipado de múltiples fases que abarcó sesiones en línea y laboratorios presenciales. Utilicé estrategias especializadas de prompts de Gemini junto con Google Stitch para generar e iterar instantáneamente prototipos de páginas web responsivas.</p><p>Integré canales de despliegue continuo utilizando Netlify para establecer bucles de visualización en vivo y en tiempo real. Esta configuración permitió la inspección visual inmediata y el refinamiento interactivo de los diseños de sitios web, animaciones personalizadas y presentaciones de datos antes de exportar la configuración de diseño para una integración profunda.</p>"
+      },
+      "outcome": {
+        "en": "<p>Successfully streamlined the transition from conceptual thought to live web deployment, drastically cutting down iteration times for user interface design. Mastered the integration loop of generating, hosting, and fine-tuning web assets within compressed timelines.</p><p>The methodology empowered more efficient component scaling and layout manipulation, laying a strong foundation for future advanced front-end development projects.</p>",
+        "zh": "<p>成功简化了从概念构思到实时网页部署的转变，大幅缩短了用户界面设计的迭代时间。掌握了在压缩的时间表内生成、托管和微调网页资产的集成循环。</p><p>该方法增强了更高效的组件扩展和布局操作，为未来的先进前端开发项目奠定了坚实的基础。</p>",
+        "ja": "<p>概念的思考からライブWebデプロイまでの移行を成功裏に効率化し、ユーザーインターフェースデザインのイテレーション時間を劇的に短縮しました。圧縮されたタイムラインの中でWebアセットを生成、ホスティング、微調整する統合ループを習得しました。</p><p>この手法により、より効率的なコンポーネントのスケーリングとレイアウト操作が可能になり、今後の高度なフロントエンド開発プロジェクトに向けた強固な基盤が築かれました。</p>",
+        "es": "<p>Simplifiqué con éxito la transición del pensamiento conceptual al despliegue web en vivo, reduciendo drásticamente los tiempos de iteración para el diseño de interfaces de usuario. Dominé el bucle de integración de generar, alojar y ajustar activos web dentro de plazos comprimidos.</p><p>La metodología potenció un escalado de componentes y una manipulación de diseño más eficientes, sentando una base sólida para futuros proyectos avanzados de desarrollo frontend.</p>"
+      },
+      "quote": {
+        "en": "AI-driven prototyping transforms design ideas into live reality at the speed of thought.",
+        "zh": "人工智能驱动的原型设计以思考的速度将设计理念转化为现实。",
+        "ja": "AI駆動のプロトタイピングは、思考のスピードでデザインのアイデアを現実の形に変える。",
+        "es": "El prototipado impulsado por IA transforma las ideas de diseño en realidad viva a la velocidad del pensamiento."
+      }
+    },
+    "location": "iizuka",
+    "institution": {
+      "en": "Iizuka Tech Community",
+      "es": "Comunidad Tecnológica de Iizuka",
+      "ja": "飯塚テックコミュニティ",
+      "zh": "饭冢科技社区"
+    },
+    "branch": {
+      "en": "Design & AI Education Initiative",
+      "es": "Iniciativa de Educación en Diseño e IA",
+      "ja": "デザイン・AI教育イニシアチブ",
+      "zh": "设计与人工智能教育倡议"
+    },
+    "visible": true
+  },
+  {
+    "id": 71,
+    "title": {
+      "en": "Workshop: Building Your Personal Portfolio Using GitHub Pages",
+      "zh": "工作坊：使用 GitHub Pages 构建个人作品集",
+      "ja": "ワークショップ：GitHub Pagesを活用した個人ポートフォリオの構築",
+      "es": "Workshop: Construyendo el Portafolio Personal Usando GitHub Pages"
+    },
+    "summary": {
+      "en": "Taught an intensive 90-minute technical workshop in collaboration with IEEE Young Professionals Panama, targeted at engineering students and recent graduates from UTP via Google Meet. The session focused on structuring professional and academic career data to design an effective personal portfolio website using VS Code, Git, and GitHub Pages. Provided attendees with a baseline template repository to kickstart their personal web development instantly.",
+      "zh": "与 IEEE 巴拿马青年专业人员委员会合作，通过 Google Meet 主办了一场面向 UTP 工程专业学生和应届毕业生的 90 分钟高强度技术工作坊。重点讲解如何组织职业与学术经历，利用 VS Code、Git 和 GitHub Pages 构建高效的个人作品集网站。为参与者提供了一个包含简单模板的基础代码库，帮助他们立即启动项目。",
+      "ja": "IEEE Young Professionals Panamaとの共催により、Google Meetを介してUTPの工学部学生や新卒業生を対象とした90分の集中技術ワークショップを開催しました。VS Code、Git、GitHub Pagesを活用してキャリアや学歴の情報を体系化し、効果的な個人ポートフォリオサイトを構築する方法を解説しました。参加者にはシンプルなテンプレートを備えたベースリポジトリが提供され、即座にプロジェクトを開始できるようサポートしました。",
+      "es": "Impartí un taller técnico de 90 minutos en colaboración con IEEE Young Professionals Panamá, dirigido principalmente a estudiantes y recién graduados de la UTP a través de Google Meet. La sesión se centró en cómo estructurar la trayectoria profesional y académica para crear un portafolio web efectivo utilizando VS Code, Git y GitHub Pages. Los participantes recibieron un repositorio base con una plantilla sencilla para poner en marcha sus proyectos de inmediato."
+    },
+    "category": {
+      "en": "Academic",
+      "es": "Académico",
+      "zh": "学术",
+      "ja": "アカデミック"
+    },
+    "tags": {
+      "en": [
+        "<strong>GitHub Pages</strong>",
+        "<strong>Web Portfolio</strong>",
+        "<strong>Git & VS Code</strong>",
+        "<strong>Technical Teaching</strong>"
+      ],
+      "es": [
+        "<strong>GitHub Pages</strong>",
+        "<strong>Portafolio Web</strong>",
+        "<strong>Git y VS Code</strong>",
+        "<strong>Enseñanza Técnica</strong>"
+      ],
+      "zh": [
+        "<strong>GitHub Pages</strong>",
+        "<strong>个人作品集</strong>",
+        "<strong>Git 与 VS Code</strong>",
+        "<strong>技术教学</strong>"
+      ],
+      "ja": [
+        "<strong>GitHub Pages</strong>",
+        "<strong>Webポートフォリオ</strong>",
+        "<strong>Git & VS Code</strong>",
+        "<strong>技術教育</strong>"
+      ]
+    },
+    "start": null,
+    "finish": "2026-09-28",
+    "content": {
+      "problem": {
+        "en": "<p>Many engineering students and recent graduates possess exceptional technical skills but often lack a structured strategy to present their professional and academic background attractively to recruiters. Without a centralized digital web presence, standing out in a competitive job market becomes challenging.</p><p>Furthermore, version control and deployment tools like Git and GitHub Pages can feel intimidating for beginners stepping into front-end web development without guided instruction.</p>",
+        "zh": "<p>许多工程专业学生和应届毕业生拥有出色的技术能力，但往往缺乏结构化的策略来向招聘人员展示其职业和学术背景。如果没有集中的数字化网络展示，在竞争激烈的就业市场中脱颖而出将变得极具挑战性。</p><p>此外，对于没有得到指导而踏入前端网页开发的初学者来说，Git 和 GitHub Pages 等版本控制与部署工具往往令人望而生畏。</p>",
+        "ja": "<p>多くの工学部学生や新卒業生は優れた技術力を持ちながらも、自身の経歴や学歴をリクルーターに向けて魅力的に提示するための体系的な戦略を欠いていることがよくあります。集中化されたデジタル上の存在感がなければ、競争の激しい労働市場で目立つことは困難です。</p><p>さらに、ガイダンスなしでフロントエンド開発に踏み出す初心者にとって、GitやGitHub Pagesといったバージョン管理・デプロイツールは敷居が高く感じられることがあります。</p>",
+        "es": "<p>Muchos estudiantes de ingeniería y recién graduados poseen habilidades técnicas excepcionales, pero a menudo carecen de una estrategia estructurada para presentar su experiencia profesional y académica de manera atractiva para los reclutadores. Sin una presencia web digital centralizada, es difícil destacar en un mercado laboral altamente competitivo.</p><p>Además, las herramientas de control de versiones y despliegue como Git y GitHub Pages pueden parecer intimidantes para quienes se inician en el desarrollo web front-end sin una guía práctica.</p>"
+      },
+      "approach": {
+        "en": "<p>Designed and facilitated an interactive 90-minute live session via Google Meet structured to guide the audience step-by-step through portfolio creation. Began by breaking down the ideal taxonomy of a digital resume: categorizing projects, emphasizing achievements, and writing concise professional summaries.</p><p>Then, conducted a live coding demonstration using VS Code and Git, showing how to clone a pre-designed baseline repository, customize content structure, and deploy the website instantly and automatically via GitHub Pages.</p>",
+        "zh": "<p>通过 Google Meet 设计并主持了一场 90 分钟的互动直播课程，分步引导观众创建个人作品集。首先剖析数字简历的理想分类体系：如何对项目进行分类、突出成就并撰写简洁的职业总结。</p><p>随后，使用 VS Code 和 Git 进行了现场编码演示，展示了如何克隆预先设计的基础代码库、定制内容结构，并通过 GitHub Pages 自动免费部署网站。</p>",
+        "ja": "<p>Google Meetを通じて90分のインタラクティブなライブセッションを設計・ファシリテートし、ポートフォリオ作成の全プロセスを段階的にガイドしました。まず、デジタルレジュメの理想的な分類体系（プロジェクトの分類、成果の強調、簡潔なプロフェッショナルサマリーの書き方）を分解して説明しました。</p><p>次に、VS CodeとGitを使用したライブコーディングデモを行い、事前設計されたベースリポジトリのクローン方法、コンテンツ構造のカスタマイズ、そしてGitHub Pagesを介した自動かつ無料のウェブサイトデプロイ手順を実演しました。</p>",
+        "es": "<p>Diseñé y facilité una sesión práctica de 90 minutos a través de Google Meet estructurada para guiar paso a paso a la audiencia en la creación de su portafolio. Comencé desglosando la taxonomía ideal de un currículum digital: cómo categorizar proyectos, destacar logros y redactar resúmenes profesionales concisos.</p><p>Luego, conduje una demostración en vivo utilizando VS Code y Git, mostrando cómo clonar un repositorio base prediseñado, personalizar la estructura de contenido y desplegar el sitio web de forma gratuita y automática mediante GitHub Pages.</p>"
+      },
+      "outcome": {
+        "en": "<p>The workshop successfully empowered dozens of UTP engineering students and young professionals to take their first steps into web development and technical personal branding. Attendees concluded the session with an active repository and the capability to launch and maintain their own live portfolio online.</p><p>The initiative strengthened ties with the academic community and demonstrated the powerful impact of direct technical mentorship on the professional growth of future engineers.</p>",
+        "zh": "<p>该工作坊成功赋能数十名 UTP 工程专业学生和年轻专业人士，迈出了通往网页发展和技术个人品牌建设的第一步。与会者在会后拥有了一个活跃的代码库，并具备了在线部署和维护自己专属作品集的能力。</p><p>该倡议加强了与学术界的联系，并展示了直接的技术指导对未来工程师职业发展的强大影响力。</p>",
+        "ja": "<p>このワークショップは、UTPの工学部学生や若手プロフェッショナル数十名がWeb開発と技術的パーソナルブランディングへの第一歩を踏み出す力を首尾よく与えました。参加者はセッション終了時にアクティブなリポジトリを手に入れ、自身のポートフォリオをオンラインで公開・維持するスキルを身につけました。</p><p>この取り組みは学術コミュニティとの結びつきを強め、直接的な技術メンターシップが将来のエンジニアのキャリア成長に与える大きな影響力を実証しました。</p>",
+        "es": "<p>El taller empoderó con éxito a decenas de estudiantes y jóvenes profesionales de la UTP para dar sus primeros pasos en el desarrollo web y la marca personal técnica. Los asistentes concluyeron la sesión con un repositorio activo y la capacidad de desplegar su propio portafolio en línea.</p><p>La iniciativa fortaleció los lazos con la comunidad académica y demostró el impacto de la mentoría técnica directa en el crecimiento profesional de los futuros ingenieros.</p>"
+      },
+      "quote": {
+        "en": "An online portfolio isn't just a project showcase; it's the living proof of your evolution as an engineer.",
+        "zh": "在线作品集不仅仅是项目展示，更是你作为工程师不断成长的活生生证明。",
+        "ja": "オンラインポートフォリオは単なるプロジェクトのショーケースではなく、エンジニアとしての進化を示す生きた証拠です。",
+        "es": "Un portafolio en línea no es solo una vitrina de proyectos, es la prueba viva de tu evolución como ingeniero."
+      }
+    },
+    "institution": ["ieee-yp","utp"],
+    "branch": {
+      "en": "Technical Education & Mentorship Initiative",
+      "es": "Iniciativa de Educación y Mentoría Técnica",
+      "ja": "技術教育・メンターシップイニシアチブ",
+      "zh": "技术教育与指导倡议"
+    },
+    "visible":true
   }
 ]

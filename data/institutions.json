@@ -1,5 +1,357 @@
 [
   {
+    "id": "kyutech",
+    "name": {
+      "en": "Kyushu Institute of Technology",
+      "es": "Instituto Tecnológico de Kyushu",
+      "ja": "九州工業大学",
+      "zh": "九州工业大学"
+    },
+    "shortName": {
+      "en": "Kyutech",
+      "es": "Kyutech",
+      "ja": "九工大",
+      "zh": "Kyutech"
+    },
+    "type": {
+      "en": "University",
+      "es": "Universidad",
+      "ja": "大学",
+      "zh": "大学"
+    },
+    "logo": "images/Kyutech-Logo.svg",
+    "website": "https://www.kyutech.ac.jp",
+    "location": "iizuka",
+    "color": "#005BAC",
+    "description": {
+      "en": "A Japanese national university internationally recognized for engineering, robotics, artificial intelligence, space technology and advanced scientific research.",
+      "es": "Universidad nacional japonesa reconocida internacionalmente por su excelencia en ingeniería, robótica, inteligencia artificial, tecnología espacial e investigación científica avanzada.",
+      "ja": "工学、ロボティクス、人工知能、宇宙技術などの分野で世界的に高い評価を受ける日本の国立大学です。",
+      "zh": "日本著名国立大学，在工程、机器人、人工智能、航天技术及先进科研领域享有国际声誉。"
+    },
+    "summary": {
+      "en": "Kyushu Institute of Technology is one of Japan's leading engineering universities, known for combining academic excellence with practical innovation. Researchers and students develop technologies that contribute to robotics, semiconductor design, artificial intelligence and space exploration. The university collaborates with industry and research organizations around the world to solve real engineering challenges.",
+      "es": "El Instituto Tecnológico de Kyushu es una de las principales universidades de ingeniería de Japón, reconocida por combinar excelencia académica con innovación aplicada. Sus investigadores y estudiantes desarrollan tecnologías para robótica, diseño de semiconductores, inteligencia artificial y exploración espacial. La universidad mantiene una estrecha colaboración con empresas y centros de investigación internacionales.",
+      "ja": "九州工業大学は、日本を代表する工学系大学の一つであり、高度な研究と実践的なものづくりを両立しています。ロボット、半導体、人工知能、宇宙技術など幅広い分野で最先端の研究が行われています。産業界や海外研究機関との共同研究も盛んです。",
+      "zh": "九州工业大学是日本顶尖的工程类大学之一，以学术研究与实际创新并重而闻名。学校在机器人、半导体、人工智能和航天技术等领域开展前沿研究，并与世界各地的高校和企业保持广泛合作。"
+    },
+    "analogy": {
+      "en": "Think of Kyutech as a place where tomorrow's engineers build technologies that may shape the future of society.",
+      "es": "Puede imaginarse como un lugar donde los ingenieros del futuro desarrollan las tecnologías que transformarán la sociedad.",
+      "ja": "未来の社会を支える技術を次世代の技術者が生み出す研究拠点のような存在です。",
+      "zh": "可以把Kyutech看作培养未来工程师、创造下一代科技的重要创新基地。"
+    },
+    "active": true
+  },
+  {
+    "id": "Junction",
+    "name": {
+      "en": "Junction",
+      "es": "Junction",
+      "ja": "Junction",
+      "zh": "Junction"
+    },
+    "shortName": {
+      "en": "Junction",
+      "es": "Junction",
+      "ja": "Junction",
+      "zh": "Junction"
+    },
+    "type": {
+      "en": "Non-Profit Tech Community & Global Hackathon Organizer",
+      "es": "Comunidad Tecnológica Sin Fines de Lucro y Organizador Global de Hackathons",
+      "ja": "非営利テックコミュニティ・グローバルハッカソン主催者",
+      "zh": "非营利科技社区与全球黑客松组织者"
+    },
+    "logo": "images/Junction_Logo.png",
+    "website": "https://www.hackjunction.com/",
+    "location": "Espoo, Finland",
+    "color": "#050508",
+    "description": {
+      "en": "Junction is a leading non-profit tech community and global hackathon organizer headquartered in Espoo, Finland, born out of Aalto University and the vibrant Nordic startup ecosystem.",
+      "es": "Junction es una comunidad tecnológica sin fines de lucro líder y organizador global de hackathons con sede en Espoo, Finlandia, nacida de la Universidad Aalto y el vibrante ecosistema de startups nórdico.",
+      "ja": "Junctionは、フィンランドのエスポーに本社を置き、アールト大学や活気ある北欧のスタートアップエコシステムから生まれた、主要な非営利テックコミュニティおよびグローバルハッカソン主催者です。",
+      "zh": "Junction 是总部位于芬兰埃斯珀的领先非营利科技社区与全球黑客松组织者，孕育自阿尔托大学及充满活力的北欧初创企业生态系统。"
+    },
+    "summary": {
+      "en": "Started in 2015 by students and recent graduates from Aalto University, Junction has grown into one of the largest hackathon organizers in the world. Operating under the Startup Foundation umbrella alongside sister companies like Slush, Junction organizes global events and massive flagship tech gatherings, connecting builders with cutting-edge tools to foster an inclusive, innovation-driven tech ecosystem.",
+      "es": "Fundada en 2015 por estudiantes y recién graduados de la Universidad Aalto, Junction se ha convertido en uno de los organizadores de hackathons más grandes del mundo. Operando bajo el paraguas de Startup Foundation junto con empresas hermanas como Slush, Junction organiza eventos globales y masivas reuniones tecnológicas emblemáticas, conectando a creadores con herramientas de vanguardia para fomentar un ecosistema tecnológico inclusivo e impulsado por la innovación.",
+      "ja": "アールト大学の学生や新卒業生によって2015年に開始されたJunctionは、世界最大級のハッカソン主催者へと成長しました。Slushなどの姉妹企業と共にStartup Foundationの傘下で運営されており、Junctionはグローバルイベントや大規模なフラグシップテック集会を主催し、ビルダーと最先端のツールを結びつけて包括的でイノベーション主導のテックエコシステムを育んでいます。",
+      "zh": "Junction 由阿尔托大学的学生和应届毕业生于 2015 年创立，现已发展成为全球最大的黑客松组织者之一。在 Startup Foundation 的伞下与 Slush 等兄弟公司共同运营，Junction 主办全球活动及大规模的旗舰科技盛会，将开发者与尖端工具联系起来，以培育包容且以创新驱动的科技生态系统。"
+    },
+    "analogy": {
+      "en": "Think of Junction as a high-energy crucible where global innovators, developers, and top-tier companies collide to rapidly prototype the future of technology under intense, collaborative pressure.",
+      "es": "Puede imaginarse como un crisol de alta energía donde innovadores globales, desarrolladores y empresas de primer nivel convergen para prototipar rápidamente el futuro de la tecnología bajo una intensa presión colaborativa.",
+      "ja": "Junctionとは、世界中のイノベーター、開発者、トップ企業が集結し、強烈で協調的なプレッシャーの中で未来のテクノロジーを迅速にプロトタイピングする、高エネルギーのるつぼのような場所です。",
+      "zh": "可以把 Junction 看作是一个高能量的熔炉，全球创新者、开发者与顶级企业在此汇聚，在紧张的协作压力下快速构建未来科技的原型。"
+    },
+    "active": true
+  },
+  {
+    "id": "jasm",
+    "name": {
+      "en": "Japan Advanced Semiconductor Manufacturing",
+      "es": "Fabricación Avanzada de Semiconductores de Japón",
+      "ja": "日本先進半導体製造",
+      "zh": "日本先进半导体制造"
+    },
+    "shortName": {
+      "en": "JASM",
+      "es": "JASM",
+      "ja": "JASM",
+      "zh": "JASM"
+    },
+    "type": {
+      "en": "Semiconductor Foundry Joint Venture",
+      "es": "Empresa Conjunta de Fundición de Semiconductores",
+      "ja": "半導体ファウンドリ合弁会社",
+      "zh": "半导体晶圆代工合资企业"
+    },
+    "logo": "images/JASM_logo.webp",
+    "website": "https://www.tsmc.com/static/japanese/careers/jasm/index.html",
+    "location": "kikuyo-kumamoto-japan",
+    "color": "#002B49",
+    "description": {
+      "en": "Japan Advanced Semiconductor Manufacturing (JASM) is a joint venture spearheaded by TSMC, Sony Semiconductor Solutions, and Denso, established to operate a state-of-the-art semiconductor foundry in Kumamoto, Japan.",
+      "es": "Japan Advanced Semiconductor Manufacturing (JASM) es una empresa conjunta liderada por TSMC, Sony Semiconductor Solutions y Denso, establecida para operar una fundición de semiconductores de vanguardia en Kumamoto, Japón.",
+      "ja": "日本先進半導体製造（JASM）は、TSMC、ソニーセミコンダクタソリューションズ、デンソーが主導し、熊本県に最先端の半導体ファウンドリを運営するために設立された合弁会社です。",
+      "zh": "日本先进半导体制造（JASM）是由台积电、索尼半导体解决方案公司以及电装公司共同主导设立的合资企业，旨在运营位于日本熊本县的先进半导体晶圆厂。"
+    },
+    "summary": {
+      "en": "Established as a strategic initiative to secure a resilient regional microelectronics supply chain, JASM leverages TSMC's world-class foundry expertise, advanced logic nodes, and specialty process technologies. The organization plays a vital role in revitalizing Japan's semiconductor ecosystem by scaling production for automotive, industrial, and consumer applications while fostering elite engineering talent.",
+      "es": "Establecida como una iniciativa estratégica para asegurar una cadena de suministro regional resiliente, JASM aprovecha la experiencia en fundición de clase mundial de TSMC, nodos lógicos avanzados y tecnologías de procesos especiales. Desempeña un papel vital en la revitalización del ecosistema de semiconductores de Japón al escalar la producción para aplicaciones automotrices, industriales y de consumo, al tiempo que fomenta talento de ingeniería de élite.",
+      "ja": "地域の強靭なマイクロエレクトロニクス供給網を確保するための戦略的拠点として設立されたJASMは、TSMCの世界最高水準のファウンドリ技術、先端ロジックノード、および特殊プロセス技術を活用しています。自動車、産業機器、民生用アプリケーション向けに生産規模を拡大し、優秀なエンジニアリング人材を育成することで、日本の半導体エコシステムの活性化に重要な役割を果たしています。",
+      "zh": "作为确保区域微电子供应链韧性的战略举措，JASM依托台积电世界一流的晶圆代工专长、先进逻辑节点及特殊工艺技术。通过扩大汽车、工业及消费电子领域的生产规模并培养精英工程人才，该企业在重振日本半导体生态系统中发挥着至关重要的作用。"
+    },
+    "analogy": {
+      "en": "Think of JASM as a high-precision manufacturing powerhouse turning nanoscale silicon design into the physical foundation of modern technological infrastructure.",
+      "es": "Puede imaginarse como una central de fabricación de alta precisión que convierte el diseño de silicio a nanoescala en la base física de la infraestructura tecnológica moderna.",
+      "ja": "ナノスケールのシリコン設計を現代のテクノロジーインフラストラクチャの物理的基盤へと変える、超高精度製造の中枢のような存在です。",
+      "zh": "可以把JASM看作是将纳米级硅片设计转化为现代技术基础设施物理基石的高精度制造核心。"
+    },
+    "active": true
+  },
+  {
+    "id": "kar",
+    "name": {
+      "en": "Korea AI Robot Association",
+      "es": "Asociación Coreana de Robots e Inteligencia Artificial",
+      "ja": "韓国AIロボット協会",
+      "zh": "韩国人工智能机器人协会"
+    },
+    "shortName": {
+      "en": "KAR",
+      "es": "KAR",
+      "ja": "KAR",
+      "zh": "KAR"
+    },
+    "type": {
+      "en": "Professional Association",
+      "es": "Asociación Profesional",
+      "ja": "専門団体",
+      "zh": "专业协会"
+    },
+    "logo": "images/kar-logo.png",
+    "website": "https://korearobot.or.kr",
+    "location": "seoul-south-korea",
+    "color": "#004EA2",
+    "description": {
+      "en": "The Korea AI Robot Association promotes the advancement of robotics, artificial intelligence, automation technologies, and industrial innovation through collaboration between academia, industry, and government.",
+      "es": "La Asociación Coreana de Robots e Inteligencia Artificial impulsa el desarrollo de la robótica, la inteligencia artificial, la automatización y la innovación industrial mediante la colaboración entre la academia, la industria y el gobierno.",
+      "ja": "韓国AIロボット協会は、産学官の連携を通じてロボティクス、人工知能、自動化技術、産業イノベーションの発展を推進しています。",
+      "zh": "韩国人工智能机器人协会致力于推动机器人、人工智能、自动化及产业创新的发展，并促进产学研合作。"
+    },
+    "summary": {
+      "en": "KAR serves as one of South Korea's leading organizations supporting robotics research, industrial cooperation, engineering education, and international events. It works with universities, companies, and public institutions to strengthen Korea's competitiveness in intelligent robotics and advanced manufacturing technologies.",
+      "es": "KAR es una de las principales organizaciones de Corea del Sur dedicadas al fortalecimiento de la investigación en robótica, la cooperación industrial, la formación de ingenieros y la organización de eventos internacionales. Colabora con universidades, empresas e instituciones públicas para impulsar la competitividad tecnológica del país.",
+      "ja": "韓国を代表するロボティクス関連団体として、研究開発、産業連携、人材育成、国際イベントを支援しています。大学、企業、政府機関と連携し、知能ロボット分野の国際競争力向上に貢献しています。",
+      "zh": "KAR是韩国机器人领域的重要专业组织，与高校、企业及政府合作，推动机器人研发、工程教育、产业合作及国际交流，提升韩国在智能机器人领域的全球竞争力。"
+    },
+    "analogy": {
+      "en": "Think of KAR as a national hub connecting researchers, engineers, companies, and educators working together to shape the future of intelligent robotics.",
+      "es": "Puede imaginarse como el punto de encuentro nacional donde investigadores, ingenieros, empresas y educadores colaboran para construir el futuro de la robótica inteligente.",
+      "ja": "ロボット研究者、企業、教育機関を結ぶ韓国の中核的なネットワークと考えることができます。",
+      "zh": "可以把KAR看作连接韩国机器人研究人员、企业和教育机构的重要枢纽，共同推动智能机器人发展。"
+    },
+    "active": true
+  },
+  {
+    "id": "global-unichip-japan",
+    "name": {
+      "en": "Global Unichip Japan",
+      "es": "Global Unichip Japón",
+      "ja": "グローバルユニチップ・ジャパン",
+      "zh": "创意电子日本公司"
+    },
+    "shortName": {
+      "en": "GUC Japan",
+      "es": "GUC Japón",
+      "ja": "GUC Japan",
+      "zh": "GUC日本"
+    },
+    "type": {
+      "en": "Semiconductor Company",
+      "es": "Empresa de Semiconductores",
+      "ja": "半導体企業",
+      "zh": "半导体企业"
+    },
+    "logo": "images/GUC-logo.SVG",
+    "website": "https://www.guc-asic.com",
+    "location": "yokohama-japan",
+    "color": "#1E4E8C",
+    "description": {
+      "en": "Global Unichip Japan provides advanced ASIC design services and semiconductor solutions, supporting customers in developing high-performance integrated circuits for artificial intelligence, networking, automotive, and high-performance computing applications.",
+      "es": "Global Unichip Japón ofrece servicios avanzados de diseño ASIC y soluciones de semiconductores para el desarrollo de circuitos integrados destinados a inteligencia artificial, redes, automoción y computación de alto rendimiento.",
+      "ja": "グローバルユニチップ・ジャパンは、AI、ネットワーク、自動車、高性能コンピューティング向けのASIC設計および半導体ソリューションを提供しています。",
+      "zh": "创意电子日本公司提供先进ASIC设计服务和半导体解决方案，广泛应用于人工智能、网络通信、汽车电子及高性能计算。"
+    },
+    "summary": {
+      "en": "As the Japanese branch of Global Unichip Corp., GUC Japan collaborates with leading semiconductor manufacturers and technology companies to deliver custom silicon solutions. The company bridges advanced chip design with world-class manufacturing, enabling next-generation electronic products.",
+      "es": "Como filial japonesa de Global Unichip Corp., GUC Japón colabora con fabricantes líderes de semiconductores y empresas tecnológicas para desarrollar soluciones ASIC personalizadas que hacen posible la próxima generación de productos electrónicos.",
+      "ja": "Global Unichip Corp.の日本法人として、世界有数の半導体メーカーやテクノロジー企業と連携し、高性能ASICの設計から量産までを支援しています。",
+      "zh": "作为Global Unichip Corp.的日本子公司，GUC Japan与全球领先半导体企业合作，为客户提供从芯片设计到量产的一站式ASIC解决方案。"
+    },
+    "analogy": {
+      "en": "Think of GUC Japan as an architectural firm for custom computer chips, transforming complex ideas into silicon ready for manufacturing.",
+      "es": "Puede imaginarse como un estudio de arquitectura especializado en diseñar chips personalizados para convertir ideas complejas en circuitos integrados reales.",
+      "ja": "オーダーメイド半導体を設計する『チップ設計の建築事務所』のような存在です。",
+      "zh": "可以把GUC Japan看作一家专门设计定制芯片的建筑事务所，将复杂构想变成真正的硅芯片。"
+    },
+    "active": true
+  },
+  {
+    "id": "motie-korea",
+    "name": {
+      "en": "Ministry of Trade, Industry and Energy",
+      "es": "Ministerio de Comercio, Industria y Energía",
+      "ja": "大韓民国 産業通商資源部",
+      "zh": "韩国产业通商资源部"
+    },
+    "shortName": {
+      "en": "MOTIE",
+      "es": "MOTIE",
+      "ja": "MOTIE",
+      "zh": "MOTIE"
+    },
+    "type": {
+      "en": "Government Ministry",
+      "es": "Ministerio Gubernamental",
+      "ja": "政府機関",
+      "zh": "政府部门"
+    },
+    "logo": "images/motie-logo.jpg",
+    "website": "https://www.motie.go.kr",
+    "location": "sejong-south-korea",
+    "color": "#003E7E",
+    "description": {
+      "en": "The Ministry of Trade, Industry and Energy (MOTIE) is the government ministry of the Republic of Korea responsible for national industrial policy, international trade, energy strategy, manufacturing competitiveness, and technological innovation.",
+      "es": "El Ministerio de Comercio, Industria y Energía (MOTIE) es la entidad gubernamental de la República de Corea responsable de las políticas industriales, el comercio internacional, la estrategia energética, la competitividad manufacturera y la innovación tecnológica.",
+      "ja": "産業通商資源部（MOTIE）は、大韓民国政府において産業政策、国際貿易、エネルギー政策、製造業の競争力強化、技術革新を担当する中央行政機関です。",
+      "zh": "韩国产业通商资源部（MOTIE）是韩国政府负责产业政策、国际贸易、能源战略、制造业竞争力及科技创新的中央行政机构。"
+    },
+    "summary": {
+      "en": "MOTIE develops policies that strengthen South Korea's economy through industrial growth, advanced manufacturing, international commerce, energy security, and emerging technologies. The ministry works closely with research institutions, universities, and private industry to promote innovation and global competitiveness in sectors including semiconductors, robotics, artificial intelligence, renewable energy, and advanced mobility.",
+      "es": "MOTIE desarrolla políticas destinadas a fortalecer la economía de Corea del Sur mediante el crecimiento industrial, la manufactura avanzada, el comercio internacional, la seguridad energética y las tecnologías emergentes. Colabora con universidades, centros de investigación y empresas para impulsar la innovación y la competitividad internacional en sectores como semiconductores, robótica, inteligencia artificial, energías renovables y movilidad avanzada.",
+      "ja": "MOTIEは、先端製造業、国際貿易、エネルギー安全保障、新興技術を通じて韓国経済の発展を推進しています。半導体、ロボティクス、AI、再生可能エネルギー、次世代モビリティなどの分野で、大学、研究機関、産業界との連携を積極的に進めています。",
+      "zh": "MOTIE通过推动先进制造业、国际贸易、能源安全及新兴产业政策促进韩国经济发展，并与高校、科研机构及企业合作，推动半导体、机器人、人工智能、可再生能源及未来交通等领域的国际竞争力。"
+    },
+    "analogy": {
+      "en": "Think of MOTIE as the organization that helps design the economic and technological roadmap guiding South Korea's industrial future.",
+      "es": "Puede imaginarse como la institución que diseña la hoja de ruta económica y tecnológica que impulsa el futuro industrial de Corea del Sur.",
+      "ja": "韓国の産業・技術・エネルギー政策全体の方向性を設計する司令塔のような存在です。",
+      "zh": "可以把MOTIE看作规划韩国未来产业、科技与能源发展方向的核心政府机构。"
+    },
+    "active": true
+  },
+  {
+    "id": "mext",
+    "name": {
+      "en": "Ministry of Education, Culture, Sports, Science and Technology, Japan",
+      "es": "Ministerio de Educación, Cultura, Deportes, Ciencia y Tecnología de Japón",
+      "ja": "文部科学省",
+      "zh": "日本文部科学省"
+    },
+    "shortName": {
+      "en": "MEXT",
+      "es": "MEXT",
+      "ja": "文科省",
+      "zh": "文部科学省 (MEXT)"
+    },
+    "type": {
+      "en": "Japanese Government Ministry",
+      "es": "Ministerio del Gobierno Japonés",
+      "ja": "日本政府官庁",
+      "zh": "日本政府部门"
+    },
+    "logo": "images/mext-logo.png",
+    "website": "https://www.mext.go.jp/en/",
+    "location": "Tokyo, Japan",
+    "color": "#002B49",
+    "description": {
+      "en": "The Japanese government ministry responsible for formulating policies and advancing initiatives related to education, science, technology, culture, and sports.",
+      "es": "El ministerio del gobierno japonés responsable de formular políticas y promover iniciativas relacionadas con la educación, la ciencia, la tecnología, la cultura y los deportes.",
+      "ja": "教育、科学技術、学術、文化、スポーツの振興を図るための施策を総合的に推進する日本政府の行政機関です。",
+      "zh": "负责制定政策并推进教育、科学技术、学术、文化和体育相关事业的日本政府行政机关。"
+    },
+    "summary": {
+      "en": "MEXT plays a foundational role in shaping Japan's intellectual and scientific landscape by funding cutting-edge academic research, supporting international student scholarship programs, and standardizing national education curricula. Through targeted investments in science and technology, the ministry fosters innovation and global academic collaboration.",
+      "es": "MEXT desempeña un papel fundamental en la configuración del panorama intelectual y científico de Japón mediante el financiamiento de investigación académica de vanguardia, el apoyo a programas de becas para estudiantes internacionales y la estandarización de los planes de estudio nacionales.",
+      "ja": "文部科学省は、最先端の学術研究への資金提供、留学生奨学金プログラムの支援、国家教育カリキュラムの標準化を通じて、日本の知的分野および科学的景観の形成において基礎的な役割を果たしています。",
+      "zh": "文部科学省通过资助前沿学术研究、支持国际学生奖学金项目以及规范国家教育课程，在塑造日本的知识与科学格局方面发挥着基础性作用。"
+    },
+    "analogy": {
+      "en": "Think of MEXT as the national architect of Japan's future, laying the educational and scientific bedrock that empowers generations of researchers and innovators.",
+      "es": "Puede imaginarse como el arquitecto nacional del futuro de Japón, sentando las bases educativas y científicas que potencian a generaciones de investigadores e innovadores.",
+      "ja": "日本の未来の国家建築家として、世代を超えた研究者やイノベーターを支える教育・科学的基盤を築く存在です。",
+      "zh": "可以把文部科学省看作是日本未来的国家规划师，为一代又一代的研究人员和创新者奠定教育与科学的基石。"
+    },
+    "active": true
+  },
+  {
+    "id": "ieee-yp",
+    "name": {
+      "en": "IEEE Young Professionals",
+      "es": "IEEE Young Professionals",
+      "ja": "IEEE Young Professionals",
+      "zh": "IEEE 青年专业人员协会"
+    },
+    "shortName": {
+      "en": "IEEE YP",
+      "es": "IEEE YP",
+      "ja": "IEEE YP",
+      "zh": "IEEE YP"
+    },
+    "type": {
+      "en": "Global Professional Organization & Community",
+      "es": "Organización y Comunidad Profesional Global",
+      "ja": "世界的プロフェッショナル組織・コミュニティ",
+      "zh": "全球专业组织与社区"
+    },
+    "logo": "images/IEEE-yp.jpg",
+    "website": "https://yp.ieee.org/",
+    "location": "global",
+    "color": "#00629B",
+    "description": {
+      "en": "An international community of IEEE members and volunteers who have graduated from their first professional or academic degree within the past 15 years, fostering professional growth and innovation.",
+      "es": "Una comunidad internacional de miembros y voluntarios de IEEE graduados en los últimos 15 años que fomenta el crecimiento profesional y la innovación tecnológica.",
+      "ja": "過去15年以内に最初の学位を取得したIEEEメンバーとボランティアによる国際的なコミュニティであり、プロフェッショナルとしての成長とイノベーションを促進します。",
+      "zh": "一个由在过去 15 年内获得首个专业学位的 IEEE 成员和志愿者组成的国际社区，致力于促进职业成长与技术创新。"
+    },
+    "summary": {
+      "en": "IEEE Young Professionals is a vibrant global network designed to support the transition of students and early-career professionals into leaders of the engineering and technology fields. Through local and international programs, workshops, and networking opportunities, the organization bridges academia with industry, empowering young innovators to tackle technical and societal challenges.",
+      "es": "IEEE Young Professionals es una vibrante red global diseñada para apoyar la transición de estudiantes y profesionales en etapas tempranas de su carrera hacia el liderazgo en ingeniería y tecnología. A través de programas locales e internacionales, talleres y oportunidades de networking, la organización conecta la academia con la industria, empoderando a los jóvenes innovadores.",
+      "ja": "IEEE Young Professionalsは、学生やキャリア初期のプロフェッショナルがエンジニアリングやテクノロジー分野のリーダーへと成長できるよう支援するために設計された、活気あるグローバルネットワークです。国内外のプログラムやワークショップを通じて、アカデミアと産業界を結びつけています。",
+      "zh": "IEEE Young Professionals 是一个充满活力的全球网络，旨在支持学生和职业生涯早期的专业人士成为工程和技术领域的领导者。通过本地和国际项目、工作坊以及社交机会，该组织将学术界与工业界紧密联系在一起，赋能年轻创新者应对技术与社会挑战。"
+    },
+    "analogy": {
+      "en": "Think of IEEE Young Professionals as a launching pad for early-career engineers to connect, collaborate, and accelerate their impact on the global technology landscape.",
+      "es": "Puede imaginarse como una plataforma de lanzamiento para ingenieros en etapas iniciales que buscan conectar, colaborar y acelerar su impacto en el panorama tecnológico global.",
+      "ja": "キャリア初期のエンジニアが繋がり、協力し合い、世界のテクノロジー業界への影響力を加速させるための発射台のような存在です。",
+      "zh": "可以把 IEEE Young Professionals 看作是青年工程师连接、协作并加速其在全球科技领域产生影响的腾飞平台。"
+    },
+    "active": true
+  },
+  {
     "id": "ieee-cass",
     "name": {
       "en": "IEEE Circuits and Systems Society",
@@ -128,50 +480,6 @@
       "es": "Puede compararse con la principal escuela nacional de ingeniería de Panamá, donde se forman los futuros innovadores del país.",
       "ja": "パナマにおける工学教育と技術革新の中核を担う大学と考えると分かりやすいでしょう。",
       "zh": "可以把UTP看作巴拿马培养未来工程师和科技创新人才的核心大学。"
-    },
-    "active": true
-  },
-  {
-    "id": "kyutech",
-    "name": {
-      "en": "Kyushu Institute of Technology",
-      "es": "Instituto Tecnológico de Kyushu",
-      "ja": "九州工業大学",
-      "zh": "九州工业大学"
-    },
-    "shortName": {
-      "en": "Kyutech",
-      "es": "Kyutech",
-      "ja": "九工大",
-      "zh": "Kyutech"
-    },
-    "type": {
-      "en": "University",
-      "es": "Universidad",
-      "ja": "大学",
-      "zh": "大学"
-    },
-    "logo": "images/Kyutech-Logo.svg",
-    "website": "https://www.kyutech.ac.jp",
-    "location": "iizuka",
-    "color": "#005BAC",
-    "description": {
-      "en": "A Japanese national university internationally recognized for engineering, robotics, artificial intelligence, space technology and advanced scientific research.",
-      "es": "Universidad nacional japonesa reconocida internacionalmente por su excelencia en ingeniería, robótica, inteligencia artificial, tecnología espacial e investigación científica avanzada.",
-      "ja": "工学、ロボティクス、人工知能、宇宙技術などの分野で世界的に高い評価を受ける日本の国立大学です。",
-      "zh": "日本著名国立大学，在工程、机器人、人工智能、航天技术及先进科研领域享有国际声誉。"
-    },
-    "summary": {
-      "en": "Kyushu Institute of Technology is one of Japan's leading engineering universities, known for combining academic excellence with practical innovation. Researchers and students develop technologies that contribute to robotics, semiconductor design, artificial intelligence and space exploration. The university collaborates with industry and research organizations around the world to solve real engineering challenges.",
-      "es": "El Instituto Tecnológico de Kyushu es una de las principales universidades de ingeniería de Japón, reconocida por combinar excelencia académica con innovación aplicada. Sus investigadores y estudiantes desarrollan tecnologías para robótica, diseño de semiconductores, inteligencia artificial y exploración espacial. La universidad mantiene una estrecha colaboración con empresas y centros de investigación internacionales.",
-      "ja": "九州工業大学は、日本を代表する工学系大学の一つであり、高度な研究と実践的なものづくりを両立しています。ロボット、半導体、人工知能、宇宙技術など幅広い分野で最先端の研究が行われています。産業界や海外研究機関との共同研究も盛んです。",
-      "zh": "九州工业大学是日本顶尖的工程类大学之一，以学术研究与实际创新并重而闻名。学校在机器人、半导体、人工智能和航天技术等领域开展前沿研究，并与世界各地的高校和企业保持广泛合作。"
-    },
-    "analogy": {
-      "en": "Think of Kyutech as a place where tomorrow's engineers build technologies that may shape the future of society.",
-      "es": "Puede imaginarse como un lugar donde los ingenieros del futuro desarrollan las tecnologías que transformarán la sociedad.",
-      "ja": "未来の社会を支える技術を次世代の技術者が生み出す研究拠点のような存在です。",
-      "zh": "可以把Kyutech看作培养未来工程师、创造下一代科技的重要创新基地。"
     },
     "active": true
   },
@@ -440,50 +748,6 @@
     "active": true
   },
   {
-    "id": "global-unichip-japan",
-    "name": {
-      "en": "Global Unichip Japan",
-      "es": "Global Unichip Japón",
-      "ja": "グローバルユニチップ・ジャパン",
-      "zh": "创意电子日本公司"
-    },
-    "shortName": {
-      "en": "GUC Japan",
-      "es": "GUC Japón",
-      "ja": "GUC Japan",
-      "zh": "GUC日本"
-    },
-    "type": {
-      "en": "Semiconductor Company",
-      "es": "Empresa de Semiconductores",
-      "ja": "半導体企業",
-      "zh": "半导体企业"
-    },
-    "logo": "images/GUC-logo.SVG",
-    "website": "https://www.guc-asic.com",
-    "location": "yokohama-japan",
-    "color": "#1E4E8C",
-    "description": {
-      "en": "Global Unichip Japan provides advanced ASIC design services and semiconductor solutions, supporting customers in developing high-performance integrated circuits for artificial intelligence, networking, automotive, and high-performance computing applications.",
-      "es": "Global Unichip Japón ofrece servicios avanzados de diseño ASIC y soluciones de semiconductores para el desarrollo de circuitos integrados destinados a inteligencia artificial, redes, automoción y computación de alto rendimiento.",
-      "ja": "グローバルユニチップ・ジャパンは、AI、ネットワーク、自動車、高性能コンピューティング向けのASIC設計および半導体ソリューションを提供しています。",
-      "zh": "创意电子日本公司提供先进ASIC设计服务和半导体解决方案，广泛应用于人工智能、网络通信、汽车电子及高性能计算。"
-    },
-    "summary": {
-      "en": "As the Japanese branch of Global Unichip Corp., GUC Japan collaborates with leading semiconductor manufacturers and technology companies to deliver custom silicon solutions. The company bridges advanced chip design with world-class manufacturing, enabling next-generation electronic products.",
-      "es": "Como filial japonesa de Global Unichip Corp., GUC Japón colabora con fabricantes líderes de semiconductores y empresas tecnológicas para desarrollar soluciones ASIC personalizadas que hacen posible la próxima generación de productos electrónicos.",
-      "ja": "Global Unichip Corp.の日本法人として、世界有数の半導体メーカーやテクノロジー企業と連携し、高性能ASICの設計から量産までを支援しています。",
-      "zh": "作为Global Unichip Corp.的日本子公司，GUC Japan与全球领先半导体企业合作，为客户提供从芯片设计到量产的一站式ASIC解决方案。"
-    },
-    "analogy": {
-      "en": "Think of GUC Japan as an architectural firm for custom computer chips, transforming complex ideas into silicon ready for manufacturing.",
-      "es": "Puede imaginarse como un estudio de arquitectura especializado en diseñar chips personalizados para convertir ideas complejas en circuitos integrados reales.",
-      "ja": "オーダーメイド半導体を設計する『チップ設計の建築事務所』のような存在です。",
-      "zh": "可以把GUC Japan看作一家专门设计定制芯片的建筑事务所，将复杂构想变成真正的硅芯片。"
-    },
-    "active": true
-  },
-  {
     "id": "huawei",
     "name": {
       "en": "Huawei",
@@ -570,97 +834,9 @@
       "zh": "可以把IEEE CSS看作是研究如何让机器人、车辆和复杂系统稳定、智能运行的国际专家社区。"
     },
     "active": true
-  },  
-  {
-    "id": "kar",
-    "name": {
-      "en": "Korea AI Robot Association",
-      "es": "Asociación Coreana de Robots e Inteligencia Artificial",
-      "ja": "韓国AIロボット協会",
-      "zh": "韩国人工智能机器人协会"
-    },
-    "shortName": {
-      "en": "KAR",
-      "es": "KAR",
-      "ja": "KAR",
-      "zh": "KAR"
-    },
-    "type": {
-      "en": "Professional Association",
-      "es": "Asociación Profesional",
-      "ja": "専門団体",
-      "zh": "专业协会"
-    },
-    "logo": "images/kar-logo.png",
-    "website": "https://korearobot.or.kr",
-    "location": "seoul-south-korea",
-    "color": "#004EA2",
-    "description": {
-      "en": "The Korea AI Robot Association promotes the advancement of robotics, artificial intelligence, automation technologies, and industrial innovation through collaboration between academia, industry, and government.",
-      "es": "La Asociación Coreana de Robots e Inteligencia Artificial impulsa el desarrollo de la robótica, la inteligencia artificial, la automatización y la innovación industrial mediante la colaboración entre la academia, la industria y el gobierno.",
-      "ja": "韓国AIロボット協会は、産学官の連携を通じてロボティクス、人工知能、自動化技術、産業イノベーションの発展を推進しています。",
-      "zh": "韩国人工智能机器人协会致力于推动机器人、人工智能、自动化及产业创新的发展，并促进产学研合作。"
-    },
-    "summary": {
-      "en": "KAR serves as one of South Korea's leading organizations supporting robotics research, industrial cooperation, engineering education, and international events. It works with universities, companies, and public institutions to strengthen Korea's competitiveness in intelligent robotics and advanced manufacturing technologies.",
-      "es": "KAR es una de las principales organizaciones de Corea del Sur dedicadas al fortalecimiento de la investigación en robótica, la cooperación industrial, la formación de ingenieros y la organización de eventos internacionales. Colabora con universidades, empresas e instituciones públicas para impulsar la competitividad tecnológica del país.",
-      "ja": "韓国を代表するロボティクス関連団体として、研究開発、産業連携、人材育成、国際イベントを支援しています。大学、企業、政府機関と連携し、知能ロボット分野の国際競争力向上に貢献しています。",
-      "zh": "KAR是韩国机器人领域的重要专业组织，与高校、企业及政府合作，推动机器人研发、工程教育、产业合作及国际交流，提升韩国在智能机器人领域的全球竞争力。"
-    },
-    "analogy": {
-      "en": "Think of KAR as a national hub connecting researchers, engineers, companies, and educators working together to shape the future of intelligent robotics.",
-      "es": "Puede imaginarse como el punto de encuentro nacional donde investigadores, ingenieros, empresas y educadores colaboran para construir el futuro de la robótica inteligente.",
-      "ja": "ロボット研究者、企業、教育機関を結ぶ韓国の中核的なネットワークと考えることができます。",
-      "zh": "可以把KAR看作连接韩国机器人研究人员、企业和教育机构的重要枢纽，共同推动智能机器人发展。"
-    },
-    "active": true
   },
   {
-    "id": "motie-korea",
-    "name": {
-      "en": "Ministry of Trade, Industry and Energy",
-      "es": "Ministerio de Comercio, Industria y Energía",
-      "ja": "大韓民国 産業通商資源部",
-      "zh": "韩国产业通商资源部"
-    },
-    "shortName": {
-      "en": "MOTIE",
-      "es": "MOTIE",
-      "ja": "MOTIE",
-      "zh": "MOTIE"
-    },
-    "type": {
-      "en": "Government Ministry",
-      "es": "Ministerio Gubernamental",
-      "ja": "政府機関",
-      "zh": "政府部门"
-    },
-    "logo": "images/motie-logo.jpg",
-    "website": "https://www.motie.go.kr",
-    "location": "sejong-south-korea",
-    "color": "#003E7E",
-    "description": {
-      "en": "The Ministry of Trade, Industry and Energy (MOTIE) is the government ministry of the Republic of Korea responsible for national industrial policy, international trade, energy strategy, manufacturing competitiveness, and technological innovation.",
-      "es": "El Ministerio de Comercio, Industria y Energía (MOTIE) es la entidad gubernamental de la República de Corea responsable de las políticas industriales, el comercio internacional, la estrategia energética, la competitividad manufacturera y la innovación tecnológica.",
-      "ja": "産業通商資源部（MOTIE）は、大韓民国政府において産業政策、国際貿易、エネルギー政策、製造業の競争力強化、技術革新を担当する中央行政機関です。",
-      "zh": "韩国产业通商资源部（MOTIE）是韩国政府负责产业政策、国际贸易、能源战略、制造业竞争力及科技创新的中央行政机构。"
-    },
-    "summary": {
-      "en": "MOTIE develops policies that strengthen South Korea's economy through industrial growth, advanced manufacturing, international commerce, energy security, and emerging technologies. The ministry works closely with research institutions, universities, and private industry to promote innovation and global competitiveness in sectors including semiconductors, robotics, artificial intelligence, renewable energy, and advanced mobility.",
-      "es": "MOTIE desarrolla políticas destinadas a fortalecer la economía de Corea del Sur mediante el crecimiento industrial, la manufactura avanzada, el comercio internacional, la seguridad energética y las tecnologías emergentes. Colabora con universidades, centros de investigación y empresas para impulsar la innovación y la competitividad internacional en sectores como semiconductores, robótica, inteligencia artificial, energías renovables y movilidad avanzada.",
-      "ja": "MOTIEは、先端製造業、国際貿易、エネルギー安全保障、新興技術を通じて韓国経済の発展を推進しています。半導体、ロボティクス、AI、再生可能エネルギー、次世代モビリティなどの分野で、大学、研究機関、産業界との連携を積極的に進めています。",
-      "zh": "MOTIE通过推动先进制造业、国际贸易、能源安全及新兴产业政策促进韩国经济发展，并与高校、科研机构及企业合作，推动半导体、机器人、人工智能、可再生能源及未来交通等领域的国际竞争力。"
-    },
-    "analogy": {
-      "en": "Think of MOTIE as the organization that helps design the economic and technological roadmap guiding South Korea's industrial future.",
-      "es": "Puede imaginarse como la institución que diseña la hoja de ruta económica y tecnológica que impulsa el futuro industrial de Corea del Sur.",
-      "ja": "韓国の産業・技術・エネルギー政策全体の方向性を設計する司令塔のような存在です。",
-      "zh": "可以把MOTIE看作规划韩国未来产业、科技与能源发展方向的核心政府机构。"
-    },
-    "active": true
-  },
-  {
-    "id": "minsa-costa-rica",
+    "id": "minsa",
     "name": {
       "en": "Ministry of Health",
       "es": "Ministerio de Salud",
@@ -748,50 +924,6 @@
     "active": true
   },
   {
-    "id": "jasm",
-    "name": {
-      "en": "Japan Advanced Semiconductor Manufacturing",
-      "es": "Fabricación Avanzada de Semiconductores de Japón",
-      "ja": "日本先進半導体製造",
-      "zh": "日本先进半导体制造"
-    },
-    "shortName": {
-      "en": "JASM",
-      "es": "JASM",
-      "ja": "JASM",
-      "zh": "JASM"
-    },
-    "type": {
-      "en": "Semiconductor Foundry Joint Venture",
-      "es": "Empresa Conjunta de Fundición de Semiconductores",
-      "ja": "半導体ファウンドリ合弁会社",
-      "zh": "半导体晶圆代工合资企业"
-    },
-    "logo": "images/JASM_logo.webp",
-    "website": "https://www.tsmc.com/static/japanese/careers/jasm/index.html",
-    "location": "kikuyo-kumamoto-japan",
-    "color": "#002B49",
-    "description": {
-      "en": "Japan Advanced Semiconductor Manufacturing (JASM) is a joint venture spearheaded by TSMC, Sony Semiconductor Solutions, and Denso, established to operate a state-of-the-art semiconductor foundry in Kumamoto, Japan.",
-      "es": "Japan Advanced Semiconductor Manufacturing (JASM) es una empresa conjunta liderada por TSMC, Sony Semiconductor Solutions y Denso, establecida para operar una fundición de semiconductores de vanguardia en Kumamoto, Japón.",
-      "ja": "日本先進半導体製造（JASM）は、TSMC、ソニーセミコンダクタソリューションズ、デンソーが主導し、熊本県に最先端の半導体ファウンドリを運営するために設立された合弁会社です。",
-      "zh": "日本先进半导体制造（JASM）是由台积电、索尼半导体解决方案公司以及电装公司共同主导设立的合资企业，旨在运营位于日本熊本县的先进半导体晶圆厂。"
-    },
-    "summary": {
-      "en": "Established as a strategic initiative to secure a resilient regional microelectronics supply chain, JASM leverages TSMC's world-class foundry expertise, advanced logic nodes, and specialty process technologies. The organization plays a vital role in revitalizing Japan's semiconductor ecosystem by scaling production for automotive, industrial, and consumer applications while fostering elite engineering talent.",
-      "es": "Establecida como una iniciativa estratégica para asegurar una cadena de suministro regional resiliente, JASM aprovecha la experiencia en fundición de clase mundial de TSMC, nodos lógicos avanzados y tecnologías de procesos especiales. Desempeña un papel vital en la revitalización del ecosistema de semiconductores de Japón al escalar la producción para aplicaciones automotrices, industriales y de consumo, al tiempo que fomenta talento de ingeniería de élite.",
-      "ja": "地域の強靭なマイクロエレクトロニクス供給網を確保するための戦略的拠点として設立されたJASMは、TSMCの世界最高水準のファウンドリ技術、先端ロジックノード、および特殊プロセス技術を活用しています。自動車、産業機器、民生用アプリケーション向けに生産規模を拡大し、優秀なエンジニアリング人材を育成することで、日本の半導体エコシステムの活性化に重要な役割を果たしています。",
-      "zh": "作为确保区域微电子供应链韧性的战略举措，JASM依托台积电世界一流的晶圆代工专长、先进逻辑节点及特殊工艺技术。通过扩大汽车、工业及消费电子领域的生产规模并培养精英工程人才，该企业在重振日本半导体生态系统中发挥着至关重要的作用。"
-    },
-    "analogy": {
-      "en": "Think of JASM as a high-precision manufacturing powerhouse turning nanoscale silicon design into the physical foundation of modern technological infrastructure.",
-      "es": "Puede imaginarse como una central de fabricación de alta precisión que convierte el diseño de silicio a nanoescala en la base física de la infraestructura tecnológica moderna.",
-      "ja": "ナノスケールのシリコン設計を現代のテクノロジーインフラストラクチャの物理的基盤へと変える、超高精度製造の中枢のような存在です。",
-      "zh": "可以把JASM看作是将纳米级硅片设计转化为现代技术基础设施物理基石的高精度制造核心。"
-    },
-    "active": true
-  },
-  {
     "id": "change-the-world-academy",
     "name": {
       "en": "Change the World Academy & Diplomatici",
@@ -835,5 +967,4 @@
     },
     "active": true
   }
-
 ]

@@ -62,12 +62,12 @@ const ProjectApp = (() => {
       "back-home": "ホームに戻る"
     }
   };
-  
+
   let _project = null;
+  let _institutions = {};
   let _lang = "en";
 
-  const $ = s => document.querySelector(s);
-  const $$ = s => document.querySelectorAll(s);
+  const $ = s => document.querySelector(s); const $$ = s => document.querySelectorAll(s);
   const LANG_SELECT = $("#lang-select");
   const CONTENT_EL = $("#projectContent");
 
@@ -133,39 +133,36 @@ const ProjectApp = (() => {
 
   /* ── Rendering ────────────────────────────────────────────────────── */
   function renderHero() {
-  const grid = $("#tileGrid");
-  const overlay = $("#hero-overlay");
-  if (!grid || !overlay || !_project) return;
+    const grid = $("#tileGrid");
+    const overlay = $("#hero-overlay");
+    if (!grid || !overlay || !_project) return;
 
-  // Background Grid Setup
-  const imgs = (_project.images && _project.images.length) ? _project.images : [_project.profile_image].filter(Boolean);
-  
-  // Fill the grid with at least 36 items so 1 or 2 images repeat evenly across all columns
-  let pool = [];
-  if (imgs.length > 0) {
-    while (pool.length < 36) {
-      pool = pool.concat(imgs);
+    const imgs = (_project.images && _project.images.length) ? _project.images : [_project.profile_image].filter(Boolean);
+
+    let pool = [];
+    if (imgs.length > 0) {
+      while (pool.length < 36) {
+        pool = pool.concat(imgs);
+      }
     }
+    pool = pool.slice(0, 36);
+
+    grid.innerHTML = pool.map(src => `<div class="tile"><img src="${src}" alt=""></div>`).join("");
+
+    overlay.innerHTML = `
+      <div class="hero-text">
+        <p class="hero-eyebrow">${tF(_project.category)}</p>
+        <h1 class="hero-title">${tF(_project.title)}</h1>
+        <div class="hero-divider"></div>
+        <div class="hero-actions">
+          <a href="index.html#projects" class="btn btn-ghost btn-sm">${t('back-home')}</a>
+        </div>
+      </div>`;
   }
-  pool = pool.slice(0, 36);
 
-  grid.innerHTML = pool.map(src => `<div class="tile"><img src="${src}" alt=""></div>`).join("");
-
-  // Overlay content
-  overlay.innerHTML = `
-    <div class="hero-text">
-      <p class="hero-eyebrow">${tF(_project.category)}</p>
-      <h1 class="hero-title">${tF(_project.title)}</h1>
-      <div class="hero-divider"></div>
-      <div class="hero-actions">
-        <a href="index.html#projects" class="btn btn-ghost btn-sm">${t('back-home')}</a>
-      </div>
-    </div>`;
-}
   function renderTables() {
     const content = [];
 
-    // Links Table
     if (_project.links && Object.keys(_project.links).length) {
       content.push(`
         <div class="content-section">
@@ -179,13 +176,12 @@ const ProjectApp = (() => {
         </div>`);
     }
 
-    // Collaborators Table
     if (_project.collaborators && _project.collaborators.length) {
       content.push(`
         <div class="content-section">
           <h3>${t('collab-title')}</h3>
           <table class="links-table">
-            <thead><tr><th>Name</th><th>Role / Institution</th><th>Contact</th></tr></thead>
+            <thead><tr><th>Name</th><th>Role</th><th>Contact</th></tr></thead>
             <tbody>${_project.collaborators.map(c =>
         `<tr>
                 <td><strong>${tF(c.name)}</strong></td>
@@ -205,20 +201,41 @@ const ProjectApp = (() => {
 
     const content = _project.content || {};
     const sections = [];
-    // Quote Block
+
     if (content.quote) {
-      sections.push(` <div class="content-section"><blockquote>"${tF(content.quote)}"</blockquote></div>`);
+      sections.push(`<div class="content-section"><blockquote>"${tF(content.quote)}"</blockquote></div>`);
     }
-    // Summary & Meta
+    // Resolve Single or Multiple Institutions with hover tooltips & website links
+    let instDisplay = "";
+    const rawInst = _project.institution;
+    const instIds = Array.isArray(rawInst) ? rawInst : (rawInst ? [rawInst] : []);
+
+    if (instIds.length > 0) {
+      instDisplay = instIds.map(instId => {
+        if (_institutions[instId]) {
+          const inst = _institutions[instId];
+          const instName = tF(inst.name) || instId;
+          const instWebsite = inst.website || "#";         
+
+          return `
+            <span class="links-table">
+              <a href="${instWebsite}" target="_blank" rel="noopener noreferrer">${instName}</a>              
+            </span>`;
+        }
+        return tF(instId);
+      }).join(" ");
+    } else {
+      instDisplay = tF(rawInst);
+    }
+
     sections.push(`
       <div class="abstract-meta">
-        <div><strong>Institution:</strong> ${tF(_project.institution)}</div>
+        <div><strong>Institution:</strong> ${instDisplay}</div>
         ${_project.branch ? `<div><strong>Branch:</strong> ${tF(_project.branch)}</div>` : ""}
         <div><strong>Timeline:</strong> ${formatDate(_project.start)} — ${formatDate(_project.finish)}</div>
         <i>${tF(_project.summary)}</i>
       </div>`);
 
-    // Trio Content (Problem, Approach, Outcome)
     ["problem", "approach", "outcome", "details"].forEach(key => {
       if (content[key]) {
         sections.push(`
@@ -229,10 +246,9 @@ const ProjectApp = (() => {
       }
     });
 
-    // Gallery & Tables
     CONTENT_EL.innerHTML = `
       ${sections.join("")}
-      <section id="justifiedGallery">${(_project.images || []).map(src => `<img src="${src}" src="" loading="lazy">`).join("")}</section>
+      <section id="justifiedGallery">${(_project.images || []).map(src => `<img src="${src}" alt="Project image" loading="lazy">`).join("")}</section>
       ${renderTables()}
     `;
 
@@ -268,8 +284,16 @@ const ProjectApp = (() => {
       return;
     }
 
-    const data = await fetch("data/information.json").then(r => r.json());
-    _project = data.find(p => p.id === projectId);
+    const [infoData, instData] = await Promise.all([
+      fetch("data/information.json").then(r => r.json()),
+      fetch("data/institutions.json").then(r => r.json()).catch(() => [])
+    ]);
+
+    _project = infoData.find(p => p.id === projectId);
+
+    if (Array.isArray(instData)) {
+      instData.forEach(item => { if (item.id) _institutions[item.id] = item; });
+    }
 
     if (!_project) {
       CONTENT_EL.innerHTML = "<h2>Project not found.</h2>";
