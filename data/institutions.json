@@ -132,6 +132,50 @@
     "active": true
   },
   {
+    "id": "rakuten-card",
+    "name": {
+      "en": "Rakuten Card Co., Ltd.",
+      "es": "Rakuten Card Co., Ltd.",
+      "ja": "楽天カード株式会社",
+      "zh": "乐天信用卡株式会社"
+    },
+    "shortName": {
+      "en": "Rakuten Card",
+      "es": "Rakuten Card",
+      "ja": "楽天カード",
+      "zh": "乐天信用卡"
+    },
+    "type": {
+      "en": "Fintech Corporation",
+      "es": "Corporación Fintech",
+      "ja": "フィンテック企業",
+      "zh": "金融科技企业"
+    },
+    "logo": "images/rakutenLogo.png",
+    "website": "https://www.rakuten-card.co.jp",
+    "location": "tokyo",
+    "color": "#BF0000",
+    "description": {
+      "en": "A leading Japanese fintech corporation specialized in credit card services, secure digital payments, and large-scale real-time transaction processing.",
+      "es": "Una corporación fintech japonesa líder especializada en servicios de tarjetas de crédito, pagos digitales seguros y procesamiento de transacciones en tiempo real a gran escala.",
+      "ja": "クレジットカードサービス、安全なデジタル決済、大規模なリアルタイムトランザクション処理を専門とする日本を代表するフィンテック企業です。",
+      "zh": "日本领先的金融科技企业，专注于信用卡服务、安全数字支付及大规模实时交易处理。"
+    },
+    "summary": {
+      "en": "Rakuten Card is one of Japan's most prominent fintech institutions, connecting millions of customers, merchants, and digital services through advanced software engineering, data intelligence, and robust payment infrastructure. The company leverages cutting-edge technology stacks—including Java, Kafka, BigQuery, and AI models—to deliver seamless financial experiences and drive sustainable business growth.",
+      "es": "Rakuten Card es una de las instituciones fintech más destacadas de Japón, que conecta a millones de clientes, comerciantes y servicios digitales a través de ingeniería de software avanzada, inteligencia de datos e infraestructura de pagos robusta. La empresa aprovecha pilas tecnológicas de vanguardia, como Java, Kafka, BigQuery y modelos de IA, para ofrecer experiencias financieras fluidas y un crecimiento empresarial sostenible.",
+      "ja": "楽天カードは、高度なソフトウェアエンジニアリング、データインテリジェンス、堅牢な決済インフラストラクチャを活用して、数百万人の顧客、加盟店、デジタルサービスを繋ぐ日本有数のフィンテック企業です。Java、Kafka、BigQuery、AIモデルなどの最先端テクノロジースタックを活用し、シームレスな金融体験を提供しています。",
+      "zh": "乐天信用卡是日本最突出的金融科技机构之一，通过先进的软件工程、数据智能和稳健的支付基础设施，将数百万客户、商户和数字服务紧密连接。公司利用Java、Kafka、BigQuery和AI模型等前沿技术栈，提供无缝的金融体验并推动可持续的商业增长。"
+    },
+    "analogy": {
+      "en": "Think of Rakuten Card as a high-speed digital financial engine turning everyday transactions into data-driven experiences.",
+      "es": "Puede imaginarse como un motor financiero digital de alta velocidad que transforma las transacciones cotidianas en experiencias impulsadas por datos.",
+      "ja": "日常の取引をデータ駆動型の体験に変える、高速なデジタル金融エンジンと言えます。",
+      "zh": "可以将乐天信用卡看作是一个高速的数字金融引擎，将日常交易转化为数据驱动的精彩体验。"
+    },
+    "active": true
+  },
+  {
     "id": "kar",
     "name": {
       "en": "Korea AI Robot Association",

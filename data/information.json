@@ -226,7 +226,10 @@
         }
       }
     ],
-    "institution": ["utp","ut-dallas"],    
+    "institution": [
+      "utp",
+      "ut-dallas"
+    ],
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -361,7 +364,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -501,7 +504,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -613,7 +616,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -739,7 +742,11 @@
         }
       }
     ],
-    "institution": ["utp","minsa","senacyt"],    
+    "institution": [
+      "utp",
+      "minsa",
+      "senacyt"
+    ],
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -885,7 +892,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -1039,7 +1046,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Smart Systems Labs (LabSI)",
       "es": "Laboratorio de Sistemas Inteligentes (LabSI)",
@@ -1148,7 +1155,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "es": "Dirección Nacional de Gestión Energética, Ambiental e Ingeniería Aplicada (DINAGEA)",
       "en": "National Directorate of Energy, Environmental and Applied Engineering Management (DINAGEA)",
@@ -1293,7 +1300,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": null,
     "participation": {
       "en": "Electrical and Electronics Engineer",
@@ -1415,7 +1422,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": null,
     "participation": {
       "en": "Electrical and Electronics Engineer",
@@ -1833,7 +1840,7 @@
     "quote": null,
     "links": "",
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -1924,7 +1931,7 @@
     "quote": null,
     "links": "",
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "es": "Dirección Nacional de Gestión Energética, Ambiental e Ingeniería Aplicada (DINAGEA)",
       "en": "National Directorate of Energy, Environmental and Applied Engineering Management (DINAGEA)",
@@ -2384,7 +2391,7 @@
       }
     },
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -2725,7 +2732,7 @@
     },
     "links": "",
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -3255,8 +3262,8 @@
     "location": "panama-city",
     "content": {
       "details": {
-        "en": "The successful design and patenting of Panama’s first university-developed semiconductor represented a historic milestone in the nation's technological evolution, signaling its readiness to transition from a consumer of technology to a specialized contributor to the global microelectronics ecosystem. This research focused on the architectural design and validation of a high-performance logic decoder, implemented using a 180nm CMOS process. The primary objective was to demonstrate that advanced VLSI design—traditionally perceived as inaccessible due to high NRE costs and technical complexity—could be successfully executed within a regional academic framework through rigorous methodology and strategic tool utilization.\n\nThe technical core of the project involved the full-cycle development of the silicon component, starting from RTL (Register Transfer Level) specification and moving through logic synthesis, timing analysis, and physical implementation. A critical challenge was managing signal integrity and power dissipation within the nanometer regime, requiring extensive schematic and layout simulations to ensure post-fabrication reliability. The resulting design was optimized for area efficiency and low-latency performance, providing a robust foundation for more complex systems-on-chip (SoC) architectures. This work effectively bridged the gap between theoretical circuit design and the practical realities of silicon manufacturing.\n\nInstitutional support from the Technological University of Panama and the IEEE Circuits and Systems Society (CASS) was fundamental to this achievement. By leveraging specialized design environments and industry-standard CAD tools, we were able to adhere to strict manufacturing design rules (DRC) and layout versus schematic (LVS) checks. This level of technical rigor was essential not only for the functional success of the chip but also for the subsequent patenting process, which required definitive proof of technical innovation and industrial applicability. The collaborative environment within the faculty allowed for peer review and iterative optimization, ensuring the design met international quality standards.\n\nBeyond the immediate technical outputs, the project catalyzed a shift in the regional engineering mindset. It proved that local talent is capable of mastering the complexities of nanometric hardware design, thereby reducing dependency on foreign intellectual property for critical infrastructure. The patent registration process itself served as a case study for future researchers, establishing a clear administrative and technical pathway for protecting indigenous innovation in the high-tech sector. This achievement has since attracted interest from global semiconductor firms, opening new avenues for international research collaboration and industrial partnerships.\n\nIn conclusion, the first university semiconductor patent stands as a testament to the power of structured research and institutional vision. It serves as a digital backbone for future microelectronics initiatives in Panama, providing a verified roadmap for domestic ASIC development. As we look toward future nodes and more advanced integration technologies, the foundations established through this project ensure that Panama is no longer a bystander in the semiconductor age, but a proactive participant in the design of the hardware that powers our digital world.",
-        "es": "El exitoso diseño y patentamiento del primer semiconductor desarrollado por una universidad en Panamá representó un hito histórico en la evolución tecnológica de la nación, señalando su preparación para pasar de ser un consumidor de tecnología a un colaborador especializado en el ecosistema global de microelectrónica. Esta investigación se centró en el diseño arquitectónico y la validación de un decodificador lógico de alto rendimiento, implementado mediante un proceso CMOS de 180 nm. El objetivo principal fue demostrar que el diseño VLSI avanzado podía ejecutarse con éxito mediante una metodología rigurosa.\n\nEl núcleo técnico del proyecto consistió en el desarrollo de ciclo completo del componente de silicio, comenzando desde la especificación RTL y pasando por la síntesis lógica, el análisis de tiempos y la implementación física. Un desafío crítico fue gestionar la integridad de la señal y la disipación de energía dentro del régimen nanométrico, lo que requirió extensas simulaciones de esquemas y diseños para garantizar la confiabilidad posterior a la fabricación. El diseño resultante se optimizó para la eficiencia del área y el rendimiento de baja latencia.\n\nEl apoyo institucional de la Universidad Tecnológica de Panamá y la Sociedad de Circuitos y Sistemas de IEEE (CASS) fue fundamental para este logro. Al aprovechar entornos de diseño especializados y herramientas CAD estándar de la industria, pudimos adherirnos a reglas de diseño de fabricación estrictas (DRC) y comprobaciones de diseño versus esquema (LVS). Este nivel de rigor técnico fue esencial no solo para el éxito funcional del chip, sino también para el proceso de patentamiento posterior, que requirió pruebas definitivas de innovación técnica y aplicabilidad industrial.\n\nMás allá de los productos técnicos inmediatos, el proyecto catalizó un cambio en la mentalidad de la ingeniería regional. Demostró que el talento local es capaz de dominar las complejidades del diseño de hardware nanométrico, reduciendo así la dependencia de la propiedad intelectual extranjera para la infraestructura crítica. El proceso de registro de patentes en sí mismo sirvió como un estudio de caso para futuros investigadores, estableciendo una vía administrativa y técnica clara para proteger la innovación indígena en el sector de alta tecnología.\n\nEn conclusión, la primera patente universitaria de semiconductores es un testimonio del poder de la investigación estructurada y la visión institucional. Sirve como una columna vertebral digital para futuras iniciativas de microelectrónica en Panamá, proporcionando una hoja de ruta verificada para el desarrollo nacional de ASIC.",
+        "en": "The successful design and patenting (Rquestor number MICI DIGERPI 95372.) of Panama’s first university-developed semiconductor represented a historic milestone in the nation's technological evolution, signaling its readiness to transition from a consumer of technology to a specialized contributor to the global microelectronics ecosystem. This research focused on the architectural design and validation of a high-performance logic decoder, implemented using a 180nm CMOS process. The primary objective was to demonstrate that advanced VLSI design—traditionally perceived as inaccessible due to high NRE costs and technical complexity—could be successfully executed within a regional academic framework through rigorous methodology and strategic tool utilization.\n\nThe technical core of the project involved the full-cycle development of the silicon component, starting from RTL (Register Transfer Level) specification and moving through logic synthesis, timing analysis, and physical implementation. A critical challenge was managing signal integrity and power dissipation within the nanometer regime, requiring extensive schematic and layout simulations to ensure post-fabrication reliability. The resulting design was optimized for area efficiency and low-latency performance, providing a robust foundation for more complex systems-on-chip (SoC) architectures. This work effectively bridged the gap between theoretical circuit design and the practical realities of silicon manufacturing.\n\nInstitutional support from the Technological University of Panama and the IEEE Circuits and Systems Society (CASS) was fundamental to this achievement. By leveraging specialized design environments and industry-standard CAD tools, we were able to adhere to strict manufacturing design rules (DRC) and layout versus schematic (LVS) checks. This level of technical rigor was essential not only for the functional success of the chip but also for the subsequent patenting process, which required definitive proof of technical innovation and industrial applicability. The collaborative environment within the faculty allowed for peer review and iterative optimization, ensuring the design met international quality standards.\n\nBeyond the immediate technical outputs, the project catalyzed a shift in the regional engineering mindset. It proved that local talent is capable of mastering the complexities of nanometric hardware design, thereby reducing dependency on foreign intellectual property for critical infrastructure. The patent registration process itself served as a case study for future researchers, establishing a clear administrative and technical pathway for protecting indigenous innovation in the high-tech sector. This achievement has since attracted interest from global semiconductor firms, opening new avenues for international research collaboration and industrial partnerships.\n\nIn conclusion, the first university semiconductor patent stands as a testament to the power of structured research and institutional vision. It serves as a digital backbone for future microelectronics initiatives in Panama, providing a verified roadmap for domestic ASIC development. As we look toward future nodes and more advanced integration technologies, the foundations established through this project ensure that Panama is no longer a bystander in the semiconductor age, but a proactive participant in the design of the hardware that powers our digital world.",
+        "es": "El exitoso diseño y patentamiento (Número de solicitud ante el  MICI DIGERPI 95372.) del primer semiconductor desarrollado por una universidad en Panamá representó un hito histórico en la evolución tecnológica de la nación, señalando su preparación para pasar de ser un consumidor de tecnología a un colaborador especializado en el ecosistema global de microelectrónica. Esta investigación se centró en el diseño arquitectónico y la validación de un decodificador lógico de alto rendimiento, implementado mediante un proceso CMOS de 180 nm. El objetivo principal fue demostrar que el diseño VLSI avanzado podía ejecutarse con éxito mediante una metodología rigurosa.\n\nEl núcleo técnico del proyecto consistió en el desarrollo de ciclo completo del componente de silicio, comenzando desde la especificación RTL y pasando por la síntesis lógica, el análisis de tiempos y la implementación física. Un desafío crítico fue gestionar la integridad de la señal y la disipación de energía dentro del régimen nanométrico, lo que requirió extensas simulaciones de esquemas y diseños para garantizar la confiabilidad posterior a la fabricación. El diseño resultante se optimizó para la eficiencia del área y el rendimiento de baja latencia.\n\nEl apoyo institucional de la Universidad Tecnológica de Panamá y la Sociedad de Circuitos y Sistemas de IEEE (CASS) fue fundamental para este logro. Al aprovechar entornos de diseño especializados y herramientas CAD estándar de la industria, pudimos adherirnos a reglas de diseño de fabricación estrictas (DRC) y comprobaciones de diseño versus esquema (LVS). Este nivel de rigor técnico fue esencial no solo para el éxito funcional del chip, sino también para el proceso de patentamiento posterior, que requirió pruebas definitivas de innovación técnica y aplicabilidad industrial.\n\nMás allá de los productos técnicos inmediatos, el proyecto catalizó un cambio en la mentalidad de la ingeniería regional. Demostró que el talento local es capaz de dominar las complejidades del diseño de hardware nanométrico, reduciendo así la dependencia de la propiedad intelectual extranjera para la infraestructura crítica. El proceso de registro de patentes en sí mismo sirvió como un estudio de caso para futuros investigadores, estableciendo una vía administrativa y técnica clara para proteger la innovación indígena en el sector de alta tecnología.\n\nEn conclusión, la primera patente universitaria de semiconductores es un testimonio del poder de la investigación estructurada y la visión institucional. Sirve como una columna vertebral digital para futuras iniciativas de microelectrónica en Panamá, proporcionando una hoja de ruta verificada para el desarrollo nacional de ASIC.",
         "zh": "巴拿马首个由大学开发的半导体的成功设计和专利申请,标志着该国技术演进史上的一个历史性里程碑,表明巴拿马已准备好从技术消费者转变为全球微电子生态系统的专门贡献者。本研究专注于高性能逻辑解码器的架构设计和验证,采用 180 纳米 CMOS 工艺实现。主要目标是证明,通过严谨的方法论和战略性的工具利用,传统上由于高昂的非经常性工程 (NRE) 成本和技术复杂性而被视为遥不可及的先进 VLSI 设计,可以在区域学术框架内成功执行。\n\n该项目的技术核心涉及硅组件的全周期开发,从 RTL（寄存器传输级）规格开始,经过逻辑综合、时序分析和物理实现。一个关键挑战是管理纳米级条件下的信号完整性和功耗,这需要大量的原理图和版图仿真以确保制造后的可靠性。最终的设计在面积效率和低延迟性能方面进行了优化,为更复杂的片上系统 (SoC) 架构奠定了坚实的基础。这项工作有效地弥合了理论电路设计与硅制造实际情况之间的鸿沟。\n\n巴拿马科技大学和 IEEE 电路与系统协会 (CASS) 的机构支持是取得这一成就的基础。通过利用专门的设计环境和行业标准的 CAD 工具,我们能够遵守严格的制造设计规则 (DRC) 以及版图与原理图对照 (LVS) 检查。这种技术上的严谨性不仅对于芯片的功能成功至关重要,对于随后的专利申请过程也必不可少,因为专利申请需要技术创新和工业适用性的确凿证据。学院内的协作环境允许同行评审和迭代优化,确保设计符合国际质量标准。\n\n除了直接的技术输出外,该项目还催化了区域工程思维的转变。它证明了当地人才有能力掌握纳米级硬件设计的复杂性,从而减少了关键基础设施对外国知识产权的依赖。专利注册过程本身也为未来的研究人员提供了案例研究,为保护高科技领域的本土创新建立了清晰的行政和技术路径。自那以后,这一成就吸引了全球半导体公司的兴趣,为国际研究合作和工业伙伴关系开辟了新途径。\n\n总之,首个大学半导体专利证明了结构化研究和机构愿景的力量。它作为巴拿马未来微电子计划的数字骨干,为国内 ASIC 开发提供了经过验证的路线图。当我们展望未来的节点和更先进的集成技术时,通过该项目奠定的基础确保了巴拿马不再是半导体时代的旁观者,而是推动我们数字世界发展的硬件设计的积极参与者。",
         "ja": "パナマ初の大学開発による半導体の設計と特許取得の成功は、国家の技術進化における歴史的なマイルストーンであり、テクノロジーの消費者から世界のマイクロエレクトロニクス・エコシステムへの専門的な貢献者へと移行する準備が整ったことを示しています。本研究は、180nm CMOSプロセスを用いて実装された高性能ロジックデコーダのアーキテクチャ設計と検証に焦点が当てられました。主な目的は、高いNREコストと技術的な複雑さのために伝統的に困難と考えられてきた高度なVLSI設計が、厳格な手法と戦略的なツールの活用によって、地域の学術的枠組みの中で成功裏に実行できることを証明することでした。\n\nプロジェクトの技術的な核心は、RTL（レジスタ転送レベル）仕様から始まり、論理合成、タイミング解析、物理実装に至るシリコンコンポーネントのフルサイクル開発にあります。重要な課題は、ナノメートル領域における信号整合性と電力散逸の管理であり、製造後の信頼性を確保するために大規模な回路図およびレイアウトシミュレーションが必要でした。結果として得られた設計は、面積効率と低遅延パフォーマンスのために最適化され、より複雑なシステムオンチップ（SoC）アーキテクチャのための堅牢な基盤を提供しました。この研究は、理論的な回路設計とシリコン製造の実践的な現実との間のギャップを効果的に埋めるものでした。\n\nパナマ工科大学およびIEEE Circuits and Systems Society（CASS）からの機関サポートは、この成果の基礎となりました。専門的な設計環境と業界標準のCADツールを活用することで、厳格な製造設計ルール（DRC）およびレイアウト対回路図（LVS）チェックを遵守することができました。このレベルの技術的厳格さは、チップの機能的な成功だけでなく、技術革新と産業的適用性の決定的な証明を必要とするその後の特許プロセスにとっても不可欠でした。学部内のコラボレーション環境により、ピアレビューと反復的な最適化が可能になり、設計が国際的な品質基準を満たしていることが保証されました。\n\n直接的な技術的成果を超えて、このプロジェクトは地域のエンジニアリングにおける考え方の変化を促しました。地元の才能がナノメートル級のハードウェア設計の複雑さを克服できることを証明し、それによって重要なインフラにおける外国の知的財産への依存を軽減しました。特許登録プロセス自体が将来の研究者にとってのケーススタディとなり、ハイテク分野における固有のイノベーションを保護するための明確な管理的・技術的経路を確立しました。この成果はその後、世界の半導体企業からの関心を集め、国際的な研究協力や産業パートナーシップのための新しい道を開きました。\n\n結論として、初の大学による半導体特許は、体系的な研究と機関のビジョンの力を証明するものです。これはパナマにおける将来のマイクロエレクトロニクス・イニシアチブのデジタルバックボーンとして機能し、国内のASIC開発のための検証済みロードマップを提供します。将来のノードやより高度な集積技術を見据える中で、このプロジェクトを通じて確立された基盤は、パナマがもはや半導体時代の傍観者ではなく、デジタル世界を動かすハードウェアの設計における積極的な参加者であることを保証します。"
       },
@@ -3288,7 +3295,9 @@
       "ja": "作家"
     },
     "profile_image": "images/semiconductor.png",
-    "images": ["images/semiconductor.png"],
+    "images": [
+      "images/semiconductor.png"
+    ],
     "Product": "Research & Engineering",
     "visible": true
   },
@@ -3348,7 +3357,7 @@
       }
     },
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -4054,7 +4063,9 @@
       "ja": "スピーカー"
     },
     "profile_image": "images/digital.png",
-    "images": ["images/digital.png"],
+    "images": [
+      "images/digital.png"
+    ],
     "Product": "Research & Engineering",
     "visible": true
   },
@@ -4128,7 +4139,7 @@
       }
     },
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "es": "Sistemas de Control Inteligente e Informática Industrial (SCIII)",
       "en": "Intelligent Control Systems and Industrial Computing (SCIII)",
@@ -4203,7 +4214,7 @@
       }
     },
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Faculty of Electrical Engineering (FIE)",
       "es": "Facultad de ingeniería eléctrica (FIE)",
@@ -4281,7 +4292,7 @@
       }
     },
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": "Dirección General de Planificación Universitaria (DIPLAN)",
     "participation": {
       "en": "Participant",
@@ -4452,7 +4463,7 @@
       }
     },
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "es": "XI congreso de ingenieria en Azuero",
       "en": "XI Engineering Congress in Azuero",
@@ -4643,7 +4654,7 @@
       }
     },
     "collaborators": [],
-    "institution":"utp",
+    "institution": "utp",
     "branch": "",
     "location": "panama-city",
     "participation": {
@@ -5130,7 +5141,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Campus Victor Levi Sasso",
       "es": "Campus Victor Levi Sasso",
@@ -5249,7 +5260,7 @@
         }
       }
     ],
-    "institution":"utp",
+    "institution": "utp",
     "branch": {
       "en": "Chiriqui Regional Center",
       "es": "Centro Regional de Chiriquí",
@@ -5279,7 +5290,7 @@
     "visible": false
   },
   {
-    "id": 55,
+    "id": 54,
     "title": {
       "en": "Virtual Semiconductors bootcamp | Analog IC Design and Fabrication",
       "ja": "アナログICの設計と製造に関するバーチャルブートキャンプ",
@@ -5354,7 +5365,7 @@
     "visible": true
   },
   {
-    "id": 57,
+    "id": 55,
     "title": {
       "en": "The Ultimate Profile Picture: Space Selfie",
       "zh": "终极头像:太空自拍",
@@ -5418,7 +5429,7 @@
     "visible": true
   },
   {
-    "id": 58,
+    "id": 56,
     "title": {
       "en": "17th LSI Test Seminar",
       "zh": "第十七届LSI测试研讨会",
@@ -5480,7 +5491,7 @@
     "visible": true
   },
   {
-    "id": 59,
+    "id": 57,
     "title": {
       "en": "Luxury Touch Massage — Serverless Booking & Admin Platform",
       "zh": "Luxury Touch Massage — 无服务器预约与管理平台",
@@ -5589,7 +5600,7 @@
     "visible": false
   },
   {
-    "id": 60,
+    "id": 58,
     "title": {
       "en": "Master Student",
       "zh": "硕士生",
@@ -5702,7 +5713,7 @@
     "visible": false
   },
   {
-    "id": 61,
+    "id": 59,
     "title": {
       "en": "UTP Physical Infrastructure Capacity Study — Power Platform",
       "zh": "UTP 实体基础设施容量研究——Power Platform",
@@ -5833,7 +5844,7 @@
     "visible": true
   },
   {
-    "id": 62,
+    "id": 60,
     "title": {
       "en": "University Transport Management System — Power Platform",
       "es": "Sistema de Gestión de Transporte Universitario — Power Platform",
@@ -5930,7 +5941,7 @@
     "visible": false
   },
   {
-    "id": 63,
+    "id": 61,
     "title": {
       "en": "2024 IEEE ICCA Hackathon",
       "es": "2024 IEEE ICCA Hackathon",
@@ -6016,11 +6027,13 @@
       "ja": "リードソリューションアーキテクト兼フルスタック開発者"
     },
     "profile_image": "images/ICCA-Hackathon-2024.webp",
-    "images":["images/ICCA-Hackathon-2024.webp"],
+    "images": [
+      "images/ICCA-Hackathon-2024.webp"
+    ],
     "visible": true
   },
   {
-    "id": 64,
+    "id": 62,
     "title": {
       "en": "2026 TSMC Semiconductor Day",
       "es": "Día del Semiconductores TSMC 2026",
@@ -6106,7 +6119,7 @@
     "visible": true
   },
   {
-    "id": 65,
+    "id": 63,
     "title": {
       "ja": "TSMCグループGUC会社紹介",
       "en": "TSMC Group GUC Company Introduction",
@@ -6189,7 +6202,7 @@
     "visible": true
   },
   {
-    "id": 66,
+    "id": 64,
     "title": {
       "en": "Official Judge — RoboCupJunior Rescue Maze 2026, Incheon, Republic of Korea",
       "es": "Juez Oficial — RoboCupJunior Rescue Maze 2026, Incheon, Corea del Sur",
@@ -6247,7 +6260,11 @@
         "ja": "イノベーションとは、ロボットを作ることだけではなく、次世代のエンジニアのための基準を築くことである。"
       }
     },
-    "institution": ["robocup-jr","motie-korea","kar"],
+    "institution": [
+      "robocup-jr",
+      "motie-korea",
+      "kar"
+    ],
     "branch": null,
     "participation": {
       "en": "International Judge & Volunteer",
@@ -6281,7 +6298,7 @@
     }
   },
   {
-    "id": 67,
+    "id": 65,
     "title": {
       "en": "JASM Summer 1 Day Online Internship",
       "es": "Pasante Online de Verano en JASM",
@@ -6342,7 +6359,7 @@
         "ja": "現代シリコンのナノメートルスケールアーキテクチャを理解することは、次世代マイクロエレクトロニクスインフラストラクチャを形作るための基礎となります。"
       }
     },
-    "institution":"jasm",
+    "institution": "jasm",
     "branch": "",
     "participation": {
       "en": "Participant",
@@ -6366,7 +6383,7 @@
     "visible": true
   },
   {
-    "id": 68,
+    "id": 66,
     "title": {
       "en": "Change the World MUN NYC 2022",
       "es": "Change the World MUN NYC 2022",
@@ -6443,7 +6460,7 @@
     "visible": true
   },
   {
-    "id": 69,
+    "id": 67,
     "title": {
       "en": "Junction X Hackathon: Cross-Cultural Manner App & Real-Time Localization",
       "zh": "Junction X 黑客松：跨文化礼仪应用与实时本地化",
@@ -6516,7 +6533,10 @@
         "es": "La verdadera localización significa traducir no solo las palabras, sino el contexto cultural detrás de ellas."
       }
     },
-    "institution": ["Junction","kyutech"],
+    "institution": [
+      "Junction",
+      "kyutech"
+    ],
     "branch": {
       "en": "Global Hackathon Network",
       "es": "Red Global de Hackathons",
@@ -6594,7 +6614,7 @@
     "visible": true
   },
   {
-    "id": 70,
+    "id": 68,
     "title": {
       "en": "Iizuka: Translating Meaning into Form through AI and Web Design",
       "zh": "饭冢：通过 AI 与网页设计将意图转化为形态",
@@ -6683,7 +6703,7 @@
     "visible": true
   },
   {
-    "id": 71,
+    "id": 69,
     "title": {
       "en": "Workshop: Building Your Personal Portfolio Using GitHub Pages",
       "zh": "工作坊：使用 GitHub Pages 构建个人作品集",
@@ -6756,12 +6776,297 @@
         "es": "Un portafolio en línea no es solo una vitrina de proyectos, es la prueba viva de tu evolución como ingeniero."
       }
     },
-    "institution": ["ieee-yp","utp"],
+    "institution": [
+      "ieee-yp",
+      "utp"
+    ],
     "branch": {
       "en": "Technical Education & Mentorship Initiative",
       "es": "Iniciativa de Educación y Mentoría Técnica",
       "ja": "技術教育・メンターシップイニシアチブ",
       "zh": "技术教育与指导倡议"
+    },
+    "visible": true
+  },
+  {
+    "id": 70,
+    "title": {
+      "en": "Innovative Time-Domain Analog Design and FPGA-Based Realization",
+      "es": "Diseño analógico innovador en el dominio del tiempo y realización basada en FPGA",
+      "zh": "创新时域模拟设计与基于FPGA的实现",
+      "ja": "革新的な時間領域アナログ設計とFPGAベースの実装"
+    },
+    "summary": {
+      "en": "Attended a specialized academic lecture by Prof. Poki Chen focusing on overcoming nanoscale voltage quantization limits by transitioning from traditional ADCs to Time-to-Digital Converters (TDCs). Explored FPGA-based time-domain temperature sensors and the fundamental power-frequency trade-offs in modern circuit design.",
+      "es": "Asistí a una conferencia académica especializada impartida por el Prof. Poki Chen sobre cómo superar los límites de cuantización de voltaje a nanoescala mediante la transición de ADC tradicionales a convertidores de tiempo a digital (TDC). Se exploraron sensores de temperatura en el dominio del tiempo basados en FPGA y las compensaciones fundamentales de potencia y frecuencia.",
+      "zh": "参加了陈柏吉教授的专业学术讲座，重点探讨了通过从传统ADC过渡到时间数字转换器（TDC）来克服纳米级电压量化限制的方法。深入探讨了基于FPGA的时域温度传感器以及现代电路设计中的功耗与频率权衡。",
+      "ja": "陳博吉教授による専門的な学術講演に参加し、従来のアナログ・デジタル変換器（ADC）から時間デジタル変換器（TDC）への移行によってナノスケールの電圧量子化の限界を克服する方法について学びました。FPGAベースの時間領域温度センサーや、現代の回路設計における電力と周波数のトレードオフについて探求しました。"
+    },
+    "category": {
+      "en": "Academic",
+      "es": "Académico",
+      "zh": "学术",
+      "ja": "学術"
+    },
+    "tags": {
+      "en": [
+        "Time-to-Digital Converter",
+        "FPGA Realization",
+        "Analog Design"
+      ],
+      "es": [
+        "Convertidor de tiempo a digital",
+        "Realización FPGA",
+        "Diseño analógico"
+      ],
+      "zh": [
+        "时间数字转换器",
+        "FPGA实现",
+        "模拟设计"
+      ],
+      "ja": [
+        "TDC（時間デジタル変換器）",
+        "FPGA実装",
+        "アナログ設計"
+      ]
+    },
+    "start": null,
+    "finish": "2026-11-05",
+    "content": {
+      "problem": {
+        "en": "At the nanoscale level, voltage quantization becomes extremely difficult as signals are barely distinguishable, and increasing clock frequencies for picosecond error tolerance creates prohibitive power consumption spikes.",
+        "es": "A nivel nanoescala, la cuantización de voltaje se vuelve extremadamente difícil ya que las señales son apenas distinguibles, y el aumento de las frecuencias de reloj para la tolerancia de errores de picosegundos genera picos de consumo de energía prohibitivos.",
+        "zh": "在纳米级水平上，电压量化变得极其困难，因为信号几乎无法区分，且为了达到皮秒级容错而提高时钟频率会导致功耗急剧飙升。",
+        "ja": "ナノスケールレベルでは、信号がほとんど区別がつかなくなるため電圧量子化が非常に困難になり、ピコ秒単位の誤差許容のためにクロック周波数を上げると法外な消費電力の急増を招きます。"
+      },
+      "approach": {
+        "en": "The proposed model shifts from physical quantity-to-voltage-to-ADC towards a Time-to-Digital Converter (TDC) using D-flipflops. By comparing the arrival time of data signals versus the clock (D arriving earlier as 0, later as 1), and incorporating dynamic refresh mechanisms to handle analog leakage, precision is achieved without extreme power penalties.",
+        "es": "El modelo propuesto cambia de magnitud física-a-voltaje-a-ADC hacia un Convertidor de Tiempo a Digital (TDC) utilizando flip-flops D. Al comparar el tiempo de llegada de la señal frente al reloj (llegada anterior como 0, posterior como 1) e incorporar mecanismos de refresco dinámico para las fugas analógicas, se logra precisión sin castigos excesivos de energía.",
+        "zh": "所提出的模型将传统的“物理量-电压-ADC”模式转变为使用D触发器的“时间数字转换器（TDC）”。通过比较数据信号与时钟的到达时间（D早于CLK为0，迟于CLK为1），并结合动态刷新机制来处理模拟漏电，从而在没有极端功耗惩罚的情况下实现精度。",
+        "ja": "提案されたモデルは、従来の「物理量→電圧→ADC」から、Dフリップフロップを使用した時間デジタル変換器（TDC）への移行を提案します。データ信号とクロックの到着時間を比較し（Dが早い場合は0、遅い場合は1）、アナログ漏れに対処するための動的リフレッシュメカニズムを組み込むことで、過剰な電力消費なしに精度を実現します。"
+      },
+      "outcome": {
+        "en": "Successfully analyzed a functional time-domain temperature sensor build and gained deep insights into hardware-level limitations, recognizing why digital designers abstract variations while analog designs require constant dynamic compensation.",
+        "es": "Se analizó con éxito un diseño funcional de sensor de temperatura en el dominio del tiempo y se obtuvieron profundas perspectivas sobre las limitaciones a nivel de hardware, reconociendo por qué los diseñadores digitales abstraen las variaciones mientras que los diseños analógicos requieren compensación dinámica constante.",
+        "zh": "成功分析了一个功能性时域温度传感器的构建，并对硬件级限制有了深入的见解，认识到为什么数字设计人员将变化抽象化，而模拟设计则需要持续的动态补偿。",
+        "ja": "機能的な時間領域温度センサーの構築に成功し、ハードウェアレベルの制限について深い洞察を得ました。デジタル設計者が変動を抽象化する一方で、アナログ設計では定数的な動的補償が必要である理由を理解しました。"
+      }
+    },
+    "quote": {
+      "en": "Digital designers do not care about variations; they only care about zeros and ones.",
+      "es": "A los diseñadores digitales no les importan las variaciones; solo les importan los ceros y los unos.",
+      "zh": "数字设计人员不关心变化；他们只关心零和一。",
+      "ja": "デジタル設計者は変動を気にせず、0と1だけを気にします。"
+    },
+    "institution": [
+      "kyutech"
+    ],
+    "branch": {
+      "en": "Academic",
+      "es": "Académico",
+      "zh": "学术",
+      "ja": "学術"
+    },
+    "profile_image":"images/TDC7.jpg",
+    "images":[
+      "images/TDC1.jpg",
+      "images/TDC2.jpg",
+      "images/TDC3.jpg",
+      "images/TDC4.jpg",
+      "images/TDC5.jpg",
+      "images/TDC6.jpg",
+      "images/TDC7.jpg",
+      "images/TDC8.jpg",
+      "images/TDC9.jpg",
+      "images/TDC10.jpg",
+      "images/TDC11.jpg",
+      "images/TDC12.jpg",
+      "images/TDC13.jpg",
+      "images/TDC14.jpg",
+      "images/TDC15.jpg",
+      "images/TDC16.jpg",
+      "images/TDC17.jpg",
+      "images/TDC18.jpg",
+      "images/TDC19.jpg",
+      "images/TDC20.jpg",
+      "images/TDC21.jpg",
+      "images/TDC22.jpg",
+      "images/TDC23.jpg"],
+    "visible":true
+  },
+  {
+    "id": 71,
+    "title": {
+      "en": "Program Siswapreneur StartupBiz",
+      "es": "Programa Siswapreneur StartupBiz",
+      "zh": "Siswapreneur StartupBiz 创业项目",
+      "ja": "Siswapreneur StartupBiz プログラム"
+    },
+    "summary": {
+      "en": "Participated in an intensive entrepreneurial workshop led by Prof. Yujiko Kamigo. Explored modern co-creation marketing, shifting away from transactional sales toward sustainable, customer-centric value creation using a comprehensive 9-step MVC strategic framework.",
+      "es": "Participé en un taller empresarial intensivo dirigido por la Prof. Yujiko Kamigo. Se exploró el marketing de co-creación moderno, alejándose de las ventas transaccionales hacia la creación de valor sostenible centrada en el cliente mediante un marco estratégico MVC integral de 9 pasos.",
+      "zh": "参加了由上郷友子教授主持的密集型创业工作坊。探讨了现代共创营销，通过全面的9步骤MVC战略框架，从交易型销售转向可持续的、以客户为中心的价值创造。",
+      "ja": "上郷友子教授が主導する集中的な起業家ワークショップに参加しました。包括的な9ステップのMVC戦略フレームワークを使用して、従来のトランザクション型販売から持続可能な顧客中心の価値創造へと移行する、現代の共創マーケティングについて学びました。"
+    },
+    "category": {
+      "en": "Professional",
+      "es": "Profesional",
+      "zh": "专业",
+      "ja": "プロフェッショナル"
+    },
+    "tags": {
+      "en": [
+        "Startup Business",
+        "Marketing Strategy",
+        "Value Co-Creation",
+        "MVC Framework"
+      ],
+      "es": [
+        "Negocio de Startups",
+        "Estrategia de Marketing",
+        "Creación de Valor",
+        "Marco MVC"
+      ],
+      "zh": [
+        "创业商业",
+        "市场营销策略",
+        "价值共创",
+        "MVC框架"
+      ],
+      "ja": [
+        "スタートアップビジネス",
+        "マーケティング戦略",
+        "価値共創",
+        "MVCフレームワーク"
+      ]
+    },
+    "start": null,
+    "finish": "2026-11-10",
+    "content": {
+      "problem": {
+        "en": "A good product or business idea often fails due to inadequate marketing or a superficial understanding of customer needs. Traditional sales focus on short-term persuasion and closing transactions, which is insufficient for long-term sustainable growth.",
+        "es": "Un buen producto o idea de negocio a menudo fracasa debido a un marketing inadecuado o a una comprensión superficial de las necesidades del cliente. Las ventas tradicionales se centran en la persuasión a corto plazo y el cierre de transacciones, lo cual es insuficiente para un crecimiento sostenible a largo plazo.",
+        "zh": "一个好的产品或商业创意往往由于营销不当或对客户需求理解肤浅而失败。传统销售侧重于短期说服和促成交易，这对于长期的可持续增长是不够的。",
+        "ja": "優れた製品やビジネスアイデアも、不適切なマーケティングや顧客ニーズの表面的な理解によって失敗することがよくあります。従来の営業は短期的な説得や取引の成立に重点を置いており、長期的な持続的成長には不十分です。"
+      },
+      "approach": {
+        "en": "Adopted the modern definition of marketing as value co-creation that bridges market needs with business value. Mastered the 5-phase 9-step MVC framework: defining SMART goals and performing environmental analysis (Phase 1), segmenting and positioning (Phase 2), designing the 4Ps marketing mix (Phase 3), mapping strategies and tactics (Phase 4), and executing with verification loops (Phase 5).",
+        "es": "Se adoptó la definición moderna de marketing como co-creación de valor que vincula las necesidades del mercado con el valor comercial. Se dominó el marco MVC de 5 fases y 9 pasos: definición de objetivos SMART y análisis ambiental (Fase 1), segmentación y posicionamiento (Fase 2), diseño de la mezcla de marketing de las 4Ps (Fase 3), mapeo de estrategias y tácticas (Fase 4), y ejecución con bucles de verificación (Fase 5).",
+        "zh": "采用了将营销定义为连接市场需求与商业价值的价值共创的现代理念。掌握了5阶段9步骤的MVC框架：定义SMART目标与环境分析（第一阶段）、细分与定位（第二阶段）、设计4P营销组合（第三阶段）、制定战略与战术（第四阶段）、以及通过验证循环进行执行（第五阶段）。",
+        "ja": "マーケティングを市場ニーズとビジネス価値を結びつける価値共創と定義する現代的な概念を採用しました。5フェーズ9ステップのMVCフレームワーク（SMART目標の設定と環境分析、セグメンテーションとポジショニング、4Pマーケティングミックスの設計、戦略と戦術のマッピング、検証ループを伴う実行）を習得しました。"
+      },
+      "outcome": {
+        "en": "Gained actionable expertise in empathy-driven value propositioning, data utilization, and agile execution loops, ensuring that future technical projects are backed by sustainable growth engines and deep customer insights.",
+        "es": "Se adquirió experiencia práctica en propuestas de valor impulsadas por la empatía, utilización de datos y bucles de ejecución ágil, asegurando que los futuros proyectos técnicos estén respaldados por motores de crecimiento sostenible y profundos conocimientos del cliente.",
+        "zh": "获得了以同理心驱动的价值主张、数据利用和敏捷执行循环方面的实操专业知识，确保未来的技术项目能够得到可持续增长引擎和深厚客户洞察的支持。",
+        "ja": "共感を重視したバリュープロポジション、データ活用、アジャイルな実行ループに関する実践的な専門知識を獲得し、将来の技術プロジェクトが持続可能な成長エンジンと深い顧客インサイトに裏打ちされるようにしました。"
+      }
+    },
+    "quote": {
+      "en": "Marketing is the engine of sustainable business growth; true strategy targets the bottom of the iceberg.",
+      "es": "El marketing es el motor del crecimiento empresarial sostenible; la estrategia real apunta al fondo del iceberg.",
+      "zh": "营销是可持续商业增长的引擎；真正的战略瞄准冰山底部。",
+      "ja": "マーケティングは持続可能なビジネス成長のエンジンであり、真の戦略は氷山の水面下をターゲットにします。"
+    },
+    "institution": [
+      "kyutech"
+    ],
+    "branch": {
+      "en": "Professional",
+      "es": "Profesional",
+      "zh": "专业",
+      "ja": "プロフェッショナル"
+    },
+    "profile_image":"images/startupBiz1.jpeg",
+    "images":[
+      "images/startupBiz1.jpeg",
+      "images/startupBiz3.jpg",
+      "images/startupBiz4.jpg",
+      "images/startupBiz5.jpg",
+      "images/startupBiz2.jpg"
+    ],
+    "visible": true
+  },
+  {
+    "id": 72,
+    "title": {
+      "en": "Rakuten Card Office Tour",
+      "es": "Visita a las oficinas de Rakuten Card",
+      "zh": "Rakuten Card 公司参访",
+      "ja": "楽天カード オフィス見学ツアー"
+    },
+    "summary": {
+      "en": "Attended an industry office tour at Rakuten Card hosted by Hirao Yuto. Explored large-scale fintech systems, modern tech stacks (Java, C#, Oracle, Apache Spark), and data intelligence AI initiatives, while gaining insight into corporate engineering workflows and mentorship structures.",
+      "es": "Asistí a una visita industrial a las oficinas de Rakuten Card dirigida por Hirao Yuto. Se exploraron sistemas fintech a gran escala, pilas tecnológicas modernas (Java, C#, Oracle, Apache Spark) e iniciativas de IA de inteligencia de datos, obteniendo una visión de los flujos de trabajo de ingeniería corporativa y las estructuras de mentoría.",
+      "zh": "参加了由平尾悠人主持的 Rakuten Card 企业参访。深入了解了大规模金融科技系统、现代技术栈（Java、C#、Oracle、Apache Spark）以及数据智能AI计划，同时领略了企业工程工作流与导师制架构。",
+      "ja": "平尾悠人氏が主催する楽天カードのオフィス見学ツアーに参加しました。大規模なフィンテックシステム、最新の技術スタック（Java、C#、Oracle、Apache Spark）、データインテリジェンスAIの取り組みについて探求し、企業のエンジニアリングワークフローやメンターシップ体制についての洞察を得ました。"
+    },
+    "category": {
+      "en": "Professional",
+      "es": "Profesional",
+      "zh": "专业",
+      "ja": "プロフェッショナル"
+    },
+    "tags": {
+      "en": [
+        "Fintech Infrastructure",
+        "Data Intelligence",
+        "Corporate Culture",
+        "Software Engineering"
+      ],
+      "es": [
+        "Infraestructura Fintech",
+        "Inteligencia de Datos",
+        "Cultura Corporativa",
+        "Ingeniería de Software"
+      ],
+      "zh": [
+        "金融科技基础设施",
+        "数据智能",
+        "企业文化",
+        "软件工程"
+      ],
+      "ja": [
+        "フィンテックインフラ",
+        "データインテリジェンス",
+        "企業文化",
+        "ソフトウェアエンジニアリング"
+      ]
+    },
+    "start": null,
+    "finish": "2026-11-12",
+    "content": {
+      "problem": {
+        "en": "Managing high-volume, secure real-time financial transactions while scaling customer services and bridging merchants, customers, and fulfillment services requires robust enterprise architecture and seamless cross-functional team collaboration.",
+        "es": "La gestión de transacciones financieras en tiempo real, seguras y de alto volumen, a la vez que se escalan los servicios al cliente y se conectan comerciantes, clientes y servicios de entrega, requiere una arquitectura empresarial robusta y una colaboración fluida entre equipos multifuncionales.",
+        "zh": "在扩展客户服务、连接商户、客户和履行服务的同时，管理高并发、安全的实时金融交易，需要强大稳健的企业架构以及无缝跨职能团队协作。",
+        "ja": "加盟店、顧客、配送サービスを結びつけながら、顧客サービスを拡大しつつ高容量で安全なリアルタイム金融取引を管理するには、堅牢なエンタープライズアーキテクチャとシームレスな部門横断的チームコラボレーションが必要です。"
+      },
+      "approach": {
+        "en": "Explored Rakuten Card's dual-division system layout ('Original' for design/product/data intelligence and 'Battle' for payment systems, services, and infrastructure). Analyzed their diverse technology ecosystem utilizing Java, C#, Python, Kafka, PostgreSQL, BigQuery, and Databricks, alongside internal operational flows like Base Camp, lightning talks, and rigorous new-graduate onboarding pipelines.",
+        "es": "Se exploró la estructura de sistemas de doble división de Rakuten Card ('Original' para diseño/producto/inteligencia de datos y 'Battle' para sistemas de pago, servicios e infraestructura). Se analizó su diverso ecosistema tecnológico utilizando Java, C#, Python, Kafka, PostgreSQL, BigQuery y Databricks, junto con flujos operativos internos como Base Camp, charlas relámpago y rigurosas tuberías de incorporación para nuevos graduados.",
+        "zh": "探讨了 Rakuten Card 的双分部系统布局（负责设计/产品/数据智能的“Original”分部与负责支付系统、服务及基础设施的“Battle”分部）。分析了其利用 Java、C#、Python、Kafka、PostgreSQL、BigQuery 和 Databricks 的多元技术生态系统，以及诸如大本营（Base Camp）、闪电演讲和严格的应届生入职流水线等内部运营流程。",
+        "ja": "楽天カードの二大システム部門（デザイン・プロダクト・データインテリジェンスを担当する「オリジナル」と、決済システム・サービス・インフラを担当する「バトル」）の構造を探求しました。Java、C#、Python、Kafka、PostgreSQL、BigQuery、Databricksを活用した多様なテクノロジーエコシステムや、ベースキャンプ、ライトニングトーク、新卒者向けの高水準なオンボーディングパイプラインなどの内部運用フローについて分析しました。"
+      },
+      "outcome": {
+        "en": "Gained valuable perspective on how enterprise data intelligence, real-time application engineering, and daily continuous improvement practices ('daily life problem' solving) directly translate technical capabilities into measurable business value.",
+        "es": "Se obtuvo una valiosa perspectiva sobre cómo la inteligencia de datos empresarial, la ingeniería de aplicaciones en tiempo real y las prácticas de mejora continua diaria (resolución de problemas de la vida diaria) traducen directamente las capacidades técnicas en valor comercial mensurable.",
+        "zh": "获得了关于企业数据智能、实时应用工程以及日常持续改进实践（解决“日常生活问题”）如何将技术能力直接转化为可衡量商业价值的宝贵视角。",
+        "ja": "エンタープライズデータインテリジェンス、リアルタイムアプリケーションエンジニアリング、日々の継続的改善プラクティス（「日常生活の問題」の解決）が、技術的能力をどのように測定可能なビジネス価値に直接変換するかについての貴重な視点を得ました。"
+      }
+    },
+    "quote": {
+      "en": "The ability to strategically utilize data and translate it into business value is a direct factor linked to success.",
+      "es": "La capacidad de utilizar estratégicamente los datos y traducirlos en valor comercial es un factor directamente vinculado al éxito.",
+      "zh": "战略性利用数据并将其转化为商业价值的能力是与成功直接相关的关键要素。",
+      "ja": "データを戦略的に活用し、それをビジネス価値に変換する能力は、成功に直結する直接的な要素です。"
+    },
+    "institution": "rakuten-card",
+    "branch": {
+      "en": "Professional",
+      "es": "Profesional",
+      "zh": "专业",
+      "ja": "プロフェッショナル"
     },
     "visible":true
   }
