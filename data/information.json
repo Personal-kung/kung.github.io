@@ -6711,10 +6711,10 @@
       "es": "Workshop: Construyendo el Portafolio Personal Usando GitHub Pages"
     },
     "summary": {
-      "en": "Taught an intensive 90-minute technical workshop in collaboration with IEEE Young Professionals Panama, targeted at engineering students and recent graduates from UTP via Google Meet. The session focused on structuring professional and academic career data to design an effective personal portfolio website using VS Code, Git, and GitHub Pages. Provided attendees with a baseline template repository to kickstart their personal web development instantly.",
-      "zh": "与 IEEE 巴拿马青年专业人员委员会合作，通过 Google Meet 主办了一场面向 UTP 工程专业学生和应届毕业生的 90 分钟高强度技术工作坊。重点讲解如何组织职业与学术经历，利用 VS Code、Git 和 GitHub Pages 构建高效的个人作品集网站。为参与者提供了一个包含简单模板的基础代码库，帮助他们立即启动项目。",
-      "ja": "IEEE Young Professionals Panamaとの共催により、Google Meetを介してUTPの工学部学生や新卒業生を対象とした90分の集中技術ワークショップを開催しました。VS Code、Git、GitHub Pagesを活用してキャリアや学歴の情報を体系化し、効果的な個人ポートフォリオサイトを構築する方法を解説しました。参加者にはシンプルなテンプレートを備えたベースリポジトリが提供され、即座にプロジェクトを開始できるようサポートしました。",
-      "es": "Impartí un taller técnico de 90 minutos en colaboración con IEEE Young Professionals Panamá, dirigido principalmente a estudiantes y recién graduados de la UTP a través de Google Meet. La sesión se centró en cómo estructurar la trayectoria profesional y académica para crear un portafolio web efectivo utilizando VS Code, Git y GitHub Pages. Los participantes recibieron un repositorio base con una plantilla sencilla para poner en marcha sus proyectos de inmediato."
+      "en": "Facilitated an international academic collaboration between Kyushu Institute of Technology (Kyutech) and IEEE Young Professionals Panama, connecting the university's workshop presenters with an engineering audience in Panama. Served as the international institutional liaison and Japanese-to-Spanish localization facilitator, translating coordination meetings and proofreading educational materials to preserve their technical accuracy and contextual relevance. Additionally, delivered a 30-minute live Google Meet demonstration covering personal portfolio customization with Visual Studio Code, Git repository management, committing and pushing changes to GitHub, and deployment through GitHub Pages. The initiative reached approximately 50 individual attendees.",
+      "es": "Facilité una colaboración académica internacional entre Kyushu Institute of Technology (Kyutech) e IEEE Young Professionals Panamá, conectando a los ponentes del taller de la universidad con una audiencia de ingeniería en Panamá. Actué como enlace institucional internacional y facilitador de la localización del japonés al español, traduciendo reuniones de coordinación y revisando materiales educativos para preservar su precisión técnica y pertinencia contextual. Además, impartí una demostración técnica en vivo de 30 minutos mediante Google Meet, en la que abordé la personalización de portafolios personales con Visual Studio Code, la gestión de repositorios Git, la creación de commits y el envío de cambios a GitHub, así como el despliegue mediante GitHub Pages. La iniciativa alcanzó aproximadamente a 50 asistentes individuales.",
+      "zh": "促成了日本九州工业大学（Kyutech）与 IEEE Young Professionals Panama 之间的国际学术合作，将大学工作坊的主讲人员与巴拿马的工程专业受众联系起来。担任国际机构联络人及日译西本地化协调人员，负责翻译协调会议并校对教学材料，以确保技术准确性和语境适切性。此外，通过 Google Meet 进行了为时 30 分钟的实时技术演示，涵盖使用 Visual Studio Code 定制个人作品集、管理 Git 代码仓库、提交并推送更改至 GitHub，以及通过 GitHub Pages 部署网站。该倡议共覆盖约 50 名个人参与者。",
+      "ja": "九州工業大学（Kyutech）とIEEE Young Professionals Panamaとの国際学術連携を促進し、大学側のワークショップ講師とパナマの工学分野の参加者をつなぎました。国際機関間の連絡調整役および日本語からスペイン語へのローカライズ担当として、調整会議の通訳と教材の校正を行い、技術的な正確性と文脈上の適切性を確保しました。さらに、Google Meetを通じて30分間の技術デモンストレーションを実施し、Visual Studio Codeによる個人ポートフォリオのカスタマイズ、Gitリポジトリの管理、GitHubへのコミットとプッシュ、GitHub Pagesによるウェブサイトのデプロイまでの一連のワークフローを実演しました。この取り組みには約50名の個人参加者が参加しました。"
     },
     "category": {
       "en": "Academic",
@@ -6724,56 +6724,56 @@
     },
     "tags": {
       "en": [
-        "<strong>GitHub Pages</strong>",
-        "<strong>Web Portfolio</strong>",
-        "<strong>Git & VS Code</strong>",
-        "<strong>Technical Teaching</strong>"
+        "<strong>International Academic Collaboration</strong>",
+        "<strong>Institutional Liaison</strong>",
+        "<strong>Multilingual Technical Communication</strong>",
+        "<strong>GitHub Pages & Web Development</strong>"
       ],
       "es": [
-        "<strong>GitHub Pages</strong>",
-        "<strong>Portafolio Web</strong>",
-        "<strong>Git y VS Code</strong>",
-        "<strong>Enseñanza Técnica</strong>"
+        "<strong>Colaboración Académica Internacional</strong>",
+        "<strong>Enlace Institucional</strong>",
+        "<strong>Comunicación Técnica Multilingüe</strong>",
+        "<strong>GitHub Pages y Desarrollo Web</strong>"
       ],
       "zh": [
-        "<strong>GitHub Pages</strong>",
-        "<strong>个人作品集</strong>",
-        "<strong>Git 与 VS Code</strong>",
-        "<strong>技术教学</strong>"
+        "<strong>国际学术合作</strong>",
+        "<strong>机构联络协调</strong>",
+        "<strong>多语言技术沟通</strong>",
+        "<strong>GitHub Pages 与 Web 开发</strong>"
       ],
       "ja": [
-        "<strong>GitHub Pages</strong>",
-        "<strong>Webポートフォリオ</strong>",
-        "<strong>Git & VS Code</strong>",
-        "<strong>技術教育</strong>"
+        "<strong>国際学術連携</strong>",
+        "<strong>国際機関間の連絡調整</strong>",
+        "<strong>多言語技術コミュニケーション</strong>",
+        "<strong>GitHub Pages・Web開発</strong>"
       ]
     },
     "start": null,
     "finish": "2026-09-28",
     "content": {
       "problem": {
-        "en": "<p>Many engineering students and recent graduates possess exceptional technical skills but often lack a structured strategy to present their professional and academic background attractively to recruiters. Without a centralized digital web presence, standing out in a competitive job market becomes challenging.</p><p>Furthermore, version control and deployment tools like Git and GitHub Pages can feel intimidating for beginners stepping into front-end web development without guided instruction.</p>",
-        "zh": "<p>许多工程专业学生和应届毕业生拥有出色的技术能力，但往往缺乏结构化的策略来向招聘人员展示其职业和学术背景。如果没有集中的数字化网络展示，在竞争激烈的就业市场中脱颖而出将变得极具挑战性。</p><p>此外，对于没有得到指导而踏入前端网页开发的初学者来说，Git 和 GitHub Pages 等版本控制与部署工具往往令人望而生畏。</p>",
-        "ja": "<p>多くの工学部学生や新卒業生は優れた技術力を持ちながらも、自身の経歴や学歴をリクルーターに向けて魅力的に提示するための体系的な戦略を欠いていることがよくあります。集中化されたデジタル上の存在感がなければ、競争の激しい労働市場で目立つことは困難です。</p><p>さらに、ガイダンスなしでフロントエンド開発に踏み出す初心者にとって、GitやGitHub Pagesといったバージョン管理・デプロイツールは敷居が高く感じられることがあります。</p>",
-        "es": "<p>Muchos estudiantes de ingeniería y recién graduados poseen habilidades técnicas excepcionales, pero a menudo carecen de una estrategia estructurada para presentar su experiencia profesional y académica de manera atractiva para los reclutadores. Sin una presencia web digital centralizada, es difícil destacar en un mercado laboral altamente competitivo.</p><p>Además, las herramientas de control de versiones y despliegue como Git y GitHub Pages pueden parecer intimidantes para quienes se inician en el desarrollo web front-end sin una guía práctica.</p>"
+        "en": "<p>Sharing technical education across international academic and professional communities requires more than making educational materials available. Differences in language, technical terminology, and institutional context can create barriers to effective knowledge transfer between presenters and participants.</p><p>This initiative connected Kyushu Institute of Technology (Kyutech) in Japan with IEEE Young Professionals Panama, creating an opportunity to extend an originally Japanese university-developed workshop to an international engineering audience. Effective coordination and accurate localization were essential to maintaining the educational content's original technical meaning while making it accessible to Spanish-speaking participants.</p>",
+        "es": "<p>Compartir conocimientos técnicos entre comunidades académicas y profesionales internacionales requiere más que poner materiales educativos a disposición de los participantes. Las diferencias lingüísticas, terminológicas y de contexto institucional pueden generar barreras para una transferencia efectiva de conocimientos entre ponentes y asistentes.</p><p>Esta iniciativa conectó a Kyushu Institute of Technology (Kyutech), en Japón, con IEEE Young Professionals Panamá, creando la oportunidad de extender un taller desarrollado originalmente por la universidad japonesa a una audiencia internacional de ingeniería. La coordinación efectiva y una localización precisa fueron fundamentales para preservar el significado técnico original del contenido educativo y facilitar su comprensión por parte de los participantes hispanohablantes.</p>",
+        "zh": "<p>在国际学术与专业社群之间分享技术教育内容，不仅仅是提供教学材料。语言、技术术语和机构背景方面的差异，都可能成为主讲人员与参与者之间有效知识传递的障碍。</p><p>本次倡议建立了日本九州工业大学（Kyutech）与 IEEE Young Professionals Panama 之间的联系，使原由日本大学开发的工作坊得以面向国际工程专业受众开展。有效的机构协调和准确的本地化工作对于保留教学内容原有的技术含义，同时使西班牙语参与者能够理解相关内容至关重要。</p>",
+        "ja": "<p>国際的な学術・専門コミュニティ間で技術教育を共有するには、教材を提供するだけでは十分ではありません。言語、技術用語、組織文化の違いは、講師と参加者の間における効果的な知識移転の障壁となる可能性があります。</p><p>本取り組みでは、日本の九州工業大学（Kyutech）とIEEE Young Professionals Panamaを結び、同大学で開発されたワークショップを国際的な工学分野の参加者に届ける機会を創出しました。教育内容の本来の技術的意味を維持しながらスペイン語話者にも適切に伝えるため、効果的な組織間調整と正確なローカライズが重要な役割を果たしました。</p>"
       },
       "approach": {
-        "en": "<p>Designed and facilitated an interactive 90-minute live session via Google Meet structured to guide the audience step-by-step through portfolio creation. Began by breaking down the ideal taxonomy of a digital resume: categorizing projects, emphasizing achievements, and writing concise professional summaries.</p><p>Then, conducted a live coding demonstration using VS Code and Git, showing how to clone a pre-designed baseline repository, customize content structure, and deploy the website instantly and automatically via GitHub Pages.</p>",
-        "zh": "<p>通过 Google Meet 设计并主持了一场 90 分钟的互动直播课程，分步引导观众创建个人作品集。首先剖析数字简历的理想分类体系：如何对项目进行分类、突出成就并撰写简洁的职业总结。</p><p>随后，使用 VS Code 和 Git 进行了现场编码演示，展示了如何克隆预先设计的基础代码库、定制内容结构，并通过 GitHub Pages 自动免费部署网站。</p>",
-        "ja": "<p>Google Meetを通じて90分のインタラクティブなライブセッションを設計・ファシリテートし、ポートフォリオ作成の全プロセスを段階的にガイドしました。まず、デジタルレジュメの理想的な分類体系（プロジェクトの分類、成果の強調、簡潔なプロフェッショナルサマリーの書き方）を分解して説明しました。</p><p>次に、VS CodeとGitを使用したライブコーディングデモを行い、事前設計されたベースリポジトリのクローン方法、コンテンツ構造のカスタマイズ、そしてGitHub Pagesを介した自動かつ無料のウェブサイトデプロイ手順を実演しました。</p>",
-        "es": "<p>Diseñé y facilité una sesión práctica de 90 minutos a través de Google Meet estructurada para guiar paso a paso a la audiencia en la creación de su portafolio. Comencé desglosando la taxonomía ideal de un currículum digital: cómo categorizar proyectos, destacar logros y redactar resúmenes profesionales concisos.</p><p>Luego, conduje una demostración en vivo utilizando VS Code y Git, mostrando cómo clonar un repositorio base prediseñado, personalizar la estructura de contenido y desplegar el sitio web de forma gratuita y automática mediante GitHub Pages.</p>"
+        "en": "<p><strong>International Institutional Coordination:</strong> Established and facilitated communication between the original workshop presenters at Kyutech and IEEE Young Professionals Panama. Served as the international liaison, coordinating meetings and supporting communication between both organizations.</p><p><strong>Multilingual Communication and Localization:</strong> Translated coordination meetings and reviewed educational materials to ensure appropriate Japanese-to-Spanish localization. This involved proofreading terminology, contextual accuracy, and the clarity of the translated content while preserving the original workshop structure and educational materials.</p><p><strong>Live Technical Demonstration:</strong> Participated in a 30-minute Google Meet session, delivering a practical demonstration of the complete personal portfolio customization and deployment workflow. Using Visual Studio Code, demonstrated local website editing, Git repository management, committing and pushing modifications to GitHub, and verifying the resulting website deployment through GitHub Pages.</p>",
+        "es": "<p><strong>Coordinación Institucional Internacional:</strong> Establecí y facilité la comunicación entre los ponentes originales del taller en Kyutech e IEEE Young Professionals Panamá. Actué como enlace internacional, coordinando reuniones y apoyando la comunicación entre ambas organizaciones.</p><p><strong>Comunicación Multilingüe y Localización:</strong> Interpreté reuniones de coordinación y revisé materiales educativos para garantizar una localización adecuada del japonés al español. Este trabajo incluyó la revisión de terminología, precisión contextual y claridad del contenido traducido, preservando la estructura original del taller y sus materiales educativos.</p><p><strong>Demostración Técnica en Vivo:</strong> Participé en una sesión de 30 minutos mediante Google Meet, durante la cual realicé una demostración práctica del flujo completo de personalización y despliegue de un portafolio personal. Utilizando Visual Studio Code, mostré la edición local del sitio web, la gestión de repositorios Git, la creación de commits y el envío de modificaciones a GitHub, así como la verificación del despliegue del sitio mediante GitHub Pages.</p>",
+        "zh": "<p><strong>国际机构协调：</strong>建立并促进了 Kyutech 原工作坊主讲人员与 IEEE Young Professionals Panama 之间的沟通。担任国际联络人，负责协调会议并支持两个组织之间的交流。</p><p><strong>多语言沟通与本地化：</strong>为协调会议提供口译，并审校教学材料，以确保日语至西班牙语的本地化准确适当。相关工作包括检查技术术语、语境准确性和译文清晰度，同时保留原工作坊的结构及教学材料。</p><p><strong>实时技术演示：</strong>参与了一场通过 Google Meet 进行的 30 分钟线上会议，并实际演示了个人作品集从定制到部署的完整工作流程。使用 Visual Studio Code 展示本地网站编辑、Git 代码仓库管理、创建提交记录并将修改推送至 GitHub，以及通过 GitHub Pages 验证网站部署结果。</p>",
+        "ja": "<p><strong>国際機関間の連絡調整：</strong>Kyutechのワークショップ講師とIEEE Young Professionals Panamaとの間のコミュニケーションを構築・促進しました。国際連絡担当として会議を調整し、両組織間の意思疎通を支援しました。</p><p><strong>多言語コミュニケーションとローカライズ：</strong>調整会議の通訳を担当するとともに、教材を確認し、日本語からスペイン語への適切なローカライズを支援しました。元のワークショップの構成と教材を維持しながら、専門用語、文脈上の正確性、翻訳内容の明瞭さを校正・確認しました。</p><p><strong>ライブ技術デモンストレーション：</strong>Google Meetによる30分間のセッションに参加し、個人ポートフォリオのカスタマイズから公開までの一連のワークフローを実演しました。Visual Studio Codeを使用したローカル環境でのウェブサイト編集、Gitリポジトリの管理、変更内容のコミットとGitHubへのプッシュ、さらにGitHub Pagesによるウェブサイトのデプロイ結果の確認を行いました。</p>"
       },
       "outcome": {
-        "en": "<p>The workshop successfully empowered dozens of UTP engineering students and young professionals to take their first steps into web development and technical personal branding. Attendees concluded the session with an active repository and the capability to launch and maintain their own live portfolio online.</p><p>The initiative strengthened ties with the academic community and demonstrated the powerful impact of direct technical mentorship on the professional growth of future engineers.</p>",
-        "zh": "<p>该工作坊成功赋能数十名 UTP 工程专业学生和年轻专业人士，迈出了通往网页发展和技术个人品牌建设的第一步。与会者在会后拥有了一个活跃的代码库，并具备了在线部署和维护自己专属作品集的能力。</p><p>该倡议加强了与学术界的联系，并展示了直接的技术指导对未来工程师职业发展的强大影响力。</p>",
-        "ja": "<p>このワークショップは、UTPの工学部学生や若手プロフェッショナル数十名がWeb開発と技術的パーソナルブランディングへの第一歩を踏み出す力を首尾よく与えました。参加者はセッション終了時にアクティブなリポジトリを手に入れ、自身のポートフォリオをオンラインで公開・維持するスキルを身につけました。</p><p>この取り組みは学術コミュニティとの結びつきを強め、直接的な技術メンターシップが将来のエンジニアのキャリア成長に与える大きな影響力を実証しました。</p>",
-        "es": "<p>El taller empoderó con éxito a decenas de estudiantes y jóvenes profesionales de la UTP para dar sus primeros pasos en el desarrollo web y la marca personal técnica. Los asistentes concluyeron la sesión con un repositorio activo y la capacidad de desplegar su propio portafolio en línea.</p><p>La iniciativa fortaleció los lazos con la comunidad académica y demostró el impacto de la mentoría técnica directa en el crecimiento profesional de los futuros ingenieros.</p>"
+        "en": "<p>The initiative established an international academic connection between Kyushu Institute of Technology and IEEE Young Professionals Panama, extending the reach of a university-developed technical workshop to approximately 50 individual attendees in Panama.</p><p>Through institutional coordination, multilingual communication, educational material localization, and direct technical instruction, the collaboration supported cross-border knowledge transfer between Japanese academic presenters and a Spanish-speaking engineering community.</p><p>From a professional development perspective, the experience strengthened my capabilities in international institutional liaison, multilingual technical communication, educational content localization, and practical instruction in web development and version control workflows.</p>",
+        "es": "<p>La iniciativa estableció una conexión académica internacional entre Kyushu Institute of Technology e IEEE Young Professionals Panamá, ampliando el alcance de un taller técnico desarrollado por la universidad hasta aproximadamente 50 asistentes individuales en Panamá.</p><p>Mediante la coordinación institucional, la comunicación multilingüe, la localización de materiales educativos y la instrucción técnica directa, la colaboración facilitó la transferencia transfronteriza de conocimientos entre ponentes académicos japoneses y una comunidad de ingeniería hispanohablante.</p><p>Desde una perspectiva de desarrollo profesional, esta experiencia fortaleció mis capacidades en enlace institucional internacional, comunicación técnica multilingüe, localización de contenidos educativos e instrucción práctica sobre desarrollo web y flujos de trabajo de control de versiones.</p>",
+        "zh": "<p>本次倡议建立了九州工业大学与 IEEE Young Professionals Panama 之间的国际学术联系，使大学开发的技术工作坊得以覆盖巴拿马约 50 名个人参与者。</p><p>通过机构协调、多语言沟通、教学材料本地化以及直接技术指导，此次合作促进了日本学术主讲人员与西班牙语工程专业社群之间的跨境知识传递。</p><p>从职业发展角度来看，这段经历提升了我在国际机构联络、多语言技术沟通、教育内容本地化，以及 Web 开发和版本控制工作流程实践教学方面的能力。</p>",
+        "ja": "<p>本取り組みにより、九州工業大学とIEEE Young Professionals Panamaとの国際的な学術的つながりが構築され、大学で開発された技術ワークショップがパナマの約50名の個人参加者に届けられました。</p><p>組織間の調整、多言語コミュニケーション、教材のローカライズ、直接的な技術指導を通じて、日本の学術講師とスペイン語圏の工学コミュニティとの間の国境を越えた知識移転を支援しました。</p><p>専門能力開発の観点では、この経験を通じて、国際機関間の連絡調整、多言語による技術コミュニケーション、教育コンテンツのローカライズ、ならびにWeb開発とバージョン管理ワークフローに関する実践的な指導能力を高めることができました。</p>"
       },
       "quote": {
-        "en": "An online portfolio isn't just a project showcase; it's the living proof of your evolution as an engineer.",
-        "zh": "在线作品集不仅仅是项目展示，更是你作为工程师不断成长的活生生证明。",
-        "ja": "オンラインポートフォリオは単なるプロジェクトのショーケースではなく、エンジニアとしての進化を示す生きた証拠です。",
-        "es": "Un portafolio en línea no es solo una vitrina de proyectos, es la prueba viva de tu evolución como ingeniero."
+        "en": "International collaboration transforms technical knowledge into shared opportunity, connecting institutions, people, and ideas across languages and borders.",
+        "es": "La colaboración internacional transforma el conocimiento técnico en oportunidades compartidas, conectando instituciones, personas e ideas más allá de las fronteras y los idiomas.",
+        "zh": "国际合作将技术知识转化为共享机遇，让机构、人才与思想跨越语言和国界建立联系。",
+        "ja": "国際協力は技術的な知識を共有の機会へと変え、言語や国境を越えて組織、人々、そしてアイデアを結びつけます。"
       }
     },
     "institution": [
@@ -6786,6 +6786,30 @@
       "ja": "技術教育・メンターシップイニシアチブ",
       "zh": "技术教育与指导倡议"
     },
+    "profile_image": "images/github1.png",
+    "location": "panama",
+    "collaborators": [
+      {
+        "name": "Hana Sugawara",
+        "email": "",
+        "roles": {
+          "en": "Course planner and digital content coordinator",
+          "es": "Planificadora del curso y coordinadora de contenido digital",
+          "zh": "课程策划与数字内容协调员",
+          "ja": "コースプランナーおよびデジタルコンテンツコーディネーター"
+        }
+      },
+      {
+        "name": "Cristal Caceres",
+        "email": "",
+        "roles": {
+          "es": "Enlace institucional y facilitadora de localización en Panama",
+          "en": "Institutional liaison and localization facilitator in Panama",
+          "zh": "机构联络人及巴拿马本地化促进者",
+          "ja": "機関連絡担当者およびパナマのローカライズ促進者"
+        }
+      }
+    ],
     "visible": true
   },
   {
@@ -6797,10 +6821,10 @@
       "ja": "革新的な時間領域アナログ設計とFPGAベースの実装"
     },
     "summary": {
-      "en": "Attended a specialized academic lecture by Prof. Poki Chen focusing on overcoming nanoscale voltage quantization limits by transitioning from traditional ADCs to Time-to-Digital Converters (TDCs). Explored FPGA-based time-domain temperature sensors and the fundamental power-frequency trade-offs in modern circuit design.",
-      "es": "Asistí a una conferencia académica especializada impartida por el Prof. Poki Chen sobre cómo superar los límites de cuantización de voltaje a nanoescala mediante la transición de ADC tradicionales a convertidores de tiempo a digital (TDC). Se exploraron sensores de temperatura en el dominio del tiempo basados en FPGA y las compensaciones fundamentales de potencia y frecuencia.",
-      "zh": "参加了陈柏吉教授的专业学术讲座，重点探讨了通过从传统ADC过渡到时间数字转换器（TDC）来克服纳米级电压量化限制的方法。深入探讨了基于FPGA的时域温度传感器以及现代电路设计中的功耗与频率权衡。",
-      "ja": "陳博吉教授による専門的な学術講演に参加し、従来のアナログ・デジタル変換器（ADC）から時間デジタル変換器（TDC）への移行によってナノスケールの電圧量子化の限界を克服する方法について学びました。FPGAベースの時間領域温度センサーや、現代の回路設計における電力と周波数のトレードオフについて探求しました。"
+      "en": "Attended an advanced technical lecture by Prof. Poki Chen at Kyushu Institute of Technology (Kyutech), exploring time-domain analog circuit design as an alternative to conventional voltage-domain sensing architectures. Examined the transition from Analog-to-Digital Converters (ADCs) to Time-to-Digital Converters (TDCs), including propagation-delay-based temperature sensing and FPGA-based realization. The lecture presented experimental measurements demonstrating comparable outputs with more than 80% resource reduction, while highlighting FPGA reconfigurability and the fundamental trade-offs between clock frequency and power consumption.",
+      "es": "Asistí a una conferencia técnica avanzada impartida por el Prof. Poki Chen en Kyushu Institute of Technology (Kyutech), centrada en el diseño de circuitos analógicos en el dominio del tiempo como alternativa a las arquitecturas convencionales de sensado en el dominio del voltaje. Analicé la transición de los convertidores analógico-digitales (ADC) a los convertidores de tiempo a digital (TDC), incluyendo la medición de temperatura basada en el retardo de propagación y su implementación mediante FPGA. Durante la conferencia se presentaron mediciones experimentales que mostraban resultados comparables con una reducción superior al 80 % en los recursos utilizados, destacando la reconfigurabilidad de las FPGA y las compensaciones fundamentales entre la frecuencia de reloj y el consumo de energía.",
+      "zh": "参加了由陈柏吉教授在九州工业大学（Kyutech）主讲的高级技术讲座，探讨了将时域模拟电路设计作为传统电压域传感架构的替代方案。学习了从模数转换器（ADC）向时间数字转换器（TDC）的架构转变，包括基于信号传播延迟的温度传感以及基于 FPGA 的实现。讲座展示了实验测量结果，表明在保持输出结果具有可比性的情况下，硬件资源使用量减少了 80% 以上，同时强调了 FPGA 的可重构性，以及时钟频率与功耗之间的基本权衡关系。",
+      "ja": "九州工業大学（Kyutech）で陳博吉教授による高度な技術講演に参加し、従来の電圧領域センシングアーキテクチャに代わる時間領域アナログ回路設計について学びました。アナログ・デジタル変換器（ADC）から時間デジタル変換器（TDC）へのアーキテクチャの移行を検討し、伝搬遅延に基づく温度センシングやFPGAによる実現方法について理解を深めました。講演では、同等の出力特性を維持しながらハードウェアリソースを80%以上削減した実験結果が紹介され、FPGAの再構成可能性とクロック周波数・消費電力間の基本的なトレードオフが強調されました。"
     },
     "category": {
       "en": "Academic",
@@ -6810,53 +6834,61 @@
     },
     "tags": {
       "en": [
-        "Time-to-Digital Converter",
-        "FPGA Realization",
-        "Analog Design"
+        "Time-to-Digital Conversion (TDC)",
+        "Time-Domain Analog Design",
+        "FPGA-Based Sensing",
+        "Analog & Digital Circuit Design",
+        "Low-Power Hardware Architecture"
       ],
       "es": [
-        "Convertidor de tiempo a digital",
-        "Realización FPGA",
-        "Diseño analógico"
+        "Conversión de Tiempo a Digital (TDC)",
+        "Diseño Analógico en el Dominio del Tiempo",
+        "Sensado Basado en FPGA",
+        "Diseño de Circuitos Analógicos y Digitales",
+        "Arquitecturas de Hardware de Bajo Consumo"
       ],
       "zh": [
-        "时间数字转换器",
-        "FPGA实现",
-        "模拟设计"
+        "时间数字转换（TDC）",
+        "时域模拟设计",
+        "基于 FPGA 的传感",
+        "模拟与数字电路设计",
+        "低功耗硬件架构"
       ],
       "ja": [
-        "TDC（時間デジタル変換器）",
-        "FPGA実装",
-        "アナログ設計"
+        "時間デジタル変換（TDC）",
+        "時間領域アナログ設計",
+        "FPGAベースのセンシング",
+        "アナログ・デジタル回路設計",
+        "低消費電力ハードウェアアーキテクチャ"
       ]
     },
     "start": null,
     "finish": "2026-11-05",
     "content": {
       "problem": {
-        "en": "At the nanoscale level, voltage quantization becomes extremely difficult as signals are barely distinguishable, and increasing clock frequencies for picosecond error tolerance creates prohibitive power consumption spikes.",
-        "es": "A nivel nanoescala, la cuantización de voltaje se vuelve extremadamente difícil ya que las señales son apenas distinguibles, y el aumento de las frecuencias de reloj para la tolerancia de errores de picosegundos genera picos de consumo de energía prohibitivos.",
-        "zh": "在纳米级水平上，电压量化变得极其困难，因为信号几乎无法区分，且为了达到皮秒级容错而提高时钟频率会导致功耗急剧飙升。",
-        "ja": "ナノスケールレベルでは、信号がほとんど区別がつかなくなるため電圧量子化が非常に困難になり、ピコ秒単位の誤差許容のためにクロック周波数を上げると法外な消費電力の急増を招きます。"
+        "en": "<p>Conventional analog sensing architectures frequently rely on converting physical quantities into voltage signals before digitization through Analog-to-Digital Converters (ADCs). However, as semiconductor technology advances and operating voltage levels decrease, voltage-domain measurement and quantization become increasingly challenging.</p><p>Improving timing resolution by simply increasing clock frequency introduces additional power consumption and design constraints. These challenges motivate alternative circuit architectures capable of representing physical information through time-dependent signal characteristics rather than relying exclusively on voltage-domain measurements.</p>",
+        "es": "<p>Las arquitecturas convencionales de sensado analógico suelen depender de la conversión de magnitudes físicas en señales de voltaje antes de su digitalización mediante convertidores analógico-digitales (ADC). Sin embargo, a medida que avanza la tecnología de semiconductores y disminuyen los niveles de voltaje de operación, la medición y cuantización en el dominio del voltaje se vuelven cada vez más complejas.</p><p>Mejorar la resolución temporal mediante el simple aumento de la frecuencia de reloj introduce un mayor consumo de energía y restricciones adicionales de diseño. Estos desafíos motivan el desarrollo de arquitecturas de circuitos alternativas capaces de representar información física mediante características temporales de las señales, en lugar de depender exclusivamente de mediciones en el dominio del voltaje.</p>",
+        "zh": "<p>传统模拟传感架构通常需要先将物理量转换为电压信号，再通过模数转换器（ADC）进行数字化处理。然而，随着半导体技术的发展以及工作电压水平的降低，电压域测量与量化变得越来越困难。</p><p>单纯通过提高时钟频率来改善时间分辨率，会带来额外的功耗和设计约束。这些挑战推动了替代性电路架构的发展，使其能够通过信号的时间相关特性来表示物理信息，而不再完全依赖电压域测量。</p>",
+        "ja": "<p>従来のアナログセンシングアーキテクチャでは、物理量を電圧信号に変換した後、アナログ・デジタル変換器（ADC）によってデジタル化する方式が一般的です。しかし、半導体技術の進歩に伴って動作電圧が低下するにつれ、電圧領域における測定と量子化はますます困難になります。</p><p>クロック周波数を単純に高めて時間分解能を改善しようとすると、消費電力の増加や設計上の制約が生じます。こうした課題を背景に、電圧領域の測定だけに依存せず、信号の時間的特性を通じて物理情報を表現する代替的な回路アーキテクチャが求められています。</p>"
       },
       "approach": {
-        "en": "The proposed model shifts from physical quantity-to-voltage-to-ADC towards a Time-to-Digital Converter (TDC) using D-flipflops. By comparing the arrival time of data signals versus the clock (D arriving earlier as 0, later as 1), and incorporating dynamic refresh mechanisms to handle analog leakage, precision is achieved without extreme power penalties.",
-        "es": "El modelo propuesto cambia de magnitud física-a-voltaje-a-ADC hacia un Convertidor de Tiempo a Digital (TDC) utilizando flip-flops D. Al comparar el tiempo de llegada de la señal frente al reloj (llegada anterior como 0, posterior como 1) e incorporar mecanismos de refresco dinámico para las fugas analógicas, se logra precisión sin castigos excesivos de energía.",
-        "zh": "所提出的模型将传统的“物理量-电压-ADC”模式转变为使用D触发器的“时间数字转换器（TDC）”。通过比较数据信号与时钟的到达时间（D早于CLK为0，迟于CLK为1），并结合动态刷新机制来处理模拟漏电，从而在没有极端功耗惩罚的情况下实现精度。",
-        "ja": "提案されたモデルは、従来の「物理量→電圧→ADC」から、Dフリップフロップを使用した時間デジタル変換器（TDC）への移行を提案します。データ信号とクロックの到着時間を比較し（Dが早い場合は0、遅い場合は1）、アナログ漏れに対処するための動的リフレッシュメカニズムを組み込むことで、過剰な電力消費なしに精度を実現します。"
+        "en": "<p><strong>Time-Domain Conversion Architecture:</strong> Examined the transition from conventional ADC-based sensing to Time-to-Digital Conversion (TDC), where information is represented through measurable timing intervals. Explored how D flip-flops and clock-referenced sampling can be used to detect relative signal arrival times and translate timing differences into digital information.</p><p><strong>FPGA-Based Temperature Sensing:</strong> Studied a temperature-sensing architecture based on signal propagation delay, in which temperature-dependent timing variations provide the measurement mechanism. The lecture included an explanation of the FPGA realization and briefly presented experimental measurements of the system's behavior.</p><p><strong>FPGA and ASIC Architectural Comparison:</strong> Examined the flexibility of FPGA-based implementations compared with application-specific integrated circuits (ASICs). Experimental results presented during the lecture indicated more than 80% resource reduction while maintaining comparable output characteristics, illustrating the potential of alternative time-domain architectures and hardware resource optimization.</p><p><strong>Power and Frequency Trade-offs:</strong> Analyzed the relationship between clock frequency and power consumption, particularly the limitations of pursuing greater timing precision through continuous frequency increases. The discussion highlighted the importance of architectural innovation rather than relying exclusively on higher operating frequencies.</p>",
+        "es": "<p><strong>Arquitectura de Conversión en el Dominio del Tiempo:</strong> Analicé la transición del sensado convencional basado en ADC hacia la conversión de tiempo a digital (TDC), en la que la información se representa mediante intervalos temporales medibles. Estudié cómo los flip-flops tipo D y el muestreo sincronizado con una señal de reloj pueden utilizarse para detectar los tiempos relativos de llegada de las señales y convertir sus diferencias temporales en información digital.</p><p><strong>Medición de Temperatura Basada en FPGA:</strong> Estudié una arquitectura de sensado de temperatura basada en el retardo de propagación de señales, donde las variaciones temporales dependientes de la temperatura constituyen el mecanismo de medición. La conferencia explicó su implementación mediante FPGA y presentó brevemente mediciones experimentales del comportamiento del sistema.</p><p><strong>Comparación Arquitectónica entre FPGA y ASIC:</strong> Examiné la flexibilidad de las implementaciones basadas en FPGA en comparación con los circuitos integrados de aplicación específica (ASIC). Los resultados experimentales presentados durante la conferencia indicaron una reducción superior al 80 % en los recursos utilizados, manteniendo características de salida comparables. Esto ilustró el potencial de las arquitecturas alternativas en el dominio del tiempo y de la optimización de recursos de hardware.</p><p><strong>Compensaciones entre Consumo de Energía y Frecuencia:</strong> Analicé la relación entre la frecuencia de reloj y el consumo de energía, particularmente las limitaciones de buscar una mayor precisión temporal mediante incrementos continuos de frecuencia. La discusión destacó la importancia de la innovación arquitectónica en lugar de depender exclusivamente de frecuencias de operación más elevadas.</p>",
+        "zh": "<p><strong>时域转换架构：</strong>研究了从传统 ADC 传感架构向时间数字转换（TDC）的转变，其中信息通过可测量的时间间隔来表示。探讨了如何利用 D 触发器和基于时钟的采样机制检测信号的相对到达时间，并将时间差转换为数字信息。</p><p><strong>基于 FPGA 的温度传感：</strong>研究了一种基于信号传播延迟的温度传感架构，其中与温度相关的时间变化构成了测量机制。讲座介绍了该架构的 FPGA 实现，并简要展示了系统行为的实验测量结果。</p><p><strong>FPGA 与 ASIC 架构比较：</strong>研究了基于 FPGA 的实现方式相较于专用集成电路（ASIC）的灵活性。讲座展示的实验结果表明，在保持输出特性具有可比性的情况下，资源使用量减少了 80% 以上，体现了替代性时域架构和硬件资源优化的潜力。</p><p><strong>功耗与频率之间的权衡：</strong>分析了时钟频率与功耗之间的关系，特别是通过持续提高频率来追求更高时间精度所面临的局限性。讨论强调，应重视架构创新，而不是仅仅依赖更高的工作频率。</p>",
+        "ja": "<p><strong>時間領域変換アーキテクチャ：</strong>従来のADCベースのセンシングから、測定可能な時間間隔によって情報を表現する時間デジタル変換（TDC）への移行について検討しました。Dフリップフロップとクロックを基準としたサンプリングを利用し、信号の相対的な到着時間を検出して、その時間差をデジタル情報に変換する仕組みを学びました。</p><p><strong>FPGAベースの温度センシング：</strong>信号の伝搬遅延に基づく温度センシングアーキテクチャについて学びました。この方式では、温度に応じた時間的変化を測定の仕組みとして利用します。講演ではFPGAによる実現方法が説明され、システムの動作に関する実験測定結果も簡潔に紹介されました。</p><p><strong>FPGAとASICのアーキテクチャ比較：</strong>特定用途向け集積回路（ASIC）と比較しながら、FPGAベースの実装が持つ柔軟性について検討しました。講演で紹介された実験結果では、同等の出力特性を維持しながらハードウェアリソースを80%以上削減できることが示され、時間領域を利用した代替アーキテクチャとハードウェアリソース最適化の可能性が示されました。</p><p><strong>消費電力と周波数のトレードオフ：</strong>クロック周波数と消費電力の関係、特に周波数を継続的に高めることで時間精度を向上させようとする手法の限界について分析しました。この議論を通じて、動作周波数の引き上げだけに依存するのではなく、アーキテクチャそのものを工夫することの重要性を理解しました。</p>"
       },
       "outcome": {
-        "en": "Successfully analyzed a functional time-domain temperature sensor build and gained deep insights into hardware-level limitations, recognizing why digital designers abstract variations while analog designs require constant dynamic compensation.",
-        "es": "Se analizó con éxito un diseño funcional de sensor de temperatura en el dominio del tiempo y se obtuvieron profundas perspectivas sobre las limitaciones a nivel de hardware, reconociendo por qué los diseñadores digitales abstraen las variaciones mientras que los diseños analógicos requieren compensación dinámica constante.",
-        "zh": "成功分析了一个功能性时域温度传感器的构建，并对硬件级限制有了深入的见解，认识到为什么数字设计人员将变化抽象化，而模拟设计则需要持续的动态补偿。",
-        "ja": "機能的な時間領域温度センサーの構築に成功し、ハードウェアレベルの制限について深い洞察を得ました。デジタル設計者が変動を抽象化する一方で、アナログ設計では定数的な動的補償が必要である理由を理解しました。"
+        "en": "<p>Gained a deeper understanding of time-domain analog design and its potential applications in sensing architectures, particularly the use of propagation delay as a means of encoding temperature-dependent physical information. The lecture provided exposure to experimental measurements and demonstrated how alternative circuit architectures can achieve comparable output characteristics while substantially reducing hardware resource requirements.</p><p>The comparison between FPGA and ASIC implementations also broadened my understanding of hardware design flexibility, reconfigurability, and implementation trade-offs. Additionally, the discussion of clock frequency and power consumption reinforced the importance of evaluating circuit performance through architectural efficiency rather than frequency scaling alone.</p><p>This experience expanded my technical perspective on analog and digital circuit integration, FPGA-based sensing systems, and alternative approaches to hardware-efficient signal conversion.</p>",
+        "es": "<p>Profundicé mis conocimientos sobre el diseño analógico en el dominio del tiempo y sus posibles aplicaciones en arquitecturas de sensado, particularmente en el uso del retardo de propagación como mecanismo para representar información física dependiente de la temperatura. La conferencia permitió conocer mediciones experimentales y mostró cómo arquitecturas de circuitos alternativas pueden mantener características de salida comparables mientras reducen considerablemente los recursos de hardware necesarios.</p><p>La comparación entre implementaciones FPGA y ASIC también amplió mi comprensión sobre la flexibilidad del diseño de hardware, la reconfigurabilidad y las compensaciones propias de cada implementación. Asimismo, el análisis de la frecuencia de reloj y el consumo de energía reforzó la importancia de evaluar el rendimiento de los circuitos mediante la eficiencia arquitectónica, en lugar de depender únicamente del incremento de frecuencia.</p><p>Esta experiencia amplió mi perspectiva técnica sobre la integración de circuitos analógicos y digitales, los sistemas de sensado basados en FPGA y los enfoques alternativos para lograr una conversión de señales más eficiente en términos de recursos de hardware.</p>",
+        "zh": "<p>加深了对时域模拟设计及其在传感架构中潜在应用的理解，尤其是通过传播延迟来编码与温度相关的物理信息。讲座介绍了实验测量结果，并展示了替代性电路架构如何在保持输出特性具有可比性的同时，大幅减少硬件资源需求。</p><p>FPGA 与 ASIC 实现方式的比较进一步拓展了我对硬件设计灵活性、可重构性以及不同实现方案之间权衡关系的认识。此外，关于时钟频率与功耗的讨论强化了一个重要认识：评估电路性能时，应关注架构效率，而不能仅仅依赖提高工作频率。</p><p>这段经历拓展了我在模拟与数字电路集成、基于 FPGA 的传感系统，以及硬件资源高效利用的信号转换替代方案方面的技术视野。</p>",
+        "ja": "<p>時間領域アナログ設計とそのセンシングアーキテクチャへの応用可能性について理解を深めました。特に、伝搬遅延を利用して温度に依存する物理情報を表現する仕組みについて学びました。講演では実験測定結果に触れる機会があり、代替的な回路アーキテクチャによって、同等の出力特性を維持しながらハードウェアリソースを大幅に削減できることが示されました。</p><p>FPGAとASICの実装方式の比較を通じて、ハードウェア設計の柔軟性、再構成可能性、および実装上のトレードオフに関する理解も深まりました。また、クロック周波数と消費電力に関する議論から、動作周波数の向上だけに依存するのではなく、アーキテクチャの効率性を通じて回路性能を評価する重要性を認識しました。</p><p>この経験により、アナログ・デジタル回路の統合、FPGAベースのセンシングシステム、そしてハードウェアリソースの効率的な利用を目指す信号変換の代替手法について、技術的な視野を広げることができました。</p>"
+      },
+      "quote": {
+        "en": "\"Increasing frequency is a stupid idea.\"",
+        "es": "\"Aumentar la frecuencia es una idea absurda.\"",
+        "zh": "“提高频率是一个愚蠢的想法。”",
+        "ja": "「周波数を上げるのは愚かな考えです。」"
       }
-    },
-    "quote": {
-      "en": "Digital designers do not care about variations; they only care about zeros and ones.",
-      "es": "A los diseñadores digitales no les importan las variaciones; solo les importan los ceros y los unos.",
-      "zh": "数字设计人员不关心变化；他们只关心零和一。",
-      "ja": "デジタル設計者は変動を気にせず、0と1だけを気にします。"
     },
     "institution": [
       "kyutech"
@@ -6867,8 +6899,8 @@
       "zh": "学术",
       "ja": "学術"
     },
-    "profile_image":"images/TDC7.jpg",
-    "images":[
+    "profile_image": "images/TDC7.jpg",
+    "images": [
       "images/TDC1.jpg",
       "images/TDC2.jpg",
       "images/TDC3.jpg",
@@ -6891,8 +6923,9 @@
       "images/TDC20.jpg",
       "images/TDC21.jpg",
       "images/TDC22.jpg",
-      "images/TDC23.jpg"],
-    "visible":true
+      "images/TDC23.jpg"
+    ],
+    "visible": true
   },
   {
     "id": 71,
@@ -6903,10 +6936,10 @@
       "ja": "Siswapreneur StartupBiz プログラム"
     },
     "summary": {
-      "en": "Participated in an intensive entrepreneurial workshop led by Prof. Yujiko Kamigo. Explored modern co-creation marketing, shifting away from transactional sales toward sustainable, customer-centric value creation using a comprehensive 9-step MVC strategic framework.",
-      "es": "Participé en un taller empresarial intensivo dirigido por la Prof. Yujiko Kamigo. Se exploró el marketing de co-creación moderno, alejándose de las ventas transaccionales hacia la creación de valor sostenible centrada en el cliente mediante un marco estratégico MVC integral de 9 pasos.",
-      "zh": "参加了由上郷友子教授主持的密集型创业工作坊。探讨了现代共创营销，通过全面的9步骤MVC战略框架，从交易型销售转向可持续的、以客户为中心的价值创造。",
-      "ja": "上郷友子教授が主導する集中的な起業家ワークショップに参加しました。包括的な9ステップのMVC戦略フレームワークを使用して、従来のトランザクション型販売から持続可能な顧客中心の価値創造へと移行する、現代の共創マーケティングについて学びました。"
+      "en": "Participated in the Siswapreneur StartupBiz program at Kyushu Institute of Technology (Kyutech), led by Prof. Yujiko Kamigo. Explored a structured nine-step, five-phase MVC strategic marketing framework covering business objectives, environmental analysis, market segmentation, targeting, positioning, value proposition development, marketing mix design, strategic planning, tactical execution, and data-driven performance evaluation. Gained a broader understanding of how structured marketing principles connect business objectives with customer value and sustainable growth.",
+      "es": "Participé en el programa Siswapreneur StartupBiz de Kyushu Institute of Technology (Kyutech), dirigido por la Prof. Yujiko Kamigo. Estudié un marco estratégico de marketing MVC estructurado en cinco fases y nueve pasos, que abarca la definición de objetivos empresariales, el análisis del entorno, la segmentación de mercado, la selección del público objetivo, el posicionamiento, el desarrollo de propuestas de valor, el diseño de la mezcla de marketing, la planificación estratégica, la ejecución táctica y la evaluación del desempeño basada en datos. La experiencia amplió mi comprensión de cómo los principios estructurados del marketing conectan los objetivos empresariales con el valor para el cliente y el crecimiento sostenible.",
+      "zh": "参加了由上郷友子教授主讲的九州工业大学（Kyutech）Siswapreneur StartupBiz 项目。学习了一个由五个阶段、九个步骤组成的 MVC 战略营销框架，涵盖商业目标设定、环境分析、市场细分、目标客户选择、市场定位、价值主张设计、营销组合制定、战略规划、战术执行以及数据驱动的绩效评估。这段经历加深了我对结构化营销原则如何将商业目标与客户价值及可持续增长相结合的理解。",
+      "ja": "上郷友子教授が主導する九州工業大学（Kyutech）のSiswapreneur StartupBizプログラムに参加しました。事業目標の設定、環境分析、市場セグメンテーション、ターゲット選定、ポジショニング、価値提案の策定、マーケティングミックスの設計、戦略立案、戦術の実行、データに基づくパフォーマンス評価を網羅する、5つのフェーズ・9つのステップから構成されたMVC戦略的マーケティングフレームワークについて学びました。この経験を通じて、体系的なマーケティングの原則が、事業目標と顧客価値、持続可能な成長をどのように結びつけるかについて理解を深めました。"
     },
     "category": {
       "en": "Professional",
@@ -6916,57 +6949,69 @@
     },
     "tags": {
       "en": [
-        "Startup Business",
-        "Marketing Strategy",
+        "Entrepreneurship",
+        "Strategic Marketing",
         "Value Co-Creation",
-        "MVC Framework"
+        "MVC Framework",
+        "Market Segmentation & Positioning",
+        "Business Strategy",
+        "KPI-Based Performance Analysis"
       ],
       "es": [
-        "Negocio de Startups",
-        "Estrategia de Marketing",
+        "Emprendimiento",
+        "Marketing Estratégico",
         "Creación de Valor",
-        "Marco MVC"
+        "Marco MVC",
+        "Segmentación y Posicionamiento de Mercado",
+        "Estrategia Empresarial",
+        "Análisis del Desempeño Basado en KPI"
       ],
       "zh": [
-        "创业商业",
-        "市场营销策略",
+        "创业",
+        "战略营销",
         "价值共创",
-        "MVC框架"
+        "MVC框架",
+        "市场细分与定位",
+        "商业战略",
+        "基于KPI的绩效分析"
       ],
       "ja": [
-        "スタートアップビジネス",
-        "マーケティング戦略",
+        "起業家精神",
+        "戦略的マーケティング",
         "価値共創",
-        "MVCフレームワーク"
+        "MVCフレームワーク",
+        "市場セグメンテーションとポジショニング",
+        "事業戦略",
+        "KPIに基づくパフォーマンス分析"
       ]
     },
     "start": null,
     "finish": "2026-11-10",
     "content": {
       "problem": {
-        "en": "A good product or business idea often fails due to inadequate marketing or a superficial understanding of customer needs. Traditional sales focus on short-term persuasion and closing transactions, which is insufficient for long-term sustainable growth.",
-        "es": "Un buen producto o idea de negocio a menudo fracasa debido a un marketing inadecuado o a una comprensión superficial de las necesidades del cliente. Las ventas tradicionales se centran en la persuasión a corto plazo y el cierre de transacciones, lo cual es insuficiente para un crecimiento sostenible a largo plazo.",
-        "zh": "一个好的产品或商业创意往往由于营销不当或对客户需求理解肤浅而失败。传统销售侧重于短期说服和促成交易，这对于长期的可持续增长是不够的。",
-        "ja": "優れた製品やビジネスアイデアも、不適切なマーケティングや顧客ニーズの表面的な理解によって失敗することがよくあります。従来の営業は短期的な説得や取引の成立に重点を置いており、長期的な持続的成長には不十分です。"
+        "en": "<p>The Siswapreneur StartupBiz program, conducted at Kyushu Institute of Technology (Kyutech) under the guidance of Prof. Yujiko Kamigo, introduced participants to structured marketing principles and entrepreneurial strategy. The educational session focused on understanding how businesses identify market opportunities, define customer value, establish strategic direction, and translate business objectives into actionable activities.</p><p>The central subject was a five-phase, nine-step MVC strategic marketing framework, providing an organized perspective on the relationship between business planning, market positioning, value delivery, execution, and continuous performance evaluation. The program offered an opportunity to explore the business and strategic dimensions of innovation beyond the technical development of products and solutions.</p>",
+        "es": "<p>El programa Siswapreneur StartupBiz, desarrollado en Kyushu Institute of Technology (Kyutech) bajo la orientación de la Prof. Yujiko Kamigo, introdujo a los participantes en los principios estructurados del marketing y la estrategia empresarial. La sesión educativa se centró en comprender cómo las empresas identifican oportunidades de mercado, definen el valor para sus clientes, establecen una dirección estratégica y convierten los objetivos empresariales en actividades ejecutables.</p><p>El tema central fue un marco de marketing estratégico MVC estructurado en cinco fases y nueve pasos, que proporcionó una perspectiva organizada sobre la relación entre la planificación empresarial, el posicionamiento de mercado, la entrega de valor, la ejecución y la evaluación continua del desempeño. El programa permitió explorar las dimensiones comerciales y estratégicas de la innovación más allá del desarrollo técnico de productos y soluciones.</p>",
+        "zh": "<p>由九州工业大学（Kyutech）举办、上郷友子教授指导的 Siswapreneur StartupBiz 项目，向参与者介绍了系统化营销原则与创业战略。课程重点在于理解企业如何识别市场机会、定义客户价值、确立战略方向，并将商业目标转化为可执行的活动。</p><p>课程的核心内容是一个由五个阶段、九个步骤组成的 MVC 战略营销框架，为理解商业规划、市场定位、价值交付、执行及持续绩效评估之间的关系提供了系统化视角。该项目也使参与者有机会从商业与战略层面探索创新，而不仅仅关注产品和解决方案的技术开发。</p>",
+        "ja": "<p>上郷友子教授の指導のもと、九州工業大学（Kyutech）で実施されたSiswapreneur StartupBizプログラムでは、体系的なマーケティングの原則と起業戦略について学びました。講義では、企業がどのように市場機会を特定し、顧客価値を定義し、戦略的な方向性を確立し、事業目標を実行可能な活動へと落とし込むかが取り上げられました。</p><p>中心的なテーマは、5つのフェーズ・9つのステップから構成されるMVC戦略的マーケティングフレームワークでした。この枠組みを通じて、事業計画、市場でのポジショニング、価値提供、実行、継続的な成果評価の関係を体系的に理解する機会となりました。また、製品やソリューションの技術開発にとどまらず、イノベーションのビジネス面や戦略面についても学ぶことができました。</p>"
       },
       "approach": {
-        "en": "Adopted the modern definition of marketing as value co-creation that bridges market needs with business value. Mastered the 5-phase 9-step MVC framework: defining SMART goals and performing environmental analysis (Phase 1), segmenting and positioning (Phase 2), designing the 4Ps marketing mix (Phase 3), mapping strategies and tactics (Phase 4), and executing with verification loops (Phase 5).",
-        "es": "Se adoptó la definición moderna de marketing como co-creación de valor que vincula las necesidades del mercado con el valor comercial. Se dominó el marco MVC de 5 fases y 9 pasos: definición de objetivos SMART y análisis ambiental (Fase 1), segmentación y posicionamiento (Fase 2), diseño de la mezcla de marketing de las 4Ps (Fase 3), mapeo de estrategias y tácticas (Fase 4), y ejecución con bucles de verificación (Fase 5).",
-        "zh": "采用了将营销定义为连接市场需求与商业价值的价值共创的现代理念。掌握了5阶段9步骤的MVC框架：定义SMART目标与环境分析（第一阶段）、细分与定位（第二阶段）、设计4P营销组合（第三阶段）、制定战略与战术（第四阶段）、以及通过验证循环进行执行（第五阶段）。",
-        "ja": "マーケティングを市場ニーズとビジネス価値を結びつける価値共創と定義する現代的な概念を採用しました。5フェーズ9ステップのMVCフレームワーク（SMART目標の設定と環境分析、セグメンテーションとポジショニング、4Pマーケティングミックスの設計、戦略と戦術のマッピング、検証ループを伴う実行）を習得しました。"
+        "en": "<p><strong>Five-Phase, Nine-Step MVC Strategic Marketing Framework:</strong> The main educational component introduced a structured marketing methodology organized into five interconnected phases, progressing from business foundations to execution and performance evaluation.</p><p><strong>Phase 1 — Foundation (Steps 1–2):</strong></p><p><strong>Step 1: Purpose and SMART Objectives.</strong> Defining the intended business objective through five criteria: Specific, Measurable, Achievable, Relevant, and Time-bound. These criteria establish a clear purpose and provide measurable conditions for evaluating progress.</p><p><strong>Step 2: Situation Analysis.</strong> Examining the business environment through three dimensions:</p><ul><li>Customer: Market size, growth potential, and customer needs.</li><li>Competitors: Strengths, weaknesses, and market share.</li><li>Company: Internal resources, brand value, and distinctive capabilities.</li></ul><p><strong>Phase 2 — Targeting and Values (Steps 3–4):</strong></p><p><strong>Step 3: To Whom — The Audience.</strong> Introducing market segmentation as the process of dividing a broad market into distinct groups according to shared needs or behaviors, followed by targeting the customer segment with the highest potential for business success.</p><p><strong>Step 4: What — The Core Value.</strong> Establishing positioning by defining a unique and defensible place in the target customer's mind. The associated value proposition communicates the specific benefits customers receive and the distinctive value offered in comparison with competitors.</p><p><strong>Phase 3 — Delivery Mechanism (Step 5):</strong></p><p><strong>Step 5: Marketing Mix — The 4Ps.</strong> Examining the four components through which a business delivers value:</p><ul><li>Product: The offering and the value or benefits received by the customer.</li><li>Price: The financial and time-related costs or sacrifices required from the customer.</li><li>Place: The distribution channels and accessibility of the offering.</li><li>Promotion: Communication with customers, emphasizing two-way interaction and dialogue with the brand.</li></ul><p><strong>Phase 4 — Strategy vs. Tactics (Steps 6–7):</strong></p><p><strong>Step 6: Strategy.</strong> Defining the overarching direction and master plan, including the allocation of resources required to achieve the intended business objectives.</p><p><strong>Step 7: Tactics.</strong> Identifying the specific activities through which strategic objectives are pursued. Examples included offline events, content marketing, social media campaigns, and web marketing activities such as search engine optimization (SEO) and online advertising.</p><p><strong>Phase 5 — Action and Growth (Steps 8–9):</strong></p><p><strong>Step 8: Execution.</strong> Implementing the selected tactics, adapting activities with agility, and transitioning from strategic planning to practical application.</p><p><strong>Step 9: Data-Driven Analysis.</strong> Measuring performance through key performance indicators (KPIs), evaluating conversion rates, and identifying bottlenecks to support subsequent adjustments and improvements.</p><p><strong>Collaborative Activity:</strong> The program also incorporated a general collaborative exercise with other participants, providing an opportunity for interaction and teamwork. This activity was independent of the specific MVC framework content.</p>",
+        "es": "<p><strong>Marco Estratégico de Marketing MVC de Cinco Fases y Nueve Pasos:</strong> El principal componente educativo presentó una metodología estructurada de marketing, organizada en cinco fases interconectadas que avanzan desde los fundamentos empresariales hasta la ejecución y la evaluación del desempeño.</p><p><strong>Fase 1 — Fundamentos (Pasos 1–2):</strong></p><p><strong>Paso 1: Propósito y Objetivos SMART.</strong> Definición del objetivo empresarial mediante cinco criterios: específico, medible, alcanzable, relevante y delimitado en el tiempo. Estos criterios establecen un propósito claro y permiten evaluar el progreso mediante condiciones medibles.</p><p><strong>Paso 2: Análisis de la Situación.</strong> Evaluación del entorno empresarial desde tres dimensiones:</p><ul><li>Clientes: Tamaño del mercado, potencial de crecimiento y necesidades de los clientes.</li><li>Competidores: Fortalezas, debilidades y participación de mercado.</li><li>Empresa: Recursos internos, valor de marca y capacidades distintivas.</li></ul><p><strong>Fase 2 — Segmentación y Valores (Pasos 3–4):</strong></p><p><strong>Paso 3: A Quién — El Público Objetivo.</strong> Introducción a la segmentación de mercado como el proceso de dividir un mercado amplio en grupos diferenciados según necesidades o comportamientos compartidos, seguido de la selección del segmento de clientes con mayor potencial de éxito empresarial.</p><p><strong>Paso 4: Qué — El Valor Central.</strong> Establecimiento del posicionamiento mediante la definición de un espacio único y defendible en la percepción del cliente objetivo. La propuesta de valor asociada comunica los beneficios específicos que reciben los clientes y el valor diferencial ofrecido frente a los competidores.</p><p><strong>Fase 3 — Mecanismo de Entrega (Paso 5):</strong></p><p><strong>Paso 5: Mezcla de Marketing — Las 4P.</strong> Análisis de los cuatro componentes mediante los cuales una empresa entrega valor:</p><ul><li>Producto: La oferta y el valor o los beneficios que recibe el cliente.</li><li>Precio: Los costos o sacrificios financieros y de tiempo que asume el cliente.</li><li>Plaza: Los canales de distribución y la accesibilidad de la oferta.</li><li>Promoción: La comunicación con los clientes, destacando la interacción y el diálogo bidireccional con la marca.</li></ul><p><strong>Fase 4 — Estrategia frente a Tácticas (Pasos 6–7):</strong></p><p><strong>Paso 6: Estrategia.</strong> Definición de la dirección general y del plan maestro, incluida la asignación de recursos necesarios para alcanzar los objetivos empresariales establecidos.</p><p><strong>Paso 7: Tácticas.</strong> Identificación de las actividades específicas mediante las cuales se persiguen los objetivos estratégicos. Entre los ejemplos se incluyeron eventos presenciales, marketing de contenidos, campañas en redes sociales y actividades de marketing digital como la optimización para motores de búsqueda (SEO) y la publicidad en línea.</p><p><strong>Fase 5 — Acción y Crecimiento (Pasos 8–9):</strong></p><p><strong>Paso 8: Ejecución.</strong> Implementación de las tácticas seleccionadas, adaptación ágil de las actividades y transición de la planificación estratégica hacia su aplicación práctica.</p><p><strong>Paso 9: Análisis Basado en Datos.</strong> Medición del desempeño mediante indicadores clave de rendimiento (KPI), evaluación de las tasas de conversión e identificación de obstáculos para orientar ajustes y mejoras posteriores.</p><p><strong>Actividad Colaborativa:</strong> El programa también incorporó un ejercicio general de colaboración con otros participantes, que brindó una oportunidad de interacción y trabajo en equipo. Esta actividad fue independiente del contenido específico del marco MVC.</p>",
+        "zh": "<p><strong>五阶段九步骤 MVC 战略营销框架：</strong>课程的主要教学内容介绍了一套结构化的营销方法，该方法由五个相互关联的阶段组成，涵盖从商业基础到执行及绩效评估的完整过程。</p><p><strong>第一阶段——基础（步骤 1–2）：</strong></p><p><strong>步骤 1：目的与 SMART 目标。</strong>通过五项标准定义商业目标：具体（Specific）、可衡量（Measurable）、可实现（Achievable）、相关（Relevant）和有时限（Time-bound）。这些标准有助于确立明确的目标，并提供可衡量的进度评估依据。</p><p><strong>步骤 2：环境分析。</strong>从三个维度考察商业环境：</p><ul><li>客户：市场规模、增长潜力及客户需求。</li><li>竞争者：优势、劣势及市场份额。</li><li>企业自身：内部资源、品牌价值及独特能力。</li></ul><p><strong>第二阶段——目标客户与价值（步骤 3–4）：</strong></p><p><strong>步骤 3：面向谁——目标受众。</strong>介绍市场细分的概念，即根据共同需求或行为将广泛市场划分为不同群体，随后选择最有可能取得商业成功的客户细分市场。</p><p><strong>步骤 4：提供什么——核心价值。</strong>通过在目标客户心中建立独特且具有竞争防御性的市场认知来确定市场定位。相应的价值主张则清晰说明客户能够获得的具体利益，以及企业相较于竞争者所提供的差异化价值。</p><p><strong>第三阶段——价值交付机制（步骤 5）：</strong></p><p><strong>步骤 5：营销组合——4P。</strong>分析企业传递价值的四个组成部分：</p><ul><li>产品（Product）：企业提供的产品或服务，以及客户获得的价值与利益。</li><li>价格（Price）：客户需要承担的金钱和时间成本或其他付出。</li><li>渠道（Place）：产品的分销渠道及其可及性。</li><li>促销（Promotion）：企业与客户之间的沟通，强调与品牌的双向互动和交流。</li></ul><p><strong>第四阶段——战略与战术（步骤 6–7）：</strong></p><p><strong>步骤 6：战略。</strong>制定整体发展方向和总体计划，包括实现商业目标所需的资源配置。</p><p><strong>步骤 7：战术。</strong>确定实现战略目标所采用的具体活动。课程介绍的例子包括线下活动、内容营销、社交媒体营销活动，以及搜索引擎优化（SEO）和在线广告等网络营销方式。</p><p><strong>第五阶段——行动与增长（步骤 8–9）：</strong></p><p><strong>步骤 8：执行。</strong>实施所选战术，以灵活敏捷的方式调整活动，将战略规划转化为实际应用。</p><p><strong>步骤 9：数据驱动分析。</strong>通过关键绩效指标（KPI）衡量表现、评估转化率并识别流程瓶颈，为后续调整和改进提供依据。</p><p><strong>协作活动：</strong>项目还安排了一项与其他参与者共同完成的一般性协作活动，为交流和团队合作提供了机会。该活动与 MVC 框架的具体课程内容相互独立。</p>",
+        "ja": "<p><strong>5フェーズ・9ステップのMVC戦略的マーケティングフレームワーク：</strong>教育プログラムの主な内容として、事業の基盤から実行、成果評価までを段階的に結びつける、5つの相互に関連したフェーズから構成される体系的なマーケティング手法が紹介されました。</p><p><strong>フェーズ1 — 基盤（ステップ1–2）：</strong></p><p><strong>ステップ1：目的とSMART目標。</strong>5つの基準、すなわち具体的（Specific）、測定可能（Measurable）、達成可能（Achievable）、関連性がある（Relevant）、期限が明確（Time-bound）に基づいて事業目標を定義します。これらの基準により、明確な目的と進捗を評価するための測定可能な条件を設定します。</p><p><strong>ステップ2：状況分析。</strong>以下の3つの観点から事業環境を評価します。</p><ul><li>顧客：市場規模、成長性、顧客ニーズ。</li><li>競合：強み、弱み、市場シェア。</li><li>自社：内部資源、ブランド価値、独自の能力。</li></ul><p><strong>フェーズ2 — ターゲティングと価値（ステップ3–4）：</strong></p><p><strong>ステップ3：誰に届けるか — 対象顧客。</strong>市場セグメンテーションとは、共通するニーズや行動特性に基づいて市場全体を複数のグループに分類することであり、その後、事業成功の可能性が最も高い顧客セグメントを選定します。</p><p><strong>ステップ4：何を提供するか — 中核価値。</strong>ターゲット顧客の認識の中に、独自性があり競争優位を維持できる位置を確立するポジショニングを定義します。さらに、顧客が得られる具体的な便益と、競合他社と比較した際の事業独自の価値を明確に伝えるバリュープロポジションを策定します。</p><p><strong>フェーズ3 — 価値提供の仕組み（ステップ5）：</strong></p><p><strong>ステップ5：マーケティングミックス — 4P。</strong>企業が顧客に価値を届けるための4つの要素を検討します。</p><ul><li>Product（製品）：企業が提供する製品やサービス、および顧客が受け取る価値や便益。</li><li>Price（価格）：顧客が負担する金銭的・時間的コストや犠牲。</li><li>Place（流通）：製品の流通経路と入手のしやすさ。</li><li>Promotion（プロモーション）：顧客とのコミュニケーション。ブランドとの双方向の対話や交流を重視します。</li></ul><p><strong>フェーズ4 — 戦略と戦術（ステップ6–7）：</strong></p><p><strong>ステップ6：戦略。</strong>事業目標を達成するための全体的な方向性とマスタープランを定め、必要な資源配分を計画します。</p><p><strong>ステップ7：戦術。</strong>戦略目標を実現するための具体的な活動を特定します。講義では、対面イベント、コンテンツマーケティング、SNSキャンペーン、検索エンジン最適化（SEO）やオンライン広告などのWebマーケティングが例として紹介されました。</p><p><strong>フェーズ5 — 行動と成長（ステップ8–9）：</strong></p><p><strong>ステップ8：実行。</strong>選択した戦術を実施し、状況に応じて柔軟かつ迅速に活動を調整しながら、戦略的な計画を実際の取り組みに移します。</p><p><strong>ステップ9：データに基づく分析。</strong>重要業績評価指標（KPI）を用いて成果を測定し、コンバージョン率を評価するとともに、プロセス上のボトルネックを特定し、次の調整や改善につなげます。</p><p><strong>協働活動：</strong>プログラムでは、他の参加者との一般的な協働演習も行われ、交流やチームワークの機会となりました。この活動はMVCフレームワークの具体的な講義内容とは直接関係しないものでした。</p>"
       },
       "outcome": {
-        "en": "Gained actionable expertise in empathy-driven value propositioning, data utilization, and agile execution loops, ensuring that future technical projects are backed by sustainable growth engines and deep customer insights.",
-        "es": "Se adquirió experiencia práctica en propuestas de valor impulsadas por la empatía, utilización de datos y bucles de ejecución ágil, asegurando que los futuros proyectos técnicos estén respaldados por motores de crecimiento sostenible y profundos conocimientos del cliente.",
-        "zh": "获得了以同理心驱动的价值主张、数据利用和敏捷执行循环方面的实操专业知识，确保未来的技术项目能够得到可持续增长引擎和深厚客户洞察的支持。",
-        "ja": "共感を重視したバリュープロポジション、データ活用、アジャイルな実行ループに関する実践的な専門知識を獲得し、将来の技術プロジェクトが持続可能な成長エンジンと深い顧客インサイトに裏打ちされるようにしました。"
+        "en": "<p>The program provided a structured introduction to entrepreneurial marketing and the five-phase, nine-step MVC framework. The main learning experience was understanding how the individual components connect: defining measurable objectives, analyzing the business environment, identifying target customers, establishing a value proposition, designing a marketing mix, and translating strategy into practical activities.</p><p>Particular attention was given to the relationship between strategy and tactics, as well as the importance of execution and data-driven evaluation. The final stages of the framework highlighted how KPIs, conversion rates, and bottleneck identification can support informed adjustments and continuous improvement.</p><p>From a professional perspective, the experience broadened my understanding of the relationship between engineering and business development. It reinforced the importance of considering not only the technical characteristics of a solution, but also its intended customers, delivered value, strategic direction, and potential for sustainable growth.</p>",
+        "es": "<p>El programa proporcionó una introducción estructurada al marketing empresarial y al marco MVC de cinco fases y nueve pasos. El principal aprendizaje consistió en comprender cómo se conectan sus distintos componentes: definir objetivos medibles, analizar el entorno empresarial, identificar clientes objetivo, establecer una propuesta de valor, diseñar una mezcla de marketing y traducir la estrategia en actividades prácticas.</p><p>Se prestó especial atención a la relación entre estrategia y tácticas, así como a la importancia de la ejecución y la evaluación basada en datos. Las etapas finales del marco destacaron cómo los KPI, las tasas de conversión y la identificación de obstáculos pueden respaldar ajustes fundamentados y procesos de mejora continua.</p><p>Desde una perspectiva profesional, esta experiencia amplió mi comprensión de la relación entre la ingeniería y el desarrollo empresarial. Reforzó la importancia de considerar no solo las características técnicas de una solución, sino también sus clientes potenciales, el valor que ofrece, su dirección estratégica y su potencial de crecimiento sostenible.</p>",
+        "zh": "<p>该项目系统地介绍了创业营销以及由五个阶段、九个步骤组成的 MVC 框架。主要学习内容是理解各个组成部分之间的联系：设定可衡量的目标、分析商业环境、识别目标客户、建立价值主张、设计营销组合，并将战略转化为实际活动。</p><p>课程特别强调了战略与战术之间的关系，以及执行和数据驱动评估的重要性。框架的最后阶段展示了如何通过 KPI、转化率和瓶颈识别来支持合理调整与持续改进。</p><p>从专业发展的角度来看，这段经历加深了我对工程技术与商业发展的关系的理解。它进一步强化了一个重要认识：评价一项解决方案时，不仅需要考虑其技术特性，还应关注目标客户、所提供的价值、战略方向以及可持续增长潜力。</p>",
+        "ja": "<p>本プログラムを通じて、起業におけるマーケティングの基本と、5フェーズ・9ステップのMVCフレームワークについて体系的に学びました。主な学習内容は、測定可能な目標の設定、事業環境の分析、ターゲット顧客の特定、価値提案の確立、マーケティングミックスの設計、そして戦略を具体的な活動へと落とし込むまでの各要素のつながりを理解することでした。</p><p>特に、戦略と戦術の関係、実行の重要性、データに基づく評価に重点が置かれていました。フレームワークの最終段階では、KPI、コンバージョン率、ボトルネックの特定が、根拠に基づく調整と継続的な改善にどのように役立つかが示されました。</p><p>専門的な視点では、この経験を通じて、工学と事業開発の関係について理解を深めることができました。ソリューションを評価する際には、技術的な特性だけでなく、対象顧客、提供する価値、戦略的な方向性、持続可能な成長の可能性も考慮することが重要であると認識しました。</p>"
+      },
+      "quote": {
+        "en": "A successful idea needs more than technical merit; it needs a clear purpose, a defined audience, and a strategy that turns value into action.",
+        "es": "Una idea exitosa necesita más que mérito técnico; requiere un propósito claro, un público definido y una estrategia que transforme el valor en acción.",
+        "zh": "一个成功的构想不仅需要技术价值，还需要明确的目标、清晰的受众，以及能够将价值转化为行动的战略。",
+        "ja": "優れたアイデアには技術的な価値だけでなく、明確な目的、定義された対象顧客、そして価値を行動へと変える戦略が必要です。"
       }
-    },
-    "quote": {
-      "en": "Marketing is the engine of sustainable business growth; true strategy targets the bottom of the iceberg.",
-      "es": "El marketing es el motor del crecimiento empresarial sostenible; la estrategia real apunta al fondo del iceberg.",
-      "zh": "营销是可持续商业增长的引擎；真正的战略瞄准冰山底部。",
-      "ja": "マーケティングは持続可能なビジネス成長のエンジンであり、真の戦略は氷山の水面下をターゲットにします。"
     },
     "institution": [
       "kyutech"
@@ -6977,8 +7022,8 @@
       "zh": "专业",
       "ja": "プロフェッショナル"
     },
-    "profile_image":"images/startupBiz1.jpeg",
-    "images":[
+    "profile_image": "images/startupBiz1.jpeg",
+    "images": [
       "images/startupBiz1.jpeg",
       "images/startupBiz3.jpg",
       "images/startupBiz4.jpg",
@@ -6996,10 +7041,10 @@
       "ja": "楽天カード オフィス見学ツアー"
     },
     "summary": {
-      "en": "Attended an industry office tour at Rakuten Card hosted by Hirao Yuto. Explored large-scale fintech systems, modern tech stacks (Java, C#, Oracle, Apache Spark), and data intelligence AI initiatives, while gaining insight into corporate engineering workflows and mentorship structures.",
-      "es": "Asistí a una visita industrial a las oficinas de Rakuten Card dirigida por Hirao Yuto. Se exploraron sistemas fintech a gran escala, pilas tecnológicas modernas (Java, C#, Oracle, Apache Spark) e iniciativas de IA de inteligencia de datos, obteniendo una visión de los flujos de trabajo de ingeniería corporativa y las estructuras de mentoría.",
-      "zh": "参加了由平尾悠人主持的 Rakuten Card 企业参访。深入了解了大规模金融科技系统、现代技术栈（Java、C#、Oracle、Apache Spark）以及数据智能AI计划，同时领略了企业工程工作流与导师制架构。",
-      "ja": "平尾悠人氏が主催する楽天カードのオフィス見学ツアーに参加しました。大規模なフィンテックシステム、最新の技術スタック（Java、C#、Oracle、Apache Spark）、データインテリジェンスAIの取り組みについて探求し、企業のエンジニアリングワークフローやメンターシップ体制についての洞察を得ました。"
+      "en": "Participated in an visit to Rakuten Card hosted by Hirao Yuto, gaining insight into enterprise-scale fintech operations, engineering organizational structures, and cross-departmental collaboration. Explored the company's technology ecosystem, including Java, C#, Python, Kafka, PostgreSQL, BigQuery, and Databricks, alongside business-oriented data analytics initiatives. A particularly valuable component was an exchange with international employees, who shared their experiences and perspectives on transitioning from academia into the Rakuten Group as foreign professionals, highlighting employee development, mentorship, and long-term technical career progression.",
+      "es": "Participé en una visita a Rakuten Card, dirigida por Hirao Yuto, que permitió conocer las operaciones fintech a escala empresarial, las estructuras organizativas de ingeniería y la colaboración entre departamentos. Se presentó el ecosistema tecnológico de la empresa, incluyendo Java, C#, Python, Kafka, PostgreSQL, BigQuery y Databricks, junto con iniciativas de análisis de datos orientadas al negocio. Uno de los aspectos más valiosos fue el intercambio con empleados internacionales, quienes compartieron sus experiencias y perspectivas sobre la transición del ámbito académico al Rakuten Group como profesionales extranjeros, destacando el desarrollo de empleados, la mentoría y la progresión profesional a largo plazo en el área técnica.",
+      "zh": "参加了由平尾佑人主持的 Rakuten Card 公司参访，深入了解了企业级金融科技运营、工程组织结构以及跨部门协作。探索了公司的技术生态系统，包括 Java、C#、Python、Kafka、PostgreSQL、BigQuery 和 Databricks，以及面向业务的数据分析项目。特别有价值的一环是与国际员工的交流，他们分享了从学术界过渡到作为外国专业人士加入 Rakuten Group 的经验和观点，强调了员工发展、导师指导以及长期技术职业发展的重要性。",
+      "ja": "平尾佑人氏が主催する楽天カードのオフィス見学ツアーに参加し、企業規模のフィンテック運営、エンジニアリング組織構造、部門間のコラボレーションについての洞察を得ました。Java、C#、Python、Kafka、PostgreSQL、BigQuery、Databricksなどの同社の技術エコシステムや、ビジネス志向のデータ分析イニシアチブについても探求しました。特に価値のある要素として、国際的な従業員との交流があり、彼らは学術界から楽天グループへの外国人専門職としての移行に関する経験や視点を共有し、従業員の育成、メンターシップ、長期的な技術キャリアの進展について強調しました。"
     },
     "category": {
       "en": "Professional",
@@ -7009,57 +7054,57 @@
     },
     "tags": {
       "en": [
-        "Fintech Infrastructure",
-        "Data Intelligence",
-        "Corporate Culture",
-        "Software Engineering"
+        "Enterprise Software Engineering",
+        "Fintech & Data Analytics",
+        "Organizational Collaboration",
+        "Career Development & Mentorship"
       ],
       "es": [
-        "Infraestructura Fintech",
-        "Inteligencia de Datos",
-        "Cultura Corporativa",
-        "Ingeniería de Software"
+        "Ingeniería de Software Empresarial",
+        "Fintech y Análisis de Datos",
+        "Colaboración Organizacional",
+        "Desarrollo Profesional y Mentoría"
       ],
       "zh": [
-        "金融科技基础设施",
-        "数据智能",
-        "企业文化",
-        "软件工程"
+        "企业软件工程",
+        "金融科技与数据分析",
+        "组织协作",
+        "职业发展与导师指导"
       ],
       "ja": [
-        "フィンテックインフラ",
-        "データインテリジェンス",
-        "企業文化",
-        "ソフトウェアエンジニアリング"
+        "エンタープライズソフトウェアエンジニアリング",
+        "フィンテック・データ分析",
+        "組織間連携",
+        "キャリア開発・メンターシップ"
       ]
     },
     "start": null,
     "finish": "2026-11-12",
     "content": {
       "problem": {
-        "en": "Managing high-volume, secure real-time financial transactions while scaling customer services and bridging merchants, customers, and fulfillment services requires robust enterprise architecture and seamless cross-functional team collaboration.",
-        "es": "La gestión de transacciones financieras en tiempo real, seguras y de alto volumen, a la vez que se escalan los servicios al cliente y se conectan comerciantes, clientes y servicios de entrega, requiere una arquitectura empresarial robusta y una colaboración fluida entre equipos multifuncionales.",
-        "zh": "在扩展客户服务、连接商户、客户和履行服务的同时，管理高并发、安全的实时金融交易，需要强大稳健的企业架构以及无缝跨职能团队协作。",
-        "ja": "加盟店、顧客、配送サービスを結びつけながら、顧客サービスを拡大しつつ高容量で安全なリアルタイム金融取引を管理するには、堅牢なエンタープライズアーキテクチャとシームレスな部門横断的チームコラボレーションが必要です。"
+        "en": "<p>Rakuten Card operates within the financial technology sector, where software engineering, data utilization, and coordination across organizational divisions contribute to the delivery of financial services. Understanding how these capabilities are organized within a large enterprise provides valuable insight into the relationship between technical development, business objectives, and corporate operations.</p><p>The office tour offered an opportunity to explore the engineering organization within Rakuten Card and its relationship with the broader Rakuten Group. Beyond the technology ecosystem, the visit also addressed the organizational mechanisms that support collaboration, employee development, mentorship, and the professional integration of international talent into the company.</p>",
+        "es": "<p>Rakuten Card opera dentro del sector de la tecnología financiera, donde la ingeniería de software, el aprovechamiento de datos y la coordinación entre distintas divisiones organizacionales contribuyen a la prestación de servicios financieros. Comprender cómo se organizan estas capacidades dentro de una gran empresa permite conocer mejor la relación entre el desarrollo tecnológico, los objetivos comerciales y las operaciones corporativas.</p><p>La visita a las oficinas ofreció la oportunidad de explorar la organización de ingeniería de Rakuten Card y su relación con el conjunto del Rakuten Group. Además del ecosistema tecnológico, la visita abordó los mecanismos organizacionales que respaldan la colaboración, el desarrollo de empleados, la mentoría y la integración profesional del talento internacional en la empresa.</p>",
+        "zh": "<p>Rakuten Card 所处的金融科技领域依赖软件工程、数据应用以及不同组织部门之间的协调来提供金融服务。了解大型企业如何组织和管理这些能力，有助于认识技术开发、商业目标与企业运营之间的联系。</p><p>此次办公室参访提供了了解 Rakuten Card 工程组织及其与整个 Rakuten Group 关系的机会。除了技术生态系统之外，参访还涉及支持跨部门协作、员工发展、导师指导以及国际人才融入企业的组织机制。</p>",
+        "ja": "<p>楽天カードが属するフィンテック分野では、ソフトウェアエンジニアリング、データ活用、組織内の各部門間の連携が金融サービスの提供を支えています。大規模な企業において、これらの能力がどのように組織化されているかを理解することは、技術開発、事業目標、企業運営の関係を把握するうえで重要です。</p><p>今回のオフィス見学では、楽天カードのエンジニアリング組織と、楽天グループ全体との関係について知る機会を得ました。技術エコシステムに加え、部門間連携、社員育成、メンターシップ、そして外国籍人材の組織への専門的な適応を支える仕組みについても紹介されました。</p>"
       },
       "approach": {
-        "en": "Explored Rakuten Card's dual-division system layout ('Original' for design/product/data intelligence and 'Battle' for payment systems, services, and infrastructure). Analyzed their diverse technology ecosystem utilizing Java, C#, Python, Kafka, PostgreSQL, BigQuery, and Databricks, alongside internal operational flows like Base Camp, lightning talks, and rigorous new-graduate onboarding pipelines.",
-        "es": "Se exploró la estructura de sistemas de doble división de Rakuten Card ('Original' para diseño/producto/inteligencia de datos y 'Battle' para sistemas de pago, servicios e infraestructura). Se analizó su diverso ecosistema tecnológico utilizando Java, C#, Python, Kafka, PostgreSQL, BigQuery y Databricks, junto con flujos operativos internos como Base Camp, charlas relámpago y rigurosas tuberías de incorporación para nuevos graduados.",
-        "zh": "探讨了 Rakuten Card 的双分部系统布局（负责设计/产品/数据智能的“Original”分部与负责支付系统、服务及基础设施的“Battle”分部）。分析了其利用 Java、C#、Python、Kafka、PostgreSQL、BigQuery 和 Databricks 的多元技术生态系统，以及诸如大本营（Base Camp）、闪电演讲和严格的应届生入职流水线等内部运营流程。",
-        "ja": "楽天カードの二大システム部門（デザイン・プロダクト・データインテリジェンスを担当する「オリジナル」と、決済システム・サービス・インフラを担当する「バトル」）の構造を探求しました。Java、C#、Python、Kafka、PostgreSQL、BigQuery、Databricksを活用した多様なテクノロジーエコシステムや、ベースキャンプ、ライトニングトーク、新卒者向けの高水準なオンボーディングパイプラインなどの内部運用フローについて分析しました。"
+        "en": "<p><strong>Engineering Organization and Departmental Collaboration:</strong> The visit included an introduction to two organizational divisions referred to as \"Original\" and \"Battle.\" Their respective areas of responsibility were briefly presented, along with examples of collaboration between the departments. This provided an overview of how different engineering and business functions interact within the company's organizational structure.</p><p><strong>Technology Ecosystem and Data Applications:</strong> An overview of the company's technology ecosystem introduced several technologies associated with its engineering environment, including Java, C#, Python, Apache Kafka, PostgreSQL, Google BigQuery, and Databricks. The presentation also addressed data analytics and business-oriented applications, illustrating the relevance of data utilization in supporting organizational and commercial activities. These technologies were introduced as part of the company's broader technical environment rather than as systems personally examined or implemented during the visit.</p><p><strong>Organizational Culture and Employee Development:</strong> The visit also provided insight into internal relationships between departments and the organizational environment across the broader Rakuten Group. Particular attention was given to how employees interact, collaborate, and develop professionally within the organization.</p><p><strong>International Employee Exchange:</strong> A particularly valuable component was an informal discussion with international employees working within the company. They openly answered questions concerning their professional experiences and the transition from an academic environment into the corporate world as foreign professionals in Japan. The exchange provided practical perspectives on entering the company, adapting to its working environment, and developing a long-term career within the Rakuten Group.</p><p><strong>Mentorship and Technical Career Progression:</strong> Discussions also highlighted the importance of employee development, mentorship, and career progression throughout the organization. This provided a broader understanding of how professional growth extends beyond initial recruitment, encompassing continuous learning, internal collaboration, and opportunities to develop technical careers within a large corporate group.</p>",
+        "es": "<p><strong>Organización de Ingeniería y Colaboración entre Departamentos:</strong> La visita incluyó una introducción a dos divisiones organizacionales denominadas \"Original\" y \"Battle\". Se presentaron brevemente sus respectivas áreas de responsabilidad, junto con ejemplos de colaboración entre ambos departamentos. Esto permitió obtener una visión general de cómo interactúan las distintas funciones de ingeniería y negocio dentro de la estructura organizacional de la empresa.</p><p><strong>Ecosistema Tecnológico y Aplicaciones de Datos:</strong> Se presentó una visión general del ecosistema tecnológico de la empresa, incluyendo diversas tecnologías asociadas a su entorno de ingeniería, como Java, C#, Python, Apache Kafka, PostgreSQL, Google BigQuery y Databricks. La presentación también abordó el análisis de datos y sus aplicaciones orientadas al negocio, ilustrando la relevancia del aprovechamiento de datos para respaldar las actividades organizacionales y comerciales. Estas tecnologías fueron presentadas como parte del entorno técnico general de la empresa, y no como sistemas examinados o implementados personalmente durante la visita.</p><p><strong>Cultura Organizacional y Desarrollo de Empleados:</strong> La visita también permitió conocer las relaciones internas entre departamentos y el entorno organizacional del conjunto del Rakuten Group. Se prestó especial atención a la manera en que los empleados interactúan, colaboran y se desarrollan profesionalmente dentro de la organización.</p><p><strong>Intercambio con Empleados Internacionales:</strong> Uno de los componentes más valiosos fue una conversación informal con empleados internacionales de la empresa. Estos compartieron abiertamente sus experiencias profesionales y respondieron preguntas sobre la transición del entorno académico al mundo corporativo como profesionales extranjeros en Japón. El intercambio permitió conocer perspectivas prácticas sobre el ingreso a la empresa, la adaptación a su entorno laboral y el desarrollo de una trayectoria profesional a largo plazo dentro del Rakuten Group.</p><p><strong>Mentoría y Progresión de Carrera Técnica:</strong> Las conversaciones también destacaron la importancia del desarrollo de los empleados, la mentoría y la progresión profesional dentro de la organización. Esto permitió comprender de manera más amplia cómo el crecimiento profesional va más allá de la contratación inicial e incluye el aprendizaje continuo, la colaboración interna y las oportunidades para desarrollar una carrera técnica dentro de un gran grupo empresarial.</p>",
+        "zh": "<p><strong>工程组织与部门协作：</strong>参访过程中介绍了两个名为“Original”和“Battle”的组织部门，并简要说明了各自的职责范围以及两个部门之间的协作实例。这使参与者能够初步了解企业组织架构中不同工程职能与商业职能之间的互动方式。</p><p><strong>技术生态系统与数据应用：</strong>活动介绍了公司的整体技术生态系统，包括其工程环境中涉及的多种技术，例如 Java、C#、Python、Apache Kafka、PostgreSQL、Google BigQuery 和 Databricks。介绍还涉及数据分析及面向商业应用的数据解决方案，展示了数据利用在支持组织运营和商业活动方面的重要性。这些技术作为公司整体技术环境的一部分进行了介绍，并非参访过程中由本人实际检查或实施的系统。</p><p><strong>组织文化与员工发展：</strong>参访还介绍了部门之间的内部关系，以及整个 Rakuten Group 的组织环境。重点包括员工如何在组织内部进行互动、协作和职业发展。</p><p><strong>与国际员工交流：</strong>其中一个特别有价值的环节是与公司国际员工进行非正式交流。他们坦诚地分享了自己的职业经历，并回答了关于外国专业人士如何从学术环境过渡到日本企业工作的各种问题。这次交流提供了有关如何进入公司、适应工作环境，以及如何在 Rakuten Group 内建立长期职业发展的实际见解。</p><p><strong>导师指导与技术职业发展：</strong>交流还强调了员工培养、导师指导以及组织内部职业晋升的重要性。这使参与者能够更全面地理解，职业成长并不止于最初的招聘阶段，还包括持续学习、内部协作，以及在大型企业集团中发展技术职业的机会。</p>",
+        "ja": "<p><strong>エンジニアリング組織と部門間連携：</strong>見学では、「Original」と「Battle」と呼ばれる2つの組織部門について紹介があり、それぞれの担当領域や部門間の連携事例について簡単な説明を受けました。これにより、企業の組織構造において、異なるエンジニアリング機能と事業機能がどのように関わり合っているかを概観することができました。</p><p><strong>技術エコシステムとデータ活用：</strong>企業の技術エコシステムについて概要が紹介され、Java、C#、Python、Apache Kafka、PostgreSQL、Google BigQuery、Databricksなど、エンジニアリング環境に関連する技術について説明を受けました。また、データ分析やビジネス志向のデータ活用についても取り上げられ、組織運営や事業活動を支えるデータ活用の重要性について理解を深めました。これらの技術は企業全体の技術環境の一部として紹介されたものであり、見学中に自身でシステムを調査または実装したわけではありません。</p><p><strong>組織文化と社員育成：</strong>部門間の内部的な関係や、楽天グループ全体の組織環境についても説明がありました。特に、社員が組織内でどのように交流し、協力し、専門性を高めていくかについて理解を深めました。</p><p><strong>外国籍社員との交流：</strong>特に有意義だったのは、社内で働く外国籍社員との非公式な意見交換です。社員の方々は自身の職業経験を率直に共有し、外国人として日本の学術環境から企業への就職・転職をどのように実現するかについての質問にも丁寧に答えてくださいました。この交流を通じて、入社に向けた実践的な視点、職場環境への適応、そして楽天グループ内で長期的なキャリアを形成することについて理解を深めました。</p><p><strong>メンターシップと技術職のキャリア形成：</strong>社員育成、メンターシップ、組織内でのキャリア形成の重要性についても説明がありました。これにより、専門職としての成長は入社時の採用だけで完結するものではなく、継続的な学習、社内連携、大規模な企業グループにおける技術職としてのキャリア開発の機会によって支えられていることを理解しました。</p>"
       },
       "outcome": {
-        "en": "Gained valuable perspective on how enterprise data intelligence, real-time application engineering, and daily continuous improvement practices ('daily life problem' solving) directly translate technical capabilities into measurable business value.",
-        "es": "Se obtuvo una valiosa perspectiva sobre cómo la inteligencia de datos empresarial, la ingeniería de aplicaciones en tiempo real y las prácticas de mejora continua diaria (resolución de problemas de la vida diaria) traducen directamente las capacidades técnicas en valor comercial mensurable.",
-        "zh": "获得了关于企业数据智能、实时应用工程以及日常持续改进实践（解决“日常生活问题”）如何将技术能力直接转化为可衡量商业价值的宝贵视角。",
-        "ja": "エンタープライズデータインテリジェンス、リアルタイムアプリケーションエンジニアリング、日々の継続的改善プラクティス（「日常生活の問題」の解決）が、技術的能力をどのように測定可能なビジネス価値に直接変換するかについての貴重な視点を得ました。"
+        "en": "<p>The visit provided a broader understanding of how a large technology-driven organization structures its engineering departments, coordinates internal functions, and incorporates data-oriented technologies into business operations. Exposure to the company's technology ecosystem and departmental relationships offered an industrial perspective on software engineering beyond the development of individual applications.</p><p>The most significant learning experience came from the exchange with international employees. Their openness in discussing their professional journeys provided valuable insight into the transition from academia to corporate employment in Japan, particularly for foreign graduates. Understanding the importance of mentorship, employee development, and internal career progression within the broader Rakuten Group offered a practical perspective on building a sustainable engineering career in an international corporate environment.</p><p>From a professional development perspective, the experience reinforced the importance of evaluating engineering organizations not only through their technical capabilities, but also through their internal culture, employee support structures, cross-departmental relationships, and opportunities for long-term professional growth.</p>",
+        "es": "<p>La visita proporcionó una comprensión más amplia de cómo una organización tecnológica de gran escala estructura sus departamentos de ingeniería, coordina sus funciones internas e incorpora tecnologías orientadas a los datos en sus operaciones comerciales. La exposición al ecosistema tecnológico de la empresa y a las relaciones entre departamentos ofreció una perspectiva industrial de la ingeniería de software que va más allá del desarrollo de aplicaciones individuales.</p><p>La experiencia de aprendizaje más significativa surgió del intercambio con empleados internacionales. Su disposición para compartir sus trayectorias profesionales proporcionó información valiosa sobre la transición del ámbito académico al empleo corporativo en Japón, especialmente para graduados extranjeros. Comprender la importancia de la mentoría, el desarrollo de empleados y la progresión profesional dentro del conjunto del Rakuten Group permitió obtener una perspectiva práctica sobre cómo construir una carrera sostenible en ingeniería dentro de un entorno empresarial internacional.</p><p>Desde la perspectiva del desarrollo profesional, esta experiencia reforzó la importancia de evaluar las organizaciones de ingeniería no solo por sus capacidades técnicas, sino también por su cultura interna, sus estructuras de apoyo a los empleados, las relaciones entre departamentos y las oportunidades de crecimiento profesional a largo plazo.</p>",
+        "zh": "<p>此次参访使我更加全面地了解了大型科技企业如何组织工程部门、协调内部职能，以及如何将数据相关技术融入商业运营。通过了解公司的技术生态系统和部门间关系，我从产业视角认识到，软件工程不仅涉及单个应用程序的开发，还与企业整体运营密切相关。</p><p>其中最有意义的学习经历来自与国际员工的交流。他们乐于分享自己的职业经历，使我深入了解了从学术环境过渡到日本企业工作的实际情况，尤其是对于外国毕业生而言。通过了解 Rakuten Group 整体的导师指导、员工发展和内部职业晋升机制，我获得了关于如何在国际化企业环境中建立可持续工程职业生涯的实践性认识。</p><p>从职业发展的角度来看，这次经历进一步强化了一个重要认识：评价一家工程企业时，不仅需要关注其技术能力，还应考虑其内部文化、员工支持体系、跨部门关系以及长期职业发展的机会。</p>",
+        "ja": "<p>今回の見学を通じて、大規模なテクノロジー企業がどのようにエンジニアリング部門を組織し、社内の各機能を連携させ、データ関連技術を事業運営に取り入れているかについて、より広い視点を得ることができました。企業の技術エコシステムや部門間の関係に触れることで、個々のアプリケーション開発にとどまらない、産業界におけるソフトウェアエンジニアリングの実態を理解する機会となりました。</p><p>最も重要な学びは、外国籍社員との意見交換から得られました。社員の方々が自身のキャリア経験を率直に共有してくださったことで、特に外国人留学生や卒業生にとって、日本の学術環境から企業への就職へ移行する際の実情について貴重な知見を得ることができました。楽天グループ全体におけるメンターシップ、社員育成、社内でのキャリア形成の重要性を理解し、国際的な企業環境で持続可能なエンジニアとしてのキャリアを築くための実践的な視点を得ました。</p><p>専門能力の開発という観点では、エンジニアリング組織を評価する際には、技術力だけでなく、社内文化、社員支援体制、部門間の関係、そして長期的な専門能力の成長機会も重要であることを再認識しました。</p>"
       }
     },
     "quote": {
-      "en": "The ability to strategically utilize data and translate it into business value is a direct factor linked to success.",
-      "es": "La capacidad de utilizar estratégicamente los datos y traducirlos en valor comercial es un factor directamente vinculado al éxito.",
-      "zh": "战略性利用数据并将其转化为商业价值的能力是与成功直接相关的关键要素。",
-      "ja": "データを戦略的に活用し、それをビジネス価値に変換する能力は、成功に直結する直接的な要素です。"
+      "en": "A successful engineering career is built not only on technical expertise, but also on the people, mentorship, and organizational culture that enable continuous growth.",
+      "es": "Una carrera exitosa en ingeniería no se construye únicamente sobre la experiencia técnica, sino también sobre las personas, la mentoría y la cultura organizacional que hacen posible el crecimiento continuo.",
+      "zh": "成功的工程师职业生涯不仅建立在专业技术能力之上，也离不开支持持续成长的人才、导师指导和组织文化。",
+      "ja": "エンジニアとしてのキャリアの成功は、技術的な専門性だけでなく、継続的な成長を支える人々、メンターシップ、そして組織文化によっても築かれます。"
     },
     "institution": "rakuten-card",
     "branch": {
@@ -7068,6 +7113,6 @@
       "zh": "专业",
       "ja": "プロフェッショナル"
     },
-    "visible":true
+    "visible": true
   }
 ]
