@@ -82,8 +82,7 @@
     },
     "collaborators": [
       {
-        "name": "Dra. Vanessa Quintero",
-        "email": "vanessa.quintero1@utp.ac.pa",
+        "id": "vanessa",
         "roles": {
           "en": "Executive Director",
           "es": "Directora Ejecutiva",
@@ -92,7 +91,7 @@
         }
       },
       {
-        "name": "Dra. Jessica Guevara",
+        "id": "jessica",
         "email": "jessica.guevara@utp.ac.pa",
         "roles": {
           "en": "Executive Director",
@@ -124,7 +123,7 @@
       "images/STEM2023_5.jpg",
       "images/STEM2023_6.jpg"
     ],
-    "visible": false
+    "visible": true
   },
   {
     "id": 1,
@@ -206,8 +205,7 @@
     },
     "collaborators": [
       {
-        "name": "Dra. Elida Isabel De Obaldia Villarreal",
-        "email": "elida.deobaldia@utp.ac.pa",
+        "id": "elida",
         "roles": {
           "en": "Principal Investigator (PI)",
           "es": "Investigadora Principal (IP)",
@@ -216,8 +214,7 @@
         }
       },
       {
-        "name": "Dra. Vanessa Quintero",
-        "email": "vanessa.quintero1@utp.ac.pa",
+        "id": "vanessa",
         "roles": {
           "en": "Co-Investigator (Co-IP)",
           "es": "Co-Investigador (Co-IP)",
@@ -334,7 +331,7 @@
     },
     "collaborators": [
       {
-        "name": "Dra. Vanessa Quintero",
+        "id": "vanessa",
         "email": "vanessa.quintero1@utp.ac.pa",
         "roles": {
           "en": "Principal Investigator (PI)",
@@ -344,8 +341,7 @@
         }
       },
       {
-        "name": "Ing. Luis Mendoza",
-        "email": "luismendozamagallon@hotmail.com",
+        "id": "luis",
         "roles": {
           "en": "Technical Assistant",
           "es": "Asistente técnico",
@@ -354,7 +350,7 @@
         }
       },
       {
-        "name": "Ing. Manuel Ceron",
+        "id": "manuel",
         "email": "",
         "roles": {
           "en": "Technical Assistant",
@@ -473,8 +469,7 @@
     },
     "collaborators": [
       {
-        "name": "Dr. Danilo Caceres-Hernandez",
-        "email": "danilo.caceres@utp.ac.pa",
+        "id": "danilo",
         "roles": {
           "en": "Principal Investigator (PI)",
           "es": "Investigadora Principal (IP)",
@@ -483,8 +478,7 @@
         }
       },
       {
-        "name": "Dr. Anel Henry Royo",
-        "email": "anel.henry@utp.ac.pa",
+        "id": "anel",
         "roles": {
           "en": "Principal Investigator (PI)",
           "es": "Investigadora Principal (IP)",
@@ -493,9 +487,7 @@
         }
       },
       {
-        "name": "Dr. Kang-Hyun Jo",
-        "email": "acejo@ulsan.ac.kr",
-        "OrCID": "https://orcid.org/0000-0001-8317-6092",
+        "id": "kang",
         "roles": {
           "en": "Principal Investigator (PI)",
           "es": "Investigadora Principal (IP)",
@@ -606,8 +598,7 @@
     },
     "collaborators": [
       {
-        "name": "Dr. Danilo Caceres-Hernandez",
-        "email": "danilo.caceres@utp.ac.pa",
+        "id": "danilo",
         "roles": {
           "en": "Principal Investigator (PI)",
           "es": "Investigadora Principal (IP)",
@@ -732,8 +723,7 @@
     },
     "collaborators": [
       {
-        "name": "Dr. Ignacio Chang",
-        "email": "ignacio.chang@utp.ac.pa",
+        "id": "ignacio",
         "roles": {
           "en": "Principal Investigator (PI)",
           "es": "Investigador Principal (IP)",
@@ -852,8 +842,7 @@
     },
     "collaborators": [
       {
-        "name": "Dr. Danilo Caceres-Hernandez",
-        "email": "danilo.caceres@utp.ac.pa",
+        "id": "danilo",
         "roles": {
           "en": "Executive Director",
           "es": "Director Ejecutiv",
@@ -862,8 +851,7 @@
         }
       },
       {
-        "name": "Ing. Luis Mendoza",
-        "email": "luismendozamagallon@hotmail.com",
+        "id": "luis",
         "roles": {
           "en": "Manufacturing Engineer",
           "es": "Ingeniero de manufactura",
@@ -872,23 +860,12 @@
         }
       },
       {
-        "name": "Ing. Manuel Ceron",
-        "email": "",
+        "id": "manuel",
         "roles": {
           "en": "Software Developer",
           "es": "Desarrollador de software",
           "zh": "软件开发人员",
           "ja": "ソフトウェア開発者"
-        }
-      },
-      {
-        "name": "Ing. Juan Rodriguez",
-        "email": "",
-        "roles": {
-          "en": "Technical Assistant",
-          "es": "Asistente técnico",
-          "zh": "技术助理",
-          "ja": "テクニカルアシスタント"
         }
       }
     ],
@@ -996,8 +973,7 @@
     },
     "collaborators": [
       {
-        "name": "Dr. Danilo Caceres-Hernandez",
-        "email": "danilo.caceres@utp.ac.pa",
+        "id":"danilo",        
         "roles": {
           "en": "Executive Director",
           "es": "Directora Ejecutiva",
@@ -1006,8 +982,7 @@
         }
       },
       {
-        "name": "Ing. Victor Zarate",
-        "email": "victor.zarate@utp.ac.pa",
+        "id":"victor",
         "roles": {
           "en": "Guest evaluator",
           "es": "Evaluador invitado",
@@ -1016,8 +991,7 @@
         }
       },
       {
-        "name": "Ing. Luis Mendoza",
-        "email": "luismendozamagallon@hotmail.com",
+        "id":"luis",
         "roles": {
           "en": "Guest evaluator",
           "es": "Evaluador invitado",
@@ -1026,8 +1000,8 @@
         }
       },
       {
-        "name": "Carlos Peralta",
-        "email": "carlos.peralta@utp.ac.pa",
+        "id":"peralta",
+        
         "roles": {
           "en": "Guest evaluator",
           "es": "Evaluador invitado",
@@ -1036,8 +1010,7 @@
         }
       },
       {
-        "name": "Ibeth Wang",
-        "email": "ibeth.wang@utp.ac.pa",
+        "id":"ibeth",
         "roles": {
           "en": "Event coordinator",
           "es": "Coordinadora de Evento",
@@ -1145,8 +1118,7 @@
     },
     "collaborators": [
       {
-        "name": "Ing. Oscar Barria",
-        "email": "Oscar.barria@utp.ac.pa",
+        "id": "barria",
         "roles": {
           "en": "Executive Director (RIP)",
           "es": "Director Ejecutivo (QEPD)",
@@ -1260,8 +1232,7 @@
     },
     "collaborators": [
       {
-        "name": "Dr. José Iván Isaza González",
-        "email": "jose.isaza@utp.ac.pa",
+        "id": "isaza",        
         "roles": {
           "en": "Principal Investigator (PI)",
           "es": "Investigador Principal (IP)",
@@ -1270,8 +1241,7 @@
         }
       },
       {
-        "name": "Dra. Yarisel Núñez Bernal",
-        "email": "yarisel.nunez@utp.ac.pa",
+        "id": "yarisel",
         "roles": {
           "en": "Co-Investigator (Co-IP)",
           "es": "Co-Investigador (Co-IP)",
@@ -1280,18 +1250,7 @@
         }
       },
       {
-        "name": "Dr. Ismael Camargo Henríquez",
-        "email": "ismael.camargo@utp.ac.pa",
-        "roles": {
-          "en": "Co-Investigator (Co-IP)",
-          "es": "Co-Investigador (Co-IP)",
-          "zh": "合作研究者(Co-IP)",
-          "ja": "共同研究者(Co-IP)"
-        }
-      },
-      {
-        "name": "Mgtr. Doranse Hurtado",
-        "email": "doranse.hurtado@utp.ac.pa",
+        "id": "ismael",
         "roles": {
           "en": "Co-Investigator (Co-IP)",
           "es": "Co-Investigador (Co-IP)",
@@ -1735,7 +1694,7 @@
     },
     "collaborators": [
       {
-        "name": "Dr. Danilo Caceres-Hernandez",
+        "id":"danilo",
         "email": "danilo.caceres@utp.ac.pa",
         "OrCID": "https://orcid.org/0000-0002-1786-5778",
         "roles": {
@@ -1746,8 +1705,7 @@
         }
       },
       {
-        "name": "Mgtr. Anel Henry Royo",
-        "email": "anel.henry@utp.ac.pa",
+        "id": "anel",
         "roles": {
           "en": "First Author",
           "es": "Primer Autor",
@@ -1756,9 +1714,7 @@
         }
       },
       {
-        "name": "Dr. Kang-Hyun Jo",
-        "email": "acejo@ulsan.ac.kr",
-        "OrCID": "https://orcid.org/0000-0001-8317-6092",
+        "id": "kang",
         "roles": {
           "en": "Principal Investigator (PI)",
           "es": "Investigador Principal (IP)",
@@ -3436,7 +3392,7 @@
     },
     "collaborators": [
       {
-        "name": "Dr. Danilo Caceres-Hernandez",
+        "id":"danilo",
         "email": "danilo.caceres@utp.ac.pa",
         "OrCID": "https://orcid.org/0000-0002-1786-5778",
         "roles": {
@@ -3487,9 +3443,7 @@
         }
       },
       {
-        "name": "Dr. Kang-Hyun Jo",
-        "email": "acejo@ulsan.ac.kr",
-        "OrCID": "https://orcid.org/0000-0001-8317-6092",
+        "id": "kang",
         "roles": {
           "en": "Advisor",
           "es": "Asesor",
@@ -3498,8 +3452,7 @@
         }
       },
       {
-        "name": "Dr. Javier E. Sanchez-Galan",
-        "email": "javier.sanchezgalan@utp.ac.pa",
+        "id": "galan",
         "roles": {
           "en": "Advisor",
           "es": "Asesor",
@@ -3583,8 +3536,7 @@
     },
     "collaborators": [
       {
-        "name": "Dra. Vanessa Quintero",
-        "email": "vanessa.quintero1@utp.ac.pa",
+        "id": "vanessa",
         "roles": {
           "en": "Executive Director",
           "es": "Directora Ejecutiva",
@@ -3686,14 +3638,8 @@
     },
     "links": "",
     "collaborators": [
-      {
-        "name": {
-          "en": "Wen Xiaoqin",
-          "es": "Xiaoqin Wen",
-          "zh": "温暁青",
-          "ja": "温暁青"
-        },
-        "email": "wen@csn.kyutech.ac.jp",
+      {      
+        "id": "wen",
         "roles": {
           "en": "Academic supervisor",
           "es": "Supervisor académico",
@@ -5121,8 +5067,7 @@
     "links": {},
     "collaborators": [
       {
-        "name": "Dra. Vanessa Quintero",
-        "email": "vanessa.quintero1@utp.ac.pa",
+        "id": "vanessa",
         "roles": {
           "en": "Executive Director",
           "es": "Directora Ejecutiva",
@@ -5240,8 +5185,7 @@
     },
     "collaborators": [
       {
-        "name": "Dra. Vanessa Quintero",
-        "email": "vanessa.quintero1@utp.ac.pa",
+        "id": "vanessa",
         "roles": {
           "en": "Executive Director",
           "es": "Directora Ejecutiva",
@@ -5681,13 +5625,7 @@
     "links": "",
     "collaborators": [
       {
-        "name": {
-          "en": "Wen Xiaoqin",
-          "es": "Xiaoqin Wen",
-          "zh": "温暁青",
-          "ja": "温暁青"
-        },
-        "email": "wen@csn.kyutech.ac.jp",
+        "id": "wen",
         "roles": {
           "en": "Academic supervisor",
           "es": "Supervisor académico",
@@ -6590,8 +6528,7 @@
     },
     "collaborators": [
       {
-        "name": "Saki Hamano",
-        "email": "hamano.saki4106@mail.kyutech.jp",
+        "id": "saki",
         "roles": {
           "en": "Team leader",
           "es": "Líder del equipo",
@@ -6600,8 +6537,7 @@
         }
       },
       {
-        "name": "Chihiro Iwata",
-        "email": "iwata.chihiro3189@mail.kyutech.jp",
+        "id": "chihiro",
         "roles": {
           "en": "Creative designer",
           "es": "Diseñador Creativo",
@@ -6790,8 +6726,7 @@
     "profile_image": "images/github1.png",
     "collaborators": [
       {
-        "name": "Hana Sugawara",
-        "email": "",
+        "id": "sugawara",
         "roles": {
           "en": "Course planner and digital content coordinator",
           "es": "Planificadora del curso y coordinadora de contenido digital",
@@ -6800,8 +6735,7 @@
         }
       },
       {
-        "name": "Cristal Caceres",
-        "email": "",
+        "id": "cristal",
         "roles": {
           "es": "Enlace institucional y facilitadora de localización en Panama",
           "en": "Institutional liaison and localization facilitator in Panama",
@@ -7214,7 +7148,15 @@
       }
     },
     "collaborators": [
-      "Mónica Novoa — Principal Researcher, Georgia Institute of Technology"
+      {
+        "id": "monica",
+        "roles": {
+          "en": "Interviewer",
+          "es": "Entrevistadora",
+          "zh": "访谈主持人",
+          "ja": "インタビュアー"
+        }
+      }
     ],
     "institution": "georgia-tech-school-of-public-policy",
     "branch": {
@@ -7224,10 +7166,10 @@
       "ja": "博士研究 — 大学技術移転"
     },
     "participation": {
-      "en": "Individual research interview participant; independent inventor and electrical and electronics engineer. Referred by the principal co-investigator.",
-      "es": "Participante individual en entrevista de investigación; inventor independiente e ingeniero eléctrico y electrónico. Referido por la coinvestigadora principal.",
-      "zh": "个人研究访谈参与者；独立发明人及电气电子工程师。由联合首席研究员推荐参与。",
-      "ja": "個人研究インタビュー参加者。独立発明者および電気電子技術者。共同研究責任者の推薦により参加。"
+      "en": "Individual research interview participant",
+      "es": "Participante individual en entrevista de investigación",
+      "zh": "个人研究访谈参与者",
+      "ja": "個人研究インタビュー参加者"
     },
     "profile_image": "",
     "images": [
