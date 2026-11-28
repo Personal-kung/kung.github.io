@@ -1,6 +1,6 @@
 [
   {
-    "id": 56,
+    "id": 73,
     "title": {
       "en": "Technology Camp for Young People in STEM",
       "zh": "面向青少年的STEM科技营",
@@ -3258,11 +3258,11 @@
       ]
     },
     "start": "",
-    "finish": "6/13/2024",
+    "finish": "3/28/2025",
     "location": "panama-city",
     "content": {
       "details": {
-        "en": "The successful design and patenting (Rquestor number MICI DIGERPI 95372.) of Panama’s first university-developed semiconductor represented a historic milestone in the nation's technological evolution, signaling its readiness to transition from a consumer of technology to a specialized contributor to the global microelectronics ecosystem. This research focused on the architectural design and validation of a high-performance logic decoder, implemented using a 180nm CMOS process. The primary objective was to demonstrate that advanced VLSI design—traditionally perceived as inaccessible due to high NRE costs and technical complexity—could be successfully executed within a regional academic framework through rigorous methodology and strategic tool utilization.\n\nThe technical core of the project involved the full-cycle development of the silicon component, starting from RTL (Register Transfer Level) specification and moving through logic synthesis, timing analysis, and physical implementation. A critical challenge was managing signal integrity and power dissipation within the nanometer regime, requiring extensive schematic and layout simulations to ensure post-fabrication reliability. The resulting design was optimized for area efficiency and low-latency performance, providing a robust foundation for more complex systems-on-chip (SoC) architectures. This work effectively bridged the gap between theoretical circuit design and the practical realities of silicon manufacturing.\n\nInstitutional support from the Technological University of Panama and the IEEE Circuits and Systems Society (CASS) was fundamental to this achievement. By leveraging specialized design environments and industry-standard CAD tools, we were able to adhere to strict manufacturing design rules (DRC) and layout versus schematic (LVS) checks. This level of technical rigor was essential not only for the functional success of the chip but also for the subsequent patenting process, which required definitive proof of technical innovation and industrial applicability. The collaborative environment within the faculty allowed for peer review and iterative optimization, ensuring the design met international quality standards.\n\nBeyond the immediate technical outputs, the project catalyzed a shift in the regional engineering mindset. It proved that local talent is capable of mastering the complexities of nanometric hardware design, thereby reducing dependency on foreign intellectual property for critical infrastructure. The patent registration process itself served as a case study for future researchers, establishing a clear administrative and technical pathway for protecting indigenous innovation in the high-tech sector. This achievement has since attracted interest from global semiconductor firms, opening new avenues for international research collaboration and industrial partnerships.\n\nIn conclusion, the first university semiconductor patent stands as a testament to the power of structured research and institutional vision. It serves as a digital backbone for future microelectronics initiatives in Panama, providing a verified roadmap for domestic ASIC development. As we look toward future nodes and more advanced integration technologies, the foundations established through this project ensure that Panama is no longer a bystander in the semiconductor age, but a proactive participant in the design of the hardware that powers our digital world.",
+        "en": "The successful design and patenting (Requestor number MICI DIGERPI 95372.) of Panama’s first university-developed semiconductor represented a historic milestone in the nation's technological evolution, signaling its readiness to transition from a consumer of technology to a specialized contributor to the global microelectronics ecosystem. This research focused on the architectural design and validation of a high-performance logic decoder, implemented using a 180nm CMOS process. The primary objective was to demonstrate that advanced VLSI design—traditionally perceived as inaccessible due to high NRE costs and technical complexity—could be successfully executed within a regional academic framework through rigorous methodology and strategic tool utilization.\n\nThe technical core of the project involved the full-cycle development of the silicon component, starting from RTL (Register Transfer Level) specification and moving through logic synthesis, timing analysis, and physical implementation. A critical challenge was managing signal integrity and power dissipation within the nanometer regime, requiring extensive schematic and layout simulations to ensure post-fabrication reliability. The resulting design was optimized for area efficiency and low-latency performance, providing a robust foundation for more complex systems-on-chip (SoC) architectures. This work effectively bridged the gap between theoretical circuit design and the practical realities of silicon manufacturing.\n\nInstitutional support from the Technological University of Panama and the IEEE Circuits and Systems Society (CASS) was fundamental to this achievement. By leveraging specialized design environments and industry-standard CAD tools, we were able to adhere to strict manufacturing design rules (DRC) and layout versus schematic (LVS) checks. This level of technical rigor was essential not only for the functional success of the chip but also for the subsequent patenting process, which required definitive proof of technical innovation and industrial applicability. The collaborative environment within the faculty allowed for peer review and iterative optimization, ensuring the design met international quality standards.\n\nBeyond the immediate technical outputs, the project catalyzed a shift in the regional engineering mindset. It proved that local talent is capable of mastering the complexities of nanometric hardware design, thereby reducing dependency on foreign intellectual property for critical infrastructure. The patent registration process itself served as a case study for future researchers, establishing a clear administrative and technical pathway for protecting indigenous innovation in the high-tech sector. This achievement has since attracted interest from global semiconductor firms, opening new avenues for international research collaboration and industrial partnerships.\n\nIn conclusion, the first university semiconductor patent stands as a testament to the power of structured research and institutional vision. It serves as a digital backbone for future microelectronics initiatives in Panama, providing a verified roadmap for domestic ASIC development. As we look toward future nodes and more advanced integration technologies, the foundations established through this project ensure that Panama is no longer a bystander in the semiconductor age, but a proactive participant in the design of the hardware that powers our digital world.",
         "es": "El exitoso diseño y patentamiento (Número de solicitud ante el  MICI DIGERPI 95372.) del primer semiconductor desarrollado por una universidad en Panamá representó un hito histórico en la evolución tecnológica de la nación, señalando su preparación para pasar de ser un consumidor de tecnología a un colaborador especializado en el ecosistema global de microelectrónica. Esta investigación se centró en el diseño arquitectónico y la validación de un decodificador lógico de alto rendimiento, implementado mediante un proceso CMOS de 180 nm. El objetivo principal fue demostrar que el diseño VLSI avanzado podía ejecutarse con éxito mediante una metodología rigurosa.\n\nEl núcleo técnico del proyecto consistió en el desarrollo de ciclo completo del componente de silicio, comenzando desde la especificación RTL y pasando por la síntesis lógica, el análisis de tiempos y la implementación física. Un desafío crítico fue gestionar la integridad de la señal y la disipación de energía dentro del régimen nanométrico, lo que requirió extensas simulaciones de esquemas y diseños para garantizar la confiabilidad posterior a la fabricación. El diseño resultante se optimizó para la eficiencia del área y el rendimiento de baja latencia.\n\nEl apoyo institucional de la Universidad Tecnológica de Panamá y la Sociedad de Circuitos y Sistemas de IEEE (CASS) fue fundamental para este logro. Al aprovechar entornos de diseño especializados y herramientas CAD estándar de la industria, pudimos adherirnos a reglas de diseño de fabricación estrictas (DRC) y comprobaciones de diseño versus esquema (LVS). Este nivel de rigor técnico fue esencial no solo para el éxito funcional del chip, sino también para el proceso de patentamiento posterior, que requirió pruebas definitivas de innovación técnica y aplicabilidad industrial.\n\nMás allá de los productos técnicos inmediatos, el proyecto catalizó un cambio en la mentalidad de la ingeniería regional. Demostró que el talento local es capaz de dominar las complejidades del diseño de hardware nanométrico, reduciendo así la dependencia de la propiedad intelectual extranjera para la infraestructura crítica. El proceso de registro de patentes en sí mismo sirvió como un estudio de caso para futuros investigadores, estableciendo una vía administrativa y técnica clara para proteger la innovación indígena en el sector de alta tecnología.\n\nEn conclusión, la primera patente universitaria de semiconductores es un testimonio del poder de la investigación estructurada y la visión institucional. Sirve como una columna vertebral digital para futuras iniciativas de microelectrónica en Panamá, proporcionando una hoja de ruta verificada para el desarrollo nacional de ASIC.",
         "zh": "巴拿马首个由大学开发的半导体的成功设计和专利申请,标志着该国技术演进史上的一个历史性里程碑,表明巴拿马已准备好从技术消费者转变为全球微电子生态系统的专门贡献者。本研究专注于高性能逻辑解码器的架构设计和验证,采用 180 纳米 CMOS 工艺实现。主要目标是证明,通过严谨的方法论和战略性的工具利用,传统上由于高昂的非经常性工程 (NRE) 成本和技术复杂性而被视为遥不可及的先进 VLSI 设计,可以在区域学术框架内成功执行。\n\n该项目的技术核心涉及硅组件的全周期开发,从 RTL（寄存器传输级）规格开始,经过逻辑综合、时序分析和物理实现。一个关键挑战是管理纳米级条件下的信号完整性和功耗,这需要大量的原理图和版图仿真以确保制造后的可靠性。最终的设计在面积效率和低延迟性能方面进行了优化,为更复杂的片上系统 (SoC) 架构奠定了坚实的基础。这项工作有效地弥合了理论电路设计与硅制造实际情况之间的鸿沟。\n\n巴拿马科技大学和 IEEE 电路与系统协会 (CASS) 的机构支持是取得这一成就的基础。通过利用专门的设计环境和行业标准的 CAD 工具,我们能够遵守严格的制造设计规则 (DRC) 以及版图与原理图对照 (LVS) 检查。这种技术上的严谨性不仅对于芯片的功能成功至关重要,对于随后的专利申请过程也必不可少,因为专利申请需要技术创新和工业适用性的确凿证据。学院内的协作环境允许同行评审和迭代优化,确保设计符合国际质量标准。\n\n除了直接的技术输出外,该项目还催化了区域工程思维的转变。它证明了当地人才有能力掌握纳米级硬件设计的复杂性,从而减少了关键基础设施对外国知识产权的依赖。专利注册过程本身也为未来的研究人员提供了案例研究,为保护高科技领域的本土创新建立了清晰的行政和技术路径。自那以后,这一成就吸引了全球半导体公司的兴趣,为国际研究合作和工业伙伴关系开辟了新途径。\n\n总之,首个大学半导体专利证明了结构化研究和机构愿景的力量。它作为巴拿马未来微电子计划的数字骨干,为国内 ASIC 开发提供了经过验证的路线图。当我们展望未来的节点和更先进的集成技术时,通过该项目奠定的基础确保了巴拿马不再是半导体时代的旁观者,而是推动我们数字世界发展的硬件设计的积极参与者。",
         "ja": "パナマ初の大学開発による半導体の設計と特許取得の成功は、国家の技術進化における歴史的なマイルストーンであり、テクノロジーの消費者から世界のマイクロエレクトロニクス・エコシステムへの専門的な貢献者へと移行する準備が整ったことを示しています。本研究は、180nm CMOSプロセスを用いて実装された高性能ロジックデコーダのアーキテクチャ設計と検証に焦点が当てられました。主な目的は、高いNREコストと技術的な複雑さのために伝統的に困難と考えられてきた高度なVLSI設計が、厳格な手法と戦略的なツールの活用によって、地域の学術的枠組みの中で成功裏に実行できることを証明することでした。\n\nプロジェクトの技術的な核心は、RTL（レジスタ転送レベル）仕様から始まり、論理合成、タイミング解析、物理実装に至るシリコンコンポーネントのフルサイクル開発にあります。重要な課題は、ナノメートル領域における信号整合性と電力散逸の管理であり、製造後の信頼性を確保するために大規模な回路図およびレイアウトシミュレーションが必要でした。結果として得られた設計は、面積効率と低遅延パフォーマンスのために最適化され、より複雑なシステムオンチップ（SoC）アーキテクチャのための堅牢な基盤を提供しました。この研究は、理論的な回路設計とシリコン製造の実践的な現実との間のギャップを効果的に埋めるものでした。\n\nパナマ工科大学およびIEEE Circuits and Systems Society（CASS）からの機関サポートは、この成果の基礎となりました。専門的な設計環境と業界標準のCADツールを活用することで、厳格な製造設計ルール（DRC）およびレイアウト対回路図（LVS）チェックを遵守することができました。このレベルの技術的厳格さは、チップの機能的な成功だけでなく、技術革新と産業的適用性の決定的な証明を必要とするその後の特許プロセスにとっても不可欠でした。学部内のコラボレーション環境により、ピアレビューと反復的な最適化が可能になり、設計が国際的な品質基準を満たしていることが保証されました。\n\n直接的な技術的成果を超えて、このプロジェクトは地域のエンジニアリングにおける考え方の変化を促しました。地元の才能がナノメートル級のハードウェア設計の複雑さを克服できることを証明し、それによって重要なインフラにおける外国の知的財産への依存を軽減しました。特許登録プロセス自体が将来の研究者にとってのケーススタディとなり、ハイテク分野における固有のイノベーションを保護するための明確な管理的・技術的経路を確立しました。この成果はその後、世界の半導体企業からの関心を集め、国際的な研究協力や産業パートナーシップのための新しい道を開きました。\n\n結論として、初の大学による半導体特許は、体系的な研究と機関のビジョンの力を証明するものです。これはパナマにおける将来のマイクロエレクトロニクス・イニシアチブのデジタルバックボーンとして機能し、国内のASIC開発のための検証済みロードマップを提供します。将来のノードやより高度な集積技術を見据える中で、このプロジェクトを通じて確立された基盤は、パナマがもはや半導体時代の傍観者ではなく、デジタル世界を動かすハードウェアの設計における積極的な参加者であることを保証します。"
@@ -6750,6 +6750,7 @@
     },
     "start": null,
     "finish": "2026-09-28",
+    "location": "panama-city",
     "content": {
       "problem": {
         "en": "<p>Sharing technical education across international academic and professional communities requires more than making educational materials available. Differences in language, technical terminology, and institutional context can create barriers to effective knowledge transfer between presenters and participants.</p><p>This initiative connected Kyushu Institute of Technology (Kyutech) in Japan with IEEE Young Professionals Panama, creating an opportunity to extend an originally Japanese university-developed workshop to an international engineering audience. Effective coordination and accurate localization were essential to maintaining the educational content's original technical meaning while making it accessible to Spanish-speaking participants.</p>",
@@ -6787,7 +6788,6 @@
       "zh": "技术教育与指导倡议"
     },
     "profile_image": "images/github1.png",
-    "location": "panama",
     "collaborators": [
       {
         "name": "Hana Sugawara",
@@ -6864,6 +6864,7 @@
     },
     "start": null,
     "finish": "2026-11-05",
+    "location": "iizuka",
     "content": {
       "problem": {
         "en": "<p>Conventional analog sensing architectures frequently rely on converting physical quantities into voltage signals before digitization through Analog-to-Digital Converters (ADCs). However, as semiconductor technology advances and operating voltage levels decrease, voltage-domain measurement and quantization become increasingly challenging.</p><p>Improving timing resolution by simply increasing clock frequency introduces additional power consumption and design constraints. These challenges motivate alternative circuit architectures capable of representing physical information through time-dependent signal characteristics rather than relying exclusively on voltage-domain measurements.</p>",
@@ -6987,6 +6988,7 @@
     },
     "start": null,
     "finish": "2026-11-10",
+    "location": "tobata",
     "content": {
       "problem": {
         "en": "<p>The Siswapreneur StartupBiz program, conducted at Kyushu Institute of Technology (Kyutech) under the guidance of Prof. Yujiko Kamigo, introduced participants to structured marketing principles and entrepreneurial strategy. The educational session focused on understanding how businesses identify market opportunities, define customer value, establish strategic direction, and translate business objectives into actionable activities.</p><p>The central subject was a five-phase, nine-step MVC strategic marketing framework, providing an organized perspective on the relationship between business planning, market positioning, value delivery, execution, and continuous performance evaluation. The program offered an opportunity to explore the business and strategic dimensions of innovation beyond the technical development of products and solutions.</p>",
@@ -7080,6 +7082,7 @@
     },
     "start": null,
     "finish": "2026-11-12",
+    "location": "fukuoka",
     "content": {
       "problem": {
         "en": "<p>Rakuten Card operates within the financial technology sector, where software engineering, data utilization, and coordination across organizational divisions contribute to the delivery of financial services. Understanding how these capabilities are organized within a large enterprise provides valuable insight into the relationship between technical development, business objectives, and corporate operations.</p><p>The office tour offered an opportunity to explore the engineering organization within Rakuten Card and its relationship with the broader Rakuten Group. Beyond the technology ecosystem, the visit also addressed the organizational mechanisms that support collaboration, employee development, mentorship, and the professional integration of international talent into the company.</p>",
@@ -7113,6 +7116,268 @@
       "zh": "专业",
       "ja": "プロフェッショナル"
     },
+    "visible": true
+  },
+  {
+    "id": 74,
+    "title": {
+      "en": "International Research Interview — Georgia Institute of Technology",
+      "zh": "乔治亚理工学院国际研究访谈",
+      "ja": "ジョージア工科大学 国際研究インタビュー",
+      "es": "Entrevista de investigación internacional — Georgia Institute of Technology"
+    },
+    "summary": {
+      "en": "Participated as an independent inventor and electrical and electronics engineer in a doctoral research interview at Georgia Institute of Technology concerning university technology transfer in Latin America and the Caribbean. Shared experience developing a 180 nm combinational logic circuit for binary-to-seven-segment conversion, its institutional support, engineering development, functional validation, and pending patent application in Panama (MICI DIGERPI 95372).",
+      "es": "Participación como inventor independiente e ingeniero eléctrico y electrónico en una entrevista de investigación doctoral de Georgia Institute of Technology sobre transferencia tecnológica universitaria en América Latina y el Caribe. Se compartió la experiencia del desarrollo de un circuito lógico combinacional de 180 nm para convertir señales binarias en salidas de siete segmentos, incluyendo su respaldo institucional, desarrollo de ingeniería, validación funcional y solicitud de patente en trámite en Panamá (MICI DIGERPI 95372).",
+      "zh": "作为独立发明人及电气电子工程师，参与乔治亚理工学院关于拉丁美洲和加勒比地区大学技术转移的博士研究访谈。分享了采用180 nm技术开发的二进制信号至七段显示组合逻辑电路的经验，包括机构支持、工程开发、功能验证以及在巴拿马提交的待审专利申请（MICI DIGERPI 95372）。",
+      "ja": "独立発明者および電気電子技術者として、ラテンアメリカ・カリブ地域における大学技術移転をテーマとするジョージア工科大学の博士研究インタビューに参加。180 nm技術を用いた2進信号から7セグメント表示への変換を行う組合せ論理回路の開発経験、大学からの支援、設計・実装、機能検証、およびパナマにおける特許出願（MICI DIGERPI 95372）について紹介した。"
+    },
+    "category": {
+      "en": "Research",
+      "es": "Investigación",
+      "zh": "研究",
+      "ja": "研究"
+    },
+    "tags": {
+      "en": [
+        "international-research",
+        "technology-transfer",
+        "nanoelectronics",
+        "180nm",
+        "combinational-logic",
+        "patent-application",
+        "intellectual-property",
+        "engineering-innovation",
+        "Georgia-Tech"
+      ],
+      "es": [
+        "investigacion-internacional",
+        "transferencia-tecnologica",
+        "nanoelectronica",
+        "180nm",
+        "logica-combinacional",
+        "solicitud-de-patente",
+        "propiedad-intelectual",
+        "innovacion-en-ingenieria",
+        "Georgia-Tech"
+      ],
+      "zh": [
+        "国际研究",
+        "技术转移",
+        "纳米电子学",
+        "180纳米",
+        "组合逻辑",
+        "专利申请",
+        "知识产权",
+        "工程创新",
+        "乔治亚理工学院"
+      ],
+      "ja": [
+        "国際研究",
+        "技術移転",
+        "ナノエレクトロニクス",
+        "180nm",
+        "組合せ論理回路",
+        "特許出願",
+        "知的財産",
+        "工学イノベーション",
+        "ジョージア工科大学"
+      ]
+    },
+    "start": "",
+    "finish": "2026/11/23",
+    "location": "Online — Microsoft Teams",
+    "content": {
+      "problem": {
+        "en": "University technology transfer in Latin America and the Caribbean faces challenges involving institutional support, financing, technical guidance, administrative procedures, equipment access, and the transition from engineering development to legally protected intellectual property. The research sought to understand these challenges through the experiences of inventors and researchers.",
+        "es": "La transferencia tecnológica universitaria en América Latina y el Caribe enfrenta desafíos relacionados con el respaldo institucional, financiamiento, orientación técnica, procedimientos administrativos, acceso a equipos y la transición del desarrollo de ingeniería hacia la protección jurídica de la propiedad intelectual. La investigación buscó comprender estos desafíos mediante las experiencias de inventores e investigadores.",
+        "zh": "拉丁美洲和加勒比地区的大学技术转移面临机构支持、资金、技术指导、行政程序、设备获取以及工程成果向受法律保护的知识产权转化等方面的挑战。本研究通过发明人和研究人员的实际经历分析这些问题。",
+        "ja": "ラテンアメリカ・カリブ地域の大学技術移転には、制度的支援、資金、技術指導、行政手続き、設備へのアクセス、および工学的成果を法的に保護された知的財産へ移行する際の課題が存在する。本研究では、発明者や研究者の経験を通じてこれらの課題を調査した。"
+      },
+      "approach": {
+        "en": "Participated in a recorded 60-minute doctoral research interview conducted by Mónica Novoa of Georgia Institute of Technology. Presented the development history of an independently developed 180 nm combinational logic circuit, including design, manufacturing, manual functional testing using an oscilloscope and seven-segment display, institutional financing, technical reporting, and patent documentation. Discussed institutional barriers, opportunities, and lessons learned from the innovation process.",
+        "es": "Participación en una entrevista de investigación doctoral grabada de aproximadamente 60 minutos, realizada por Mónica Novoa de Georgia Institute of Technology. Se presentó la trayectoria de desarrollo de un circuito lógico combinacional de 180 nm desarrollado independientemente, incluyendo diseño, fabricación, pruebas funcionales manuales mediante osciloscopio y pantalla de siete segmentos, financiamiento institucional, documentación técnica y documentación de patente. Se discutieron las barreras institucionales, oportunidades y lecciones aprendidas durante el proceso de innovación.",
+        "zh": "参与由乔治亚理工学院Mónica Novoa主持的约60分钟录音博士研究访谈。介绍了独立开发的180 nm组合逻辑电路的完整开发历程，包括设计、制造、使用示波器和七段显示器进行手动功能测试、机构资金支持、技术报告以及专利文件准备，并讨论了创新过程中的制度性障碍、机遇和经验教训。",
+        "ja": "ジョージア工科大学のMónica Novoaが実施した約60分の録音付き博士研究インタビューに参加。独立開発した180 nm組合せ論理回路について、設計、製造、オシロスコープと7セグメント表示器を用いた手動機能試験、大学からの資金支援、技術報告書の作成、特許関連文書の準備までの開発過程を説明し、イノベーションにおける制度的障壁、機会および経験について議論した。"
+      },
+      "outcome": {
+        "en": "Completed an international academic research interview and contributed an engineering and inventor perspective to a study involving approximately 50 researchers from Panama, Chile, Argentina, and the Caribbean. Established an initial academic connection with Georgia Tech researchers and expressed interest in future collaboration in university technology transfer research. Further participation and publication remain unconfirmed.",
+        "es": "Se completó una entrevista de investigación académica internacional, aportando una perspectiva de ingeniería e inventor a un estudio con aproximadamente 50 investigadores de Panamá, Chile, Argentina y el Caribe. Se estableció un vínculo académico inicial con investigadores de Georgia Tech y se manifestó interés en futuras colaboraciones sobre transferencia tecnológica universitaria. La participación adicional y cualquier publicación permanecen sin confirmar.",
+        "zh": "完成国际学术研究访谈，为一项涉及约50名来自巴拿马、智利、阿根廷及加勒比地区研究人员的研究提供工程师和发明人的实践视角。与乔治亚理工学院研究人员建立了初步学术联系，并表达了未来在大学技术转移领域开展合作的意愿。后续参与及论文发表尚未得到确认。",
+        "ja": "国際学術研究インタビューを完了し、パナマ、チリ、アルゼンチンおよびカリブ地域の約50名の研究者が関わる研究に対して、技術者および発明者としての実務的な視点を提供した。ジョージア工科大学の研究者との初期的な学術交流を確立し、大学技術移転分野における将来的な共同研究への関心を示した。追加参加や論文発表については未確定である。"
+      },
+      "quote": {
+        "en": "Brace yourself, it is a long and tedious process.",
+        "es": "Prepárate, es un proceso largo y tedioso.",
+        "zh": "做好准备，这是一个漫长而繁琐的过程。",
+        "ja": "覚悟してください。長くて骨の折れるプロセスです。"
+      }
+    },
+    "collaborators": [
+      "Mónica Novoa — Principal Researcher, Georgia Institute of Technology"
+    ],
+    "institution": "georgia-tech-school-of-public-policy",
+    "branch": {
+      "en": "Doctoral Research — University Technology Transfer",
+      "es": "Investigación doctoral — Transferencia tecnológica universitaria",
+      "zh": "博士研究 — 大学技术转移",
+      "ja": "博士研究 — 大学技術移転"
+    },
+    "participation": {
+      "en": "Individual research interview participant; independent inventor and electrical and electronics engineer. Referred by the principal co-investigator.",
+      "es": "Participante individual en entrevista de investigación; inventor independiente e ingeniero eléctrico y electrónico. Referido por la coinvestigadora principal.",
+      "zh": "个人研究访谈参与者；独立发明人及电气电子工程师。由联合首席研究员推荐参与。",
+      "ja": "個人研究インタビュー参加者。独立発明者および電気電子技術者。共同研究責任者の推薦により参加。"
+    },
+    "profile_image": "",
+    "images": [
+      "images/georgia_interview1.jpg",
+      "images/georgia_interview2.jpg",
+      "images/georgia_interview3.jpg",
+      "images/georgia_interview4.jpg",
+      "images/georgia_interview5.jpg",
+      "images/georgia_interview6.jpg",
+      "images/georgia_interview7.jpg",
+      "images/georgia_interview8.jpg"
+    ],
+    "visible": true
+  },
+  {
+    "id": 75,
+    "title": {
+      "en": "Outstanding Researcher in the Commercialization of Research Results — Gala Científica 2026",
+      "zh": "2026年科学庆典——科研成果商业化杰出研究人员奖",
+      "ja": "2026年ガラ・シエンティフィカ — 研究成果の商業化における優秀研究者賞",
+      "es": "Investigador destacado en la comercialización de los resultados de investigación durante el 2025 — Gala Científica 2026"
+    },
+    "summary": {
+      "en": "Institutional recognition received at Universidad Tecnológica de Panamá during Gala Científica 2026 for contributions to the commercialization of research results during 2025. As inventor and lead researcher behind Panama's first university semiconductor patent application, I contributed to semiconductor design, manufacturing, testing, technical presentations, and intellectual property documentation. The recognition included an official parchment and trophy, acknowledging research commercialization activities and the development of a workflow for future nanoelectronics development and manufacturing in Panama.",
+      "es": "Reconocimiento institucional recibido en la Universidad Tecnológica de Panamá durante la Gala Científica 2026 por las contribuciones a la comercialización de resultados de investigación durante 2025. Como inventor e investigador principal de la solicitud de patente del primer semiconductor desarrollado en una universidad panameña, participé en el diseño, fabricación y pruebas del semiconductor, así como en presentaciones técnicas y documentación de propiedad intelectual. El reconocimiento consistió en un pergamino y un trofeo, destacando las actividades de comercialización y el establecimiento de un flujo de trabajo para el desarrollo y fabricación de nanoelectrónica en Panamá.",
+      "zh": "在2026年科学庆典期间，因2025年科研成果商业化方面的贡献，获得巴拿马科技大学的机构认可。作为巴拿马首个大学半导体专利申请项目的发明人和主要研究人员，我参与了半导体设计、制造、测试、技术展示以及知识产权文件编制。此次认可包括正式表彰证书和奖杯，肯定了科研成果商业化活动，以及为巴拿马未来纳米电子技术开发和制造建立工作流程所作的贡献。",
+      "ja": "2025年の研究成果の商業化への貢献が評価され、2026年のガラ・シエンティフィカにおいてパナマ工科大学から表彰を受けました。パナマ初の大学発半導体特許出願における発明者および主任研究者として、半導体の設計、製造、試験、技術プレゼンテーション、知的財産関連文書の作成に携わりました。表彰では、認定証書とトロフィーが授与され、パナマにおける将来のナノエレクトロニクス開発・製造に向けたワークフローの構築と研究成果の商業化への貢献が認められました。"
+    },
+    "category": {
+      "en": "Professional",
+      "es": "Profesional",
+      "zh": "职业",
+      "ja": "職業"
+    },
+    "tags": {
+      "en": [
+        "semiconductor engineering",
+        "nanoelectronics",
+        "VLSI design",
+        "ASIC",
+        "intellectual property",
+        "patent application",
+        "technology commercialization",
+        "technology transfer",
+        "research innovation",
+        "hardware manufacturing",
+        "technical validation",
+        "Panama"
+      ],
+      "es": [
+        "ingeniería de semiconductores",
+        "nanoelectrónica",
+        "diseño VLSI",
+        "ASIC",
+        "propiedad intelectual",
+        "solicitud de patente",
+        "comercialización tecnológica",
+        "transferencia tecnológica",
+        "innovación en investigación",
+        "fabricación de hardware",
+        "validación técnica",
+        "Panamá"
+      ],
+      "zh": [
+        "半导体工程",
+        "纳米电子学",
+        "VLSI设计",
+        "ASIC",
+        "知识产权",
+        "专利申请",
+        "技术商业化",
+        "技术转移",
+        "科研创新",
+        "硬件制造",
+        "技术验证",
+        "巴拿马"
+      ],
+      "ja": [
+        "半導体工学",
+        "ナノエレクトロニクス",
+        "VLSI設計",
+        "ASIC",
+        "知的財産",
+        "特許出願",
+        "技術商業化",
+        "技術移転",
+        "研究イノベーション",
+        "ハードウェア製造",
+        "技術検証",
+        "パナマ"
+      ]
+    },
+    "start": "",
+    "finish": "2026/11/20",
+    "location": "panama-city",
+    "content": {
+      "problem": {
+        "en": "The recognition addressed the challenge of translating university semiconductor research into commercially relevant technological results. The underlying research involved Panama's first university semiconductor patent application, focused on nanometer-scale logic decoder technology. Beyond developing the semiconductor itself, an important objective was establishing a technical and procedural workflow that could support future nanoelectronics development and manufacturing capabilities in Panama.",
+        "es": "El reconocimiento abordó el desafío de transformar la investigación universitaria en semiconductores en resultados tecnológicos con relevancia comercial. La investigación subyacente involucró la primera solicitud de patente universitaria de semiconductores de Panamá, centrada en tecnología de decodificadores lógicos a escala nanométrica. Además del desarrollo del semiconductor, un objetivo importante fue establecer un flujo de trabajo técnico y procedimental que permitiera respaldar futuras capacidades de desarrollo y fabricación de nanoelectrónica en Panamá.",
+        "zh": "此次表彰涉及将大学半导体研究转化为具有商业价值的技术成果这一挑战。相关研究围绕巴拿马首个大学半导体专利申请展开，重点涉及纳米尺度逻辑解码器技术。除半导体本身的开发外，另一项重要目标是建立技术和流程工作体系，以支持巴拿马未来纳米电子技术的开发与制造能力建设。",
+        "ja": "本表彰の背景には、大学における半導体研究を商業的価値のある技術成果へと転換するという課題がありました。基盤となる研究は、ナノメートルスケールのロジックデコーダ技術を対象とした、パナマ初の大学による半導体特許出願に関するものです。半導体そのものの開発に加え、パナマにおける将来のナノエレクトロニクス開発・製造能力を支える技術的および手続き的なワークフローの確立も重要な目的でした。"
+      },
+      "approach": {
+        "en": "As inventor and lead researcher, I contributed to the technical development of the semiconductor through design, manufacturing, and testing activities. My responsibilities also included technical presentations and intellectual property documentation supporting the patent application and protection of the research results. These activities contributed to establishing a workflow for future nanoelectronics development and manufacturing in Panama. Additional commercial and institutional details remain undisclosed.",
+        "es": "Como inventor e investigador principal, contribuí al desarrollo técnico del semiconductor mediante actividades de diseño, fabricación y pruebas. Mis responsabilidades también incluyeron presentaciones técnicas y documentación de propiedad intelectual para respaldar la solicitud de patente y la protección de los resultados de investigación. Estas actividades contribuyeron al establecimiento de un flujo de trabajo para el futuro desarrollo y fabricación de nanoelectrónica en Panamá. Los detalles comerciales e institucionales adicionales permanecen reservados.",
+        "zh": "作为发明人和主要研究人员，我通过设计、制造和测试工作参与了半导体的技术开发。我的职责还包括技术展示以及支持专利申请和研究成果保护的知识产权文件编制。这些活动有助于建立巴拿马未来纳米电子技术开发与制造的工作流程。其他商业和机构相关细节暂不公开。",
+        "ja": "発明者および主任研究者として、半導体の設計、製造、試験を通じて技術開発に貢献しました。また、特許出願および研究成果の保護を支援する技術プレゼンテーションと知的財産関連文書の作成も担当しました。これらの活動は、パナマにおける将来のナノエレクトロニクス開発・製造に向けたワークフローの確立に寄与しました。その他の商業的および組織的な詳細は非公開としています。"
+      },
+      "outcome": {
+        "en": "The research resulted in a submitted semiconductor patent application, referenced as MICI DIGERPI 95372. The work also established a workflow intended to support the development and manufacturing of nanoelectronics in Panama. In recognition of contributions to the commercialization of research results during 2025, I received the award category \"Investigador destacado en la comercialización de los resultados de investigación durante el 2025\" at Universidad Tecnológica de Panamá's Gala Científica on November 20, 2026. The recognition consisted of an official parchment and a trophy. Further commercialization results remain confidential.",
+        "es": "La investigación dio lugar a una solicitud de patente de semiconductores presentada, identificada con la referencia MICI DIGERPI 95372. El trabajo también permitió establecer un flujo de trabajo destinado a respaldar el desarrollo y la fabricación de nanoelectrónica en Panamá. En reconocimiento a las contribuciones a la comercialización de resultados de investigación durante 2025, recibí la distinción \"Investigador destacado en la comercialización de los resultados de investigación durante el 2025\" durante la Gala Científica de la Universidad Tecnológica de Panamá, celebrada el 20 de noviembre de 2026. El reconocimiento consistió en un pergamino oficial y un trofeo. Los resultados comerciales adicionales permanecen confidenciales.",
+        "zh": "该研究促成了一项已提交的半导体专利申请，参考编号为 MICI DIGERPI 95372。相关工作还建立了旨在支持巴拿马纳米电子技术开发与制造的工作流程。由于在2025年科研成果商业化方面作出的贡献，我于2026年11月20日在巴拿马科技大学科学庆典上获得了“2025年度科研成果商业化杰出研究人员”奖项。表彰形式包括正式表彰证书和奖杯。其他商业化成果暂时保密。",
+        "ja": "本研究により、MICI DIGERPI 95372を参照番号とする半導体特許出願が提出されました。また、パナマにおけるナノエレクトロニクスの開発・製造を支援するためのワークフローも確立されました。2025年の研究成果の商業化への貢献が評価され、2026年11月20日に開催されたパナマ工科大学のガラ・シエンティフィカにおいて、「2025年の研究成果の商業化における優秀研究者賞」を受賞しました。授与されたものは公式表彰状とトロフィーです。その他の商業化成果は非公開としています。"
+      },
+      "quote": {
+        "en": "I believe that developing semiconductor technology in Panama is more than an engineering achievement; it is a step toward establishing our place in the global semiconductor industry. Innovation has no borders, and I want my work to demonstrate that with scientific vision, determination, and engineering excellence, Panama can move beyond consuming technology and become an active contributor to creating it.",
+        "es": "Creo que desarrollar tecnología de semiconductores en Panamá es más que un logro de ingeniería; es un paso hacia la consolidación de nuestro lugar en la industria global de semiconductores. La innovación no tiene fronteras, y quiero que mi trabajo demuestre que, con visión científica, determinación y excelencia en ingeniería, Panamá puede ir más allá de consumir tecnología y convertirse en un participante activo en su creación.",
+        "zh": "我相信，在巴拿马开发半导体技术不仅是一项工程成就，更是我们迈向全球半导体产业的重要一步。创新没有国界，我希望通过自己的工作证明，凭借科学远见、坚定信念和卓越的工程能力，巴拿马不仅能够成为技术的使用者，也能够成为技术创造和发展的积极参与者。",
+        "ja": "私は、パナマで半導体技術を開発することは、単なる工学的成果ではなく、世界の半導体産業における私たちの存在を確立するための一歩だと信じています。イノベーションに国境はありません。科学的な先見性、揺るぎない決意、そして卓越したエンジニアリングによって、パナマが単なる技術の消費国から、技術を創造する積極的な担い手へと発展できることを、自分の仕事を通じて示したいと考えています。"
+      }
+    },
+    "links": {
+      "Instagram": {
+        "url": "https://www.instagram.com/p/DgA6yaxB7kQ/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "type": "post"
+      },
+      "Instagram2": {
+        "url": "https://www.instagram.com/lsi_utp/p/DflAgEjkZFx/?img_index=3",
+        "type": "post"
+      }
+    },
+    "collaborators": [],
+    "institution": "utp",
+    "branch": {
+      "en": "Scientific Gala 2026",
+      "es": "Gala Cientifica 2026",
+      "zh": "2026年科学庆典",
+      "ja": "2026年ガラ・シエンティフィカ"
+    },
+    "participation": {
+      "en": "Inventor and Lead Researcher",
+      "es": "Inventor e Investigador Principal",
+      "zh": "发明人兼主要研究人员",
+      "ja": "発明者兼主任研究者"
+    },
+    "profile_image": "images/gala2026_2.jpg",
+    "images": [
+      "images/gala2026_1.jpg",
+      "images/gala2026_2.jpg"
+    ],
     "visible": true
   }
 ]

@@ -353,5 +353,36 @@
             "zh": "巴拿马",
             "ja": "パナマ"
         }
+    },
+    {
+        "image_url": "images/monica_novoa.jpeg",
+        "webpage": "https://orcid.org/0000-0002-2731-6668",
+        "email":"monica.novoa@gatech.edu",
+        "name": "Monica Novoa",
+        "title": {
+            "en": "PhD Student",
+            "es": "Estudiante de Dr.",
+            "zh": "博士学生",
+            "ja": "博士学生"
+        },
+        "university": {
+            "en": "Georgia Institute of Technology",
+            "es": "Instituto de Tecnología de Georgia",
+            "zh": "乔治亚理工学院",
+            "ja": "ジョージア工科大学"
+        },
+        "branch": {
+            "en": "School of Public Policy",
+            "es": "Escuela de Políticas Públicas",
+            "zh": "公共政策学院",
+            "ja": "公共政策学部"
+            
+        },
+        "country": {
+            "en": "United States",
+            "es": "Estados Unidos",
+            "zh": "美国",
+            "ja": "アメリカ合衆国"
+        }
     }
 ]

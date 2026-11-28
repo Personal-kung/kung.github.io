@@ -1010,5 +1010,49 @@
       "zh": "可以把 Change the World 看作是一个全球外交孵化器，未来领袖们在真正的联合国大厅内演练国际合作与政策谈判。"
     },
     "active": true
+  },
+  {
+    "id": "georgia-tech-school-of-public-policy",
+    "name": {
+      "en": "Jimmy and Rosalynn Carter School of Public Policy",
+      "es": "Escuela de Políticas Públicas Jimmy y Rosalynn Carter",
+      "ja": "ジミー・アンド・ロザリン・カーター公共政策大学院",
+      "zh": "吉米与罗莎琳·卡特公共政策学院"
+    },
+    "shortName": {
+      "en": "Georgia Tech Public Policy",
+      "es": "Políticas Públicas de Georgia Tech",
+      "ja": "ジョージア工科大学公共政策",
+      "zh": "佐治亚理工公共政策"
+    },
+    "type": {
+      "en": "Academic School, Public Policy Research and Higher Education",
+      "es": "Escuela Académica, Investigación en Políticas Públicas y Educación Superior",
+      "ja": "公共政策研究・高等教育機関",
+      "zh": "学术学院、公共政策研究与高等教育机构"
+    },
+    "logo": "images/georgia-tech-public-policy.jpeg",
+    "website": "https://spp.gatech.edu/",
+    "location": "atlanta-georgia-usa",
+    "color": "#051E39",
+    "description": {
+      "en": "The Jimmy and Rosalynn Carter School of Public Policy is an academic and research school within the Ivan Allen College of Liberal Arts at the Georgia Institute of Technology. Established in 1990, it focuses on understanding and addressing complex societal challenges through public policy research, interdisciplinary education, and evidence-based decision-making. Its areas of expertise include science, technology and innovation policy, energy and environmental policy, information and communication technology policy, economic development, ethics, and public administration.",
+      "es": "La Escuela de Políticas Públicas Jimmy y Rosalynn Carter es una unidad académica y de investigación perteneciente al Ivan Allen College of Liberal Arts del Instituto de Tecnología de Georgia. Fundada en 1990, se enfoca en comprender y abordar desafíos sociales complejos mediante la investigación en políticas públicas, la educación interdisciplinaria y la toma de decisiones basada en evidencia. Sus áreas de especialización incluyen políticas de ciencia, tecnología e innovación, energía y medio ambiente, tecnologías de la información y comunicación, desarrollo económico, ética y administración pública.",
+      "ja": "ジミー・アンド・ロザリン・カーター公共政策大学院は、ジョージア工科大学のIvan Allen College of Liberal Artsに属する学術・研究機関です。1990年に設立され、公共政策研究、学際的教育、エビデンスに基づく意思決定を通じて、複雑な社会課題の理解と解決に取り組んでいます。主な専門分野には、科学・技術・イノベーション政策、エネルギー・環境政策、情報通信技術政策、経済開発、倫理、公共行政が含まれます。",
+      "zh": "吉米与罗莎琳·卡特公共政策学院是佐治亚理工学院Ivan Allen文理学院下属的学术与研究机构，成立于1990年。该学院通过公共政策研究、跨学科教育以及基于证据的决策，致力于理解和解决复杂的社会挑战。其专业领域包括科学、技术与创新政策、能源与环境政策、信息与通信技术政策、经济发展、伦理学及公共行政管理。"
+    },
+    "summary": {
+      "en": "The Carter School of Public Policy combines rigorous policy analysis with Georgia Tech's technological and engineering expertise. Its interdisciplinary research examines how scientific discoveries, emerging technologies, industrial innovation, and digital transformation influence society and public institutions. Through undergraduate and graduate education, research initiatives, and international engagement, the School develops professionals capable of evaluating complex policy challenges and translating technical knowledge into informed public decisions. Its science and technology policy focus makes it particularly relevant to innovation ecosystems, semiconductor development, intellectual property, technology commercialization, and the governance of emerging technologies.",
+      "es": "La Escuela Carter de Políticas Públicas combina el análisis riguroso de políticas con la experiencia tecnológica y de ingeniería de Georgia Tech. Su investigación interdisciplinaria examina cómo los descubrimientos científicos, las tecnologías emergentes, la innovación industrial y la transformación digital influyen en la sociedad y las instituciones públicas. Mediante programas académicos de grado y posgrado, iniciativas de investigación y participación internacional, la Escuela forma profesionales capaces de evaluar desafíos complejos y transformar conocimientos técnicos en decisiones públicas fundamentadas. Su enfoque en políticas de ciencia y tecnología resulta especialmente relevante para los ecosistemas de innovación, el desarrollo de semiconductores, la propiedad intelectual, la comercialización tecnológica y la gobernanza de tecnologías emergentes.",
+      "ja": "カーター公共政策大学院は、ジョージア工科大学が持つ技術・工学分野の専門知識と、厳密な政策分析を融合しています。学際的な研究を通じて、科学的発見、新興技術、産業イノベーション、デジタル変革が社会や公共機関に与える影響を分析しています。学部・大学院教育、研究活動、国際的な連携を通じて、複雑な政策課題を評価し、技術的知識を根拠ある公共政策の意思決定へと結び付ける人材を育成しています。特に科学技術政策への取り組みは、イノベーション・エコシステム、半導体開発、知的財産、技術商業化、新興技術のガバナンスに深く関連しています。",
+      "zh": "卡特公共政策学院将严谨的政策分析与佐治亚理工学院在技术和工程领域的专业优势相结合。其跨学科研究探讨科学发现、新兴技术、产业创新和数字化转型如何影响社会及公共机构。通过本科和研究生教育、研究项目以及国际合作，该学院培养能够评估复杂政策挑战，并将技术知识转化为科学决策的专业人才。其科学与技术政策研究方向尤其与创新生态系统、半导体开发、知识产权、技术商业化以及新兴技术治理密切相关。"
+    },
+    "analogy": {
+      "en": "Think of the Carter School as a bridge between engineering laboratories, technology companies, and government institutions. It examines how technological breakthroughs can move beyond scientific achievement and become responsible industrial innovation, economic development, and effective public policy.",
+      "es": "Puede entenderse la Escuela Carter como un puente entre los laboratorios de ingeniería, las empresas tecnológicas y las instituciones gubernamentales. Analiza cómo los avances tecnológicos pueden trascender los logros científicos y convertirse en innovación industrial responsable, desarrollo económico y políticas públicas eficaces.",
+      "ja": "カーター公共政策大学院は、工学研究室、テクノロジー企業、政府機関をつなぐ架け橋と考えることができます。技術的なブレークスルーを科学的成果にとどめず、責任ある産業イノベーション、経済発展、効果的な公共政策へと発展させる方法を研究しています。",
+      "zh": "可以将卡特公共政策学院理解为连接工程实验室、科技企业与政府机构的桥梁。它研究如何将技术突破从单纯的科学成果转化为负责任的产业创新、经济发展和有效的公共政策。"
+    },
+    "active": true
   }
 ]
