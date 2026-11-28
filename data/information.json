@@ -973,7 +973,7 @@
     },
     "collaborators": [
       {
-        "id":"danilo",        
+        "id": "danilo",
         "roles": {
           "en": "Executive Director",
           "es": "Directora Ejecutiva",
@@ -982,7 +982,7 @@
         }
       },
       {
-        "id":"victor",
+        "id": "victor",
         "roles": {
           "en": "Guest evaluator",
           "es": "Evaluador invitado",
@@ -991,7 +991,7 @@
         }
       },
       {
-        "id":"luis",
+        "id": "luis",
         "roles": {
           "en": "Guest evaluator",
           "es": "Evaluador invitado",
@@ -1000,8 +1000,7 @@
         }
       },
       {
-        "id":"peralta",
-        
+        "id": "peralta",
         "roles": {
           "en": "Guest evaluator",
           "es": "Evaluador invitado",
@@ -1010,7 +1009,7 @@
         }
       },
       {
-        "id":"ibeth",
+        "id": "ibeth",
         "roles": {
           "en": "Event coordinator",
           "es": "Coordinadora de Evento",
@@ -1232,7 +1231,7 @@
     },
     "collaborators": [
       {
-        "id": "isaza",        
+        "id": "isaza",
         "roles": {
           "en": "Principal Investigator (PI)",
           "es": "Investigador Principal (IP)",
@@ -1351,8 +1350,7 @@
     "links": "",
     "collaborators": [
       {
-        "name": "Publio Arjona",
-        "email": "",
+        "id":"publio",
         "roles": {
           "en": "Project Manager",
           "es": "Gerente de proyecto",
@@ -1361,8 +1359,7 @@
         }
       },
       {
-        "name": "Ing. Luis Mendoza",
-        "email": "luismendozamagallon@hotmail.com",
+        "id":"luis",        
         "roles": {
           "en": "Manufacturing Engineer",
           "es": "Ingeniero de manufactura",
@@ -1694,7 +1691,7 @@
     },
     "collaborators": [
       {
-        "id":"danilo",
+        "id": "danilo",
         "email": "danilo.caceres@utp.ac.pa",
         "OrCID": "https://orcid.org/0000-0002-1786-5778",
         "roles": {
@@ -2960,7 +2957,14 @@
     "location": "iizuka",
     "quote": null,
     "links": "",
-    "collaborators": [],
+    "collaborators": [
+      {
+        "id": "wen"
+      },
+      {
+        "id": "stephan"
+      }
+    ],
     "institution": "mext",
     "branch": {
       "es": "Ministerio de Educación, Cultura, Deportes, Ciencia y Tecnología",
@@ -3392,7 +3396,7 @@
     },
     "collaborators": [
       {
-        "id":"danilo",
+        "id": "danilo",
         "email": "danilo.caceres@utp.ac.pa",
         "OrCID": "https://orcid.org/0000-0002-1786-5778",
         "roles": {
@@ -3638,7 +3642,7 @@
     },
     "links": "",
     "collaborators": [
-      {      
+      {
         "id": "wen",
         "roles": {
           "en": "Academic supervisor",
@@ -6819,8 +6823,8 @@
         "ja": "<p>時間領域アナログ設計とそのセンシングアーキテクチャへの応用可能性について理解を深めました。特に、伝搬遅延を利用して温度に依存する物理情報を表現する仕組みについて学びました。講演では実験測定結果に触れる機会があり、代替的な回路アーキテクチャによって、同等の出力特性を維持しながらハードウェアリソースを大幅に削減できることが示されました。</p><p>FPGAとASICの実装方式の比較を通じて、ハードウェア設計の柔軟性、再構成可能性、および実装上のトレードオフに関する理解も深まりました。また、クロック周波数と消費電力に関する議論から、動作周波数の向上だけに依存するのではなく、アーキテクチャの効率性を通じて回路性能を評価する重要性を認識しました。</p><p>この経験により、アナログ・デジタル回路の統合、FPGAベースのセンシングシステム、そしてハードウェアリソースの効率的な利用を目指す信号変換の代替手法について、技術的な視野を広げることができました。</p>"
       },
       "quote": {
-        "en": "\"Increasing frequency is a stupid idea.\"",
-        "es": "\"Aumentar la frecuencia es una idea absurda.\"",
+        "en": "Increasing frequency is a stupid idea.",
+        "es": "Aumentar la frecuencia es una idea absurda.",
         "zh": "“提高频率是一个愚蠢的想法。”",
         "ja": "「周波数を上げるのは愚かな考えです。」"
       }
@@ -6834,6 +6838,20 @@
       "zh": "学术",
       "ja": "学術"
     },
+    "collaborators": [
+      {
+        "id": "poki",
+        "role": {
+          "en": "Professor and lecturer",
+          "es": "Profesor y conferencista",
+          "zh": "教授与讲师",
+          "ja": "教授および講師"
+        }
+      },
+      {
+        "id": "wen"
+      }
+    ],
     "profile_image": "images/TDC7.jpg",
     "images": [
       "images/TDC1.jpg",
@@ -7187,7 +7205,7 @@
   {
     "id": 75,
     "title": {
-      "en": "Outstanding Researcher in the Commercialization of Research Results — Gala Científica 2026",
+      "en": "Outstanding Researcher in the Commercialization of Research Results — Scientific Gala 2026",
       "zh": "2026年科学庆典——科研成果商业化杰出研究人员奖",
       "ja": "2026年ガラ・シエンティフィカ — 研究成果の商業化における優秀研究者賞",
       "es": "Investigador destacado en la comercialización de los resultados de investigación durante el 2025 — Gala Científica 2026"

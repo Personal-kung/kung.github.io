@@ -824,7 +824,13 @@ const PortfolioApp = (() => {
     const container = $("#collab-grid");
     if (!container) return;
 
-    container.innerHTML = collabs.map(item => {
+    // Only display collaborators with a profile image
+    const visibleCollabs = collabs.filter(c =>
+      typeof c.image_url === "string" &&
+      c.image_url.trim() !== ""
+    );
+
+    container.innerHTML = visibleCollabs.map(item => {
       const web = item.webpage?.trim();
       return `
         <article class="institution-card${web ? " clickable-card" : ""}">

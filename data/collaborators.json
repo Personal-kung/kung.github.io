@@ -36,6 +36,42 @@
         }
     },
     {
+        "id": "stephan",
+        "image_url": "images/stephan_holst.avif",
+        "webpage": "https://researchmap.jp/holst",
+        "name": {
+            "en": "Stephan Holst",
+            "es": "Stephan Holst",
+            "zh": "陳伯奇",
+            "ja": "ホルスト シュテファン"
+        },
+        "email": "holstcsn.kyutech.ac.jp",
+        "title": {
+            "en": "PhD",
+            "es": "Dr.",
+            "zh": "博士",
+            "ja": "博士"
+        },
+        "university": {
+            "en": "Kyushu Institute of Technology (Kyutech)",
+            "es": "Instituto Tecnologico de Kyushu (Kyutech)",
+            "zh": "九州工业大学",
+            "ja": "九州工業大学"
+        },
+        "branch": {
+            "en": "Holst Lab",
+            "es": "Laboratorio Holst",
+            "zh": "ホルスト实验室",
+            "ja": "ホルスト研究所"
+        },
+        "country": {
+            "en": "Japan",
+            "es": "Japón",
+            "zh": "日本",
+            "ja": "日本"
+        }
+    },
+    {
         "id": "danilo",
         "image_url": "images/danilo.caceres.jpg",
         "webpage": "https://orcid.org/0000-0002-1786-5778",
@@ -406,7 +442,7 @@
     },
     {
         "id": "luis",
-        "image_url": "",
+        "image_url": "images/luis_mendoza.jpeg",
         "webpage": "",
         "email": "luismendozamagallon@hotmail.com",
         "name": "Luis Mendoza",
@@ -437,7 +473,7 @@
     },
     {
         "id": "manuel",
-        "image_url": "",
+        "image_url": "images/manuel_ceron.jpeg",
         "webpage": "",
         "email": "",
         "name": "Manuel Ceron",
@@ -499,7 +535,7 @@
     },
     {
         "id": "kang",
-        "image_url": "",
+        "image_url": "images/kang_hyun.jpg",
         "webpage": "https://orcid.org/0000-0001-8317-6092",
         "email": "acejo@ulsan.ac.kr",
         "name": "Kang-Hyun Jo",
@@ -623,7 +659,7 @@
     },
     {
         "id": "barria",
-        "image_url": "",
+        "image_url": "images/oscar_barria.jpeg",
         "webpage": "",
         "email": "oscar.barria@utp.ac.pa",
         "name": "Oscar Barria",
@@ -654,8 +690,8 @@
     },
     {
         "id": "galan",
-        "image_url": "",
-        "webpage": "",
+        "image_url": "images/javier_galan.jpg",
+        "webpage": "https://scholar.google.com/citations?user=H9EFtPgAAAAJ&hl=en",
         "email": "javier.sanchezgalan@utp.ac.pa",
         "name": "Javier E. Sanchez-Galan",
         "title": {
@@ -671,10 +707,10 @@
             "ja": "パナマ工科大学 (UTP)"
         },
         "branch": {
-            "en": "Smart System Labs (LabSI)",
-            "es": "Laboratorio de Sistemas Inteligentes (LabSI)",
-            "zh": "智能系统实验室 (LabSI)",
-            "ja": "インテリジェントシステム研究所 (LabSI)"
+            "es": "Grupo de Investigaciones en Biotecnología, Bioinformática y Biología Sintética (GIBBS)",
+            "en": "Research Group on Biotechnology, Bioinformatics and Synthetic Biology (GIBBS)",
+            "zh": "生物技术、生物信息学和合成生物学研究小组 (GIBBS)",
+            "ja": "バイオテクノロジー、バイオインフォマティクス、合成生物学研究グループ (GIBBS)"
         },
         "country": {
             "en": "Panama",
@@ -749,7 +785,7 @@
         "id": "humberto",
         "image_url": "",
         "webpage": "",
-        "name": "Ing. Humberto De Buc",
+        "name": "Humberto De Buc",
         "email": "humberto.debuc@utp.ac.pa",
         "title": {
             "en": "Eng.",
@@ -793,7 +829,7 @@
             "es": "Instituto Tecnologico de Kyushu (Kyutech)",
             "zh": "九州工业大学",
             "ja": "九州工業大学"
-        },        
+        },
         "country": {
             "en": "Japan",
             "es": "Japón",
@@ -818,7 +854,7 @@
             "es": "Instituto Tecnologico de Kyushu (Kyutech)",
             "zh": "九州工业大学",
             "ja": "九州工業大学"
-        },        
+        },
         "country": {
             "en": "Japan",
             "es": "Japón",
@@ -833,17 +869,17 @@
         "name": "Hana Sugawara",
         "email": "sugawara.hana614@mail.kyutech.jp",
         "title": {
-    "en": "M.Sc.",
-    "es": "M.Sc.",
-    "zh": "理学硕士",
-    "ja": "修士号取得"
-},
+            "en": "M.Sc.",
+            "es": "M.Sc.",
+            "zh": "理学硕士",
+            "ja": "修士号取得"
+        },
         "university": {
             "en": "Kyushu Institute of Technology (Kyutech)",
             "es": "Instituto Tecnologico de Kyushu (Kyutech)",
             "zh": "九州工业大学",
             "ja": "九州工業大学"
-        },        
+        },
         "country": {
             "en": "Japan",
             "es": "Japón",
@@ -853,7 +889,7 @@
     },
     {
         "id": "cristal",
-        "image_url": "",
+        "image_url": "images/cristal_caceres.jpeg",
         "webpage": "",
         "name": "Cristal Caceres",
         "email": "cristal.caceres@utp.ac.pa",
@@ -870,18 +906,54 @@
             "ja": "パナマ工科大学 (UTP)"
         },
         "country": {
-            "en": "Japan",
-            "es": "Japón",
-            "zh": "日本",
-            "ja": "日本"
+            "en": "Panama",
+            "es": "Panamá",
+            "zh": "巴拿马",
+            "ja": "パナマ"
         }
     },
     {
-        "id": "barria",
-        "image_url": "",
+        "id": "poki",
+        "image_url": "images/Poki-Chen.jpg",
+        "webpage": "https://www.et.ntust.edu.tw/et/faculty.php?user=poki&lang=en",
+        "name": {
+            "en": "Poki Chen",
+            "es": "Poki Chen",
+            "zh": "陳伯奇",
+            "ja": "陳伯奇"
+        },
+        "email": "poki@mail.ntust.edu.tw",
+        "title": {
+            "en": "PhD",
+            "es": "Dr.",
+            "zh": "博士",
+            "ja": "博士"
+        },
+        "university": {
+            "en": "National Taiwan University",
+            "es": "Universidad Nacional de Taiwán",
+            "zh": "国立台湾大学",
+            "ja": "国立台湾大学"
+        },
+        "branch": {
+            "en": "Analog IC Laboratory",
+            "es": "Laboratorio de Circuitos Integrados Analógicos",
+            "zh": "類比IC實驗室",
+            "ja": "アナログIC実験室"
+        },
+        "country": {
+            "en": "Taiwan",
+            "es": "Taiwán",
+            "zh": "台湾",
+            "ja": "台湾"
+        }
+    },
+    {
+        "id": "publio",
+        "image_url": "images/publio_arjona.jpg",
         "webpage": "",
-        "email": "oscar.barria@utp.ac.pa",
-        "name": "Oscar Barria",
+        "name": "Publio Arjona",
+        "email": "",
         "title": {
             "en": "Eng.",
             "es": "Ing.",
@@ -889,16 +961,10 @@
             "ja": "エンジニア"
         },
         "university": {
-            "en": "Technological University of Panama (UTP)",
-            "es": "Universidad Tecnológica de Panamá (UTP)",
-            "zh": "巴拿马科技大学 (UTP)",
-            "ja": "パナマ工科大学 (UTP)"
-        },
-        "branch": {
-            "es": "Dirección Nacional de Gestión Energética, Ambiental e Ingeniería Aplicada (DINAGEA)",
-            "en": "National Directorate of Energy, Environmental and Applied Engineering Management (DINAGEA)",
-            "zh": "国家能源、环境和应用工程管理局 (DINAGEA)",
-            "ja": "国立エネルギー・環境・応用工学管理局(DINAGEA)"
+            "en": "National Secretariat for Disability (SENADIS) of Panama",
+            "es": "Secretaria Nacional De Discapacidad (SENADIS)",
+            "zh": "巴拿馬國家殘障事務辦公室（SENADIS）",
+            "ja": "パナマの国家障害事務局（SENADIS）"
         },
         "country": {
             "en": "Panama",
