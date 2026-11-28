@@ -653,3 +653,138 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   .institutions-grid, .exp-columns { grid-template-columns: 1fr; }
   .hero-actions { flex-direction: column; align-items: center; }
 }
+/* Enhanced Timeline Card Content */
+
+.timeline-card-content {
+  position: relative;
+  z-index: 2;
+  padding: 1rem 1.25rem;
+}
+
+.timeline-card-content h3 {
+  font-size: 1.15rem;
+  line-height: 1.4;
+  margin: 0.65rem 0;
+}
+
+.timeline-card-content .institution {
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+  color: var(--text-muted);
+}
+
+.timeline-card-content .participation {
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.timeline-card-content .date {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  margin-top: 0.6rem;
+}
+
+/* Ensure badge visibility */
+.timeline-card-content .card-badge {
+  position: relative;
+  z-index: 3;
+}
+
+/* Empty image fallback */
+.timeline-profile-image:not(:has(img)) {
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      var(--accent-dim),
+      transparent 65%
+    ),
+    var(--bg-card);
+}
+
+
+/* Year Filter */
+
+.year-filter-section {
+    margin: 1.5rem 0;
+    text-align: center;
+}
+
+.year-filter-section h3 {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+}
+
+.year-filter-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.year-filter-btn {
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    color: var(--text-muted);
+    border-radius: var(--radius-pill);
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    transition: all var(--transition);
+}
+
+.year-filter-btn:hover,
+.year-filter-btn.active-btn {
+    color: var(--accent);
+    border-color: var(--accent);
+    background: var(--accent-dim);
+}
+
+.project-count {
+    margin-top: 0.8rem;
+    font-size: 0.8rem;
+    color: var(--text-dim);
+}
+
+/* ─── Year Filters ─────────────────────────────── */
+
+.year-filters {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1.25rem 0 2rem;
+}
+
+.year-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.year-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.year-btn.active-btn {
+  background: var(--accent-dim);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.year-count {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.45rem;
+  border-radius: var(--radius-pill);
+  background: rgba(128, 128, 128, 0.15);
+}

@@ -44,6 +44,7 @@ const PortfolioApp = (() => {
       "filter-acco-title": "Accordion View",
       "filter-inte": "Interactive",
       "filter-inte-title": "Interactive View",
+      "filter-year-title": "Filter by Year",
       "stats-projects": "Projects",
       "stats-collaborators": "Collaborators",
       "stats-institutions": "Institutions",
@@ -97,6 +98,7 @@ const PortfolioApp = (() => {
       "filter-acco-title": "Vista Acordeón",
       "filter-inte": "Interactivo",
       "filter-inte-title": "Vista Interactiva",
+      "filter-year-title": "Filtrar por Año",
       "stats-projects": "Proyectos",
       "stats-collaborators": "Colaboradores",
       "stats-institutions": "Instituciones",
@@ -149,6 +151,7 @@ const PortfolioApp = (() => {
       "filter-acco-title": "折叠视图",
       "filter-inte": "交互",
       "filter-inte-title": "交互视图",
+      "filter-year-title": "按年份筛选",
       "stats-projects": "项目",
       "stats-collaborators": "合作者",
       "stats-institutions": "机构",
@@ -201,6 +204,7 @@ const PortfolioApp = (() => {
       "filter-acco-title": "アコーディオン表示",
       "filter-inte": "インタラクティブ",
       "filter-inte-title": "インタラクティブ表示",
+      "filter-year-title": "年別でフィルタリング",
       "stats-projects": "プロジェクト",
       "stats-collaborators": "協力者",
       "stats-institutions": "機構",
@@ -240,6 +244,8 @@ const PortfolioApp = (() => {
   let _lang = "en";
   let _data = [], _visible = [], _filtered = [];
   let _collabs = [], _institutions = [], _locations = [];
+  let _activeCategory = "all";
+  let _activeYear = "all";
 
   /* ── DOM & Formatting Helpers ──────────────────────────────────────── */
   const $ = selector => document.querySelector(selector);
@@ -268,7 +274,18 @@ const PortfolioApp = (() => {
   const parseDate = dateStr => (dateStr || "").toLowerCase() === "today" ? new Date() : new Date(dateStr || 0);
   const sortByDate = arr => [...arr].sort((a, b) => parseDate(b.finish) - parseDate(a.finish));
 
-  const getCatEn = item => typeof item.category === "object" ? item.category.en : item.category;
+  // const getCatEn = item => typeof item.category === "object" ? item.category.en : item.category;
+
+  const getCatEn = item => {
+    const category = item.category;
+
+    if (category && typeof category === "object") {
+      return category.en || Object.values(category)[0] || "Other";
+    }
+
+    return category || "Other";
+  };
+
 
   const renderLinks = links => {
     if (!links || typeof links !== "object" || !Object.keys(links).length) return "";
@@ -451,7 +468,7 @@ const PortfolioApp = (() => {
     if (!products.length) return;
 
     track.innerHTML = products.map(prodName => {
-      const meta =  PORTFOLIO_META?.[prodName] || PORTFOLIO_META?.["Research & Engineering"] || {};
+      const meta = PORTFOLIO_META?.[prodName] || PORTFOLIO_META?.["Research & Engineering"] || {};
       const cover = PORTFOLIO_COVERS?.[prodName] || "images/thumbnails/research_1.webp";
 
       return `
@@ -477,23 +494,198 @@ const PortfolioApp = (() => {
   }
 
   /* ── Project View Renderers ───────────────────────────────────────── */
+
   function renderTimeline() {
     const container = $("#timeline-container");
     if (!container) return;
 
-    container.innerHTML = sortByDate(_filtered).map((item, idx) => `
-      <div class="timeline-item ${idx % 2 ? "right" : "left"}">
-        <div class="timeline-content clickable-card category-${getCatEn(item)}" data-href="details.html?projectId=${item.id}">
-          ${item.profile_image ? `<div class="timeline-profile-image"><img data-src="${item.profile_image}" src="" alt="${tF(item.title)}" loading="lazy"></div>` : ""}
-          <h3>${tF(item.title)}</h3>
-          <p class="institution">${tF(item.institution)}</p>
-          <p>${tF(item.participation) || ""}</p>
-          <p class="date">${formatDate(item.finish)}</p>
-          ${renderLinks(item.links)}
-        </div>
-      </div>`).join("");
+    container.innerHTML = sortByDate(_filtered).map((item, idx) => {
+      const image = item.profile_image || "";
+      const title = tF(item.title);
+      const category = tF(item.category);
+      const institution = tF(item.institution);
+      const participation = tF(item.participation);
+
+      const start = formatDate(item.start);
+      const finish = formatDate(item.finish);
+
+      return `
+        <div class="timeline-item ${idx % 2 ? "right" : "left"}">
+
+          <div class="timeline-content clickable-card category-${getCatEn(item)}"
+               data-href="details.html?projectId=${item.id}">
+
+            <div class="timeline-profile-image">
+              ${image
+          ? `<img data-src="${image}" src=""
+                       alt="${title}" loading="lazy">`
+          : ""}
+            </div>
+
+            <div class="timeline-card-content">
+
+              <span class="card-badge category-${getCatEn(item)}">
+                ${category}
+              </span>
+
+              <h3>${title}</h3>
+
+              ${institution
+          ? `<p class="institution">${institution}</p>`
+          : ""}
+
+              ${participation
+          ? `<p class="participation">${participation}</p>`
+          : ""}
+
+              <p class="date">
+                ${start}${finish ? ` — ${finish}` : ""}
+              </p>
+
+              ${renderLinks(item.links)}
+
+            </div>
+          </div>
+        </div>`;
+    }).join("");
 
     activateLazy();
+  }
+
+
+  /* ── Shared Project Helpers ───────────────────────────── */
+
+  const getProjectInstitution = item => {
+    const raw = item.institution;
+
+    if (!raw) return "Other";
+
+    const ids = Array.isArray(raw) ? raw : [raw];
+
+    return ids.map(id => {
+      const institution = _institutions?.[id];
+
+      return institution
+        ? tF(institution.name)
+        : tF(id);
+    }).join(", ");
+  };
+
+  const getProjectDateRange = item => {
+    const start = formatDate(item.start);
+    const finish = formatDate(item.finish);
+
+    if (start && finish) return `${start} — ${finish}`;
+
+    return start || finish || "";
+  };
+
+  const getProjectImage = item => {
+    return item.profile_image || "";
+  };
+
+  const getProjectCategory = item => {
+    return getCatEn(item).replace(/[^a-zA-Z0-9_-]/g, "");
+  };
+
+
+  /* ── Year Filtering ─────────────────────────────── */
+  // Extract project year (prefer finish date, fallback to start date)
+  function getProjectYear(item) {
+    const date = item.finish || item.start;
+    if (!date) return null;
+
+    if (typeof date === "string") {
+      const match = date.match(/\b(19|20)\d{2}\b/);
+      if (match) return match[0];
+
+      if (date.toLowerCase() === "today") {
+        return String(new Date().getFullYear());
+      }
+    }
+
+    const parsed = new Date(date);
+    return isNaN(parsed) ? null : String(parsed.getFullYear());
+  }
+
+
+  // Generate year buttons and their project counts
+  function renderYearFilters() {
+    const container = $("#year-filters");
+    if (!container) return;
+
+    const categoryProjects = _activeCategory === "all"
+      ? _visible
+      : _visible.filter(item => getCatEn(item) === _activeCategory);
+
+    const yearCounts = {};
+
+    categoryProjects.forEach(item => {
+      const year = getProjectYear(item);
+      if (year) {
+        yearCounts[year] = (yearCounts[year] || 0) + 1;
+      }
+    });
+
+    const years = Object.keys(yearCounts)
+      .sort((a, b) => Number(b) - Number(a));
+
+    // Reset if the selected year no longer exists in this category
+    if (_activeYear !== "all" && !yearCounts[_activeYear]) {
+      _activeYear = "all";
+    }
+
+    const total = categoryProjects.length;
+
+    container.innerHTML = `
+    <button class="btn year-btn ${_activeYear === "all" ? "active-btn" : ""}"
+            data-year="all">
+      All <span class="year-count">${total}</span>
+    </button>
+
+    ${years.map(year => `
+      <button class="btn year-btn ${_activeYear === year ? "active-btn" : ""}"
+              data-year="${year}">
+        ${year} <span class="year-count">${yearCounts[year]}</span>
+      </button>
+    `).join("")}
+  `;
+  }
+
+
+  // Apply both filters together
+  function applyProjectFilters() {
+    _filtered = _visible.filter(item => {
+      const categoryMatch =
+        _activeCategory === "all" ||
+        getCatEn(item) === _activeCategory;
+
+      const yearMatch =
+        _activeYear === "all" ||
+        getProjectYear(item) === _activeYear;
+
+      return categoryMatch && yearMatch;
+    });
+
+    renderActiveView();
+  }
+
+
+  // Category filter
+  function filterData(category) {
+    _activeCategory = category;
+
+    renderYearFilters();
+    applyProjectFilters();
+  }
+
+
+  // Year filter
+  function filterByYear(year) {
+    _activeYear = year;
+
+    renderYearFilters();
+    applyProjectFilters();
   }
 
   function renderAccordion() {
@@ -501,37 +693,73 @@ const PortfolioApp = (() => {
     if (!container) return;
 
     if (!_filtered.length) {
-      container.innerHTML = "<p>No projects found.</p>";
+      container.innerHTML = '<p class="text-muted">No projects found.</p>';
       return;
     }
 
     const groups = {};
+
     _filtered.forEach(item => {
-      const key = tF(item.institution) || "Other";
-      (groups[key] ||= []).push(item);
+      const institution = getProjectInstitution(item);
+      (groups[institution] ||= []).push(item);
     });
 
     container.innerHTML = Object.entries(groups).map(([inst, items]) => `
-      <div class="accordion-category">
-        <h3>${inst} <span class="acc-count">${items.length}</span></h3>
-        <div class="accordion-items">
-          ${items.map(i => `
-            <div class="accordion-project clickable-card" data-href="details.html?projectId=${i.id}">
-              ${i.profile_image ? `<div class="accordion-profile-image"><img data-src="${i.profile_image}" src="" alt="${tF(i.title)}" loading="lazy"></div>` : ""}
-              <h4>${tF(i.title)}</h4>
-              <p><strong>${tF(i.participation) || ""}</strong></p>
-              <p><em>${formatDate(i.finish)}</em></p>
-              ${renderLinks(i.links)}
-            </div>`).join("")}
+        <div class="accordion-category">
+
+            <h3>
+                ${inst}
+                <span class="acc-count">${items.length}</span>
+            </h3>
+
+            <div class="accordion-items">
+
+                ${sortByDate(items).map(item => `
+                    <div class="accordion-project clickable-card category-${getProjectCategory(item)}"
+                         data-href="details.html?projectId=${item.id}">
+
+                        ${getProjectImage(item) ? `
+                            <div class="accordion-profile-image">
+                                <img data-src="${getProjectImage(item)}"
+                                     src=""
+                                     alt="${tF(item.title)}"
+                                     loading="lazy">
+                            </div>
+                        ` : ""}
+
+                        <h4>${tF(item.title)}</h4>
+
+                        <p class="institution">
+                            ${tF(item.category)}
+                        </p>
+
+                        <p>
+                            <strong>${tF(item.participation) || ""}</strong>
+                        </p>
+
+                        <p class="date">
+                            ${getProjectDateRange(item)}
+                        </p>
+
+                        ${renderLinks(item.links)}
+
+                    </div>
+                `).join("")}
+
+            </div>
         </div>
-      </div>`).join("");
+    `).join("");
 
     container.querySelectorAll(".accordion-category h3").forEach(h3 => {
-      h3.addEventListener("click", () => h3.nextElementSibling?.classList.toggle("show"));
+      h3.addEventListener("click", () => {
+        h3.nextElementSibling?.classList.toggle("show");
+      });
     });
 
     activateLazy();
   }
+
+
 
   function renderInteractive() {
     const container = $("#interactive-container");
@@ -543,19 +771,47 @@ const PortfolioApp = (() => {
     }
 
     container.innerHTML = sortByDate(_filtered).map(item => `
-      <div class="interactive-card clickable-card category-${getCatEn(item)}" data-href="details.html?projectId=${item.id}">
-        ${item.profile_image ? `<div class="interactive-profile-image"><img data-src="${item.profile_image}" src="" alt="${tF(item.title)}" loading="lazy"></div>` : ""}
-        <div class="card-content">
-          <span class="card-badge category-${getCatEn(item)}">${tF(item.category)}</span>
-          <h4>${tF(item.title)}</h4>
-          <p class="institution">${tF(item.institution)}</p>
-          <p class="dates">${formatDate(item.finish)}</p>
-          ${renderLinks(item.links)}
+        <div class="interactive-card clickable-card category-${getProjectCategory(item)}"
+             data-href="details.html?projectId=${item.id}">
+
+            ${getProjectImage(item) ? `
+                <div class="interactive-profile-image">
+                    <img data-src="${getProjectImage(item)}"
+                         src=""
+                         alt="${tF(item.title)}"
+                         loading="lazy">
+                </div>
+            ` : ""}
+
+            <div class="card-content">
+
+                <span class="card-badge category-${getProjectCategory(item)}">
+                    ${tF(item.category)}
+                </span>
+
+                <h4>${tF(item.title)}</h4>
+
+                <p class="institution">
+                    ${getProjectInstitution(item)}
+                </p>
+
+                <p class="participation">
+                    ${tF(item.participation) || ""}
+                </p>
+
+                <p class="dates">
+                    ${getProjectDateRange(item)}
+                </p>
+
+                ${renderLinks(item.links)}
+
+            </div>
         </div>
-      </div>`).join("");
+    `).join("");
 
     activateLazy();
   }
+
 
   function renderActiveView() {
     if ($("#timeline-view.active")) renderTimeline();
@@ -610,7 +866,10 @@ const PortfolioApp = (() => {
     updateFooter();
     renderHighlights();
     renderPortfolios();
+
+    renderYearFilters();
     renderActiveView();
+
     renderCollaborators(_collabs);
     renderInstitutions(_institutions);
     renderGlobalExperience(_data, _locations);
@@ -710,6 +969,12 @@ const PortfolioApp = (() => {
         const navLinks = $("#nav-links");
         const isOpen = navLinks?.classList.toggle("open");
         menuBtn.setAttribute("aria-expanded", Boolean(isOpen));
+        return;
+      }
+      // Year Filters
+      const yearBtn = e.target.closest("[data-year]");
+      if (yearBtn) {
+        filterByYear(yearBtn.dataset.year);
         return;
       }
 

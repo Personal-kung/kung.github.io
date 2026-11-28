@@ -65,6 +65,7 @@ const ProjectApp = (() => {
 
   let _project = null;
   let _institutions = {};
+  let _collaborators = {};
   let _lang = "en";
 
   const $ = s => document.querySelector(s); const $$ = s => document.querySelectorAll(s);
@@ -160,6 +161,106 @@ const ProjectApp = (() => {
       </div>`;
   }
 
+  /* ── Project Collaborators ─────────────────────────────────────── */
+
+  function renderCollaborators() {
+    if (!_project?.collaborators?.length) return "";
+
+    const cards = _project.collaborators.map(projectCollab => {
+      const person = _collaborators[projectCollab.id];
+
+      // Skip references that cannot be resolved.
+      if (!person) {
+        console.warn(
+          `[ProjectApp] Collaborator not found: ${projectCollab.id}`
+        );
+        return "";
+      }
+
+      const name = tF(person.name);
+      const title = tF(person.title);
+      const university = tF(person.university);
+      const role = tF(projectCollab.roles);
+
+      const image = person.image_url;
+      const email = projectCollab.email || person.email;
+      const webpage = person.webpage?.trim();
+
+      const safeWebpage = webpage &&
+        /^https?:\/\//i.test(webpage) ? webpage : "";
+
+      const safeEmail = email &&
+        /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? email : "";
+
+      return `
+        <article class="project-collaborator-card">
+
+          <div class="project-collaborator-image">
+            ${image
+          ? `<img src="${image}" alt="${name}" loading="lazy">`
+          : `<div class="collaborator-placeholder">
+                  ${name.charAt(0).toUpperCase()}
+                </div>`
+        }
+          </div>
+
+          <div class="project-collaborator-info">
+
+            <h4>${name}</h4>
+
+            ${title
+          ? `<span class="collaborator-title">${title}</span>`
+          : ""
+        }
+
+            ${role
+          ? `<p class="collaborator-role">${role}</p>`
+          : ""
+        }
+
+            ${university
+          ? `<p class="collaborator-university">${university}</p>`
+          : ""
+        }
+
+            <div class="collaborator-links">
+
+              ${safeWebpage
+          ? `<a href="${safeWebpage}"
+                      target="_blank"
+                      rel="noopener noreferrer">
+                      Website / Profile
+                  </a>`
+          : ""
+        }
+
+              ${safeEmail
+          ? `<a href="mailto:${email}">
+                    Email
+                  </a>`
+          : ""
+        }
+
+            </div>
+
+          </div>
+        </article>
+      `;
+    }).filter(Boolean).join("");
+
+    if (!cards) return "";
+
+    return `
+      <div class="content-section project-collaborators-section">
+        <h3>${t("collab-title")}</h3>
+        <div class="project-collaborators-grid">
+          ${cards}
+        </div>
+      </div>
+    `;
+  }
+
+
   function renderTables() {
     const content = [];
 
@@ -176,22 +277,7 @@ const ProjectApp = (() => {
         </div>`);
     }
 
-    if (_project.collaborators && _project.collaborators.length) {
-      content.push(`
-        <div class="content-section">
-          <h3>${t('collab-title')}</h3>
-          <table class="links-table">
-            <thead><tr><th>Name</th><th>Role</th><th>Contact</th></tr></thead>
-            <tbody>${_project.collaborators.map(c =>
-        `<tr>
-                <td><strong>${tF(c.name)}</strong></td>
-                <td>${tF(c.roles) || tF(c.institution) || ""}</td>
-                <td>${c.email ? `<a href="mailto:${c.email}">${c.email}</a>` : "-"}</td>
-               </tr>`).join("")}
-            </tbody>
-          </table>
-        </div>`);
-    }
+    content.push(renderCollaborators());
 
     return content.join("");
   }
@@ -215,7 +301,7 @@ const ProjectApp = (() => {
         if (_institutions[instId]) {
           const inst = _institutions[instId];
           const instName = tF(inst.name) || instId;
-          const instWebsite = inst.website || "#";         
+          const instWebsite = inst.website || "#";
 
           return `
             <span class="links-table">
@@ -284,15 +370,27 @@ const ProjectApp = (() => {
       return;
     }
 
-    const [infoData, instData] = await Promise.all([
+    const [infoData, instData, collabData] = await Promise.all([
       fetch("data/information.json").then(r => r.json()),
-      fetch("data/institutions.json").then(r => r.json()).catch(() => [])
+      fetch("data/institutions.json").then(r => r.json()).catch(() => []),
+      fetch("data/collaborators.json").then(r => r.json()).catch(() => [])
     ]);
 
     _project = infoData.find(p => p.id === projectId);
 
     if (Array.isArray(instData)) {
       instData.forEach(item => { if (item.id) _institutions[item.id] = item; });
+    }
+
+    // Build collaborator lookup by nickname ID
+    _collaborators = {};
+
+    if (Array.isArray(collabData)) {
+      collabData.forEach(person => {
+        if (person.id) {
+          _collaborators[person.id] = person;
+        }
+      });
     }
 
     if (!_project) {
