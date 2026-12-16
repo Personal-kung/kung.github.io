@@ -1227,6 +1227,10 @@
       "UTP": {
         "url": "http://www.investigadores.utp.ac.pa/proyectos/1165",
         "type": "website"
+      },
+      "UTP2": {
+        "url": "https://cc.utp.ac.pa/investigaciones-en-ejecucion",
+        "type": "website"
       }
     },
     "collaborators": [
